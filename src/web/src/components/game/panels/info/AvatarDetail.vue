@@ -331,10 +331,31 @@ const {
   margin-right: 1px;
 }
 
+.adjust-icon,
+.section-title-icon,
+.inline-icon {
+  display: inline-block;
+  background-color: currentColor;
+  -webkit-mask-image: var(--icon-url);
+  mask-image: var(--icon-url);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  flex-shrink: 0;
+}
+
 .adjust-icon {
   width: 13px;
   height: 13px;
-  display: block;
+}
+
+.section-title-icon,
+.inline-icon {
+  width: 1em;
+  height: 1em;
 }
 
 .text-content {
@@ -385,15 +406,5 @@ const {
 
 .btn.primary:hover {
   background: #1890ff;
-}
-
-/* Modal */
-.portrait-edit-icon,
-.adjust-icon,
-.section-title-icon,
-.inline-icon,
-.section-title-icon,
-.inline-icon,
-@media (max-width: 420px) {
 }
 </style>

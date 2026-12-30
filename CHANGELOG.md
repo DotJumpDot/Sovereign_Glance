@@ -5,6 +5,10 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Fix: `AvatarDetail.vue` icons — removed the malformed
+  dead `@media` block and restored the `--icon-url` mask rule for
+  `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were
+  unstyled; the build CSS warning is gone).
 - 2026-12-30 — Thai glossary draft (Phase 2, awaiting owner approval):
   - `src/docs/glossary.csv`: new `thai` column — 567/567 terms (core by
     the orchestrator; the long tail by 7 parallel deepseek-workers);
