@@ -3682,6 +3682,48 @@ msgstr "Jeu en pause"
 msgid "Game resumed"
 msgstr "Jeu repris"
 
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "Configuration LLM incomplète : veuillez renseigner l'URL de base"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr ""
+"Configuration LLM incomplète : veuillez renseigner le nom du modèle normal"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr ""
+"Configuration LLM incomplète : veuillez renseigner le nom du modèle rapide"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr ""
+"Configuration LLM incomplète : veuillez renseigner l'URL de base du modèle "
+"rapide"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "Configuration LLM incomplète : veuillez renseigner la clé API"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr ""
+"Configuration LLM incomplète : veuillez renseigner la clé API du modèle "
+"rapide"
+
+msgid "Normal model connection failed: {error}"
+msgstr "Échec de connexion du modèle normal : {error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "Échec de connexion du modèle rapide : {error}"
+
+msgid "Connection failed: {error}"
+msgstr "Échec de la connexion : {error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "Erreur lors du test de connexion : {error}"
+
+msgid "Test failed: {error}"
+msgstr "Échec du test : {error}"
+
+msgid "Save failed: {error}"
+msgstr "Échec de l'enregistrement : {error}"
+
 msgid "Race"
 msgstr "Race"
 

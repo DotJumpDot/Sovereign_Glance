@@ -56,6 +56,10 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/composables/useGameControl.ts` | 2026-12-30 (Phase 3c) | Space toggles pause/resume (only when initialized, menu closed, target is not an input/textarea/select/button/link/contenteditable, no modifier/repeat; `preventDefault`); Escape unchanged |
 | `src/web/src/App.vue` | 2026-12-30 (Phase 3c) | pause button `aria-label` + `aria-keyshortcuts="Space"`; menu button gets `title`/`aria-label` (`ui.system_menu`); pause indicator `role="status" aria-live="polite"` + pulsing dot on `.pause-text::before` (`pause-pulse` keyframes) |
 | `src/web/src/__tests__/composables/useGameControl.test.ts` | 2026-12-30 (Phase 3c) | +2 Space shortcut tests (10 total) |
+| `src/src/utils/llm/connectivity.py` | 2026-12-30 (Phase 3d) | LLM connectivity errors via `t()`: six `LLM configuration incomplete: …` validation strings + `Normal/Fast model connection failed: {error}` (was hardcoded Chinese) |
+| `src/src/server/init_runtime.py` | 2026-12-30 (Phase 3d) | init-time LLM connectivity errors via `t()` (incomplete Base URL / normal model / API Key, `Connection failed: {error}`, Normal/Fast model failure, `Connectivity check error: {error}`) |
+| `src/src/server/api/settings.py` | 2026-12-30 (Phase 3d) | HTTP 500 details `Test failed: {error}` / `Save failed: {error}` via `t()` |
+| `src/static/locales/<lang>/modules/public_api.po` (all 8) | 2026-12-30 (Phase 3d) | +12 LLM connectivity error msgids per locale (zh-CN keeps the exact previous Chinese strings, zh-TW/en-US/vi-VN/ja-JP/fr-FR/tr-TR/th-TH translated); `LC_MESSAGES/messages.{po,mo}` rebuilt for all 8 |
 
 ## Bumping the pin
 

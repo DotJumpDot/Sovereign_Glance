@@ -6,6 +6,7 @@ from typing import Awaitable, Callable
 from fastapi import APIRouter, HTTPException
 
 from src.config import AppSettingsPatch, LLMSettingsUpdate
+from src.i18n import t
 from src.utils.llm.connectivity import check_llm_profile_connectivity
 from src.utils.llm.validation import is_llm_runtime_configured
 
@@ -74,7 +75,7 @@ def create_settings_router(
         except HTTPException:
             raise
         except Exception as exc:
-            raise HTTPException(status_code=500, detail=f"测试出错: {str(exc)}")
+            raise HTTPException(status_code=500, detail=t("Test failed: {error}", error=str(exc)))
 
     @router.put("/api/settings/llm")
     async def save_llm_config(req: LLMSettingsUpdate):
@@ -88,6 +89,6 @@ def create_settings_router(
             import traceback
 
             traceback.print_exc()
-            raise HTTPException(status_code=500, detail=f"保存失败: {str(exc)}")
+            raise HTTPException(status_code=500, detail=t("Save failed: {error}", error=str(exc)))
 
     return router

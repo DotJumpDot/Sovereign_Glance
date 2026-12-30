@@ -3586,6 +3586,42 @@ msgstr "Trò chơi đã tạm dừng"
 msgid "Game resumed"
 msgstr "Trò chơi đã tiếp tục"
 
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập Base URL"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập tên mô hình thường"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập tên mô hình nhanh"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập Base URL của mô hình nhanh"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập API Key"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr "Cấu hình LLM chưa đầy đủ: vui lòng nhập API Key của mô hình nhanh"
+
+msgid "Normal model connection failed: {error}"
+msgstr "Kết nối mô hình thường thất bại: {error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "Kết nối mô hình nhanh thất bại: {error}"
+
+msgid "Connection failed: {error}"
+msgstr "Kết nối thất bại: {error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "Lỗi kiểm tra kết nối: {error}"
+
+msgid "Test failed: {error}"
+msgstr "Kiểm tra thất bại: {error}"
+
+msgid "Save failed: {error}"
+msgstr "Lưu thất bại: {error}"
+
 msgid "Race"
 msgstr "Chủng tộc"
 

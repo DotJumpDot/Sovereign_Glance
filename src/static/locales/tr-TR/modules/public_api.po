@@ -82,3 +82,39 @@ msgstr "Oyun duraklatıldı"
 
 msgid "Game resumed"
 msgstr "Oyun devam ediyor"
+
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "LLM yapılandırması eksik: lütfen Base URL girin"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr "LLM yapılandırması eksik: lütfen ana model adını girin"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr "LLM yapılandırması eksik: lütfen hızlı model adını girin"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr "LLM yapılandırması eksik: lütfen hızlı model Base URL'sini girin"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "LLM yapılandırması eksik: lütfen API anahtarını girin"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr "LLM yapılandırması eksik: lütfen hızlı model API anahtarını girin"
+
+msgid "Normal model connection failed: {error}"
+msgstr "Ana model bağlantısı başarısız: {error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "Hızlı model bağlantısı başarısız: {error}"
+
+msgid "Connection failed: {error}"
+msgstr "Bağlantı başarısız: {error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "Bağlantı kontrolü hatası: {error}"
+
+msgid "Test failed: {error}"
+msgstr "Test başarısız: {error}"
+
+msgid "Save failed: {error}"
+msgstr "Kaydetme başarısız: {error}"

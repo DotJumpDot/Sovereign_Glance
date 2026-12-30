@@ -82,3 +82,39 @@ msgstr "พักเกมแล้ว"
 
 msgid "Game resumed"
 msgstr "เล่นเกมต่อแล้ว"
+
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอก Base URL"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอกชื่อโมเดลปกติ"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอกชื่อโมเดลเร็ว"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอก Base URL ของโมเดลเร็ว"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอก API Key"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr "การตั้งค่า LLM ไม่ครบถ้วน: กรุณากรอก API Key ของโมเดลเร็ว"
+
+msgid "Normal model connection failed: {error}"
+msgstr "เชื่อมต่อโมเดลปกติล้มเหลว: {error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "เชื่อมต่อโมเดลเร็วล้มเหลว: {error}"
+
+msgid "Connection failed: {error}"
+msgstr "เชื่อมต่อล้มเหลว: {error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "ตรวจสอบการเชื่อมต่อผิดพลาด: {error}"
+
+msgid "Test failed: {error}"
+msgstr "ทดสอบล้มเหลว: {error}"
+
+msgid "Save failed: {error}"
+msgstr "บันทึกล้มเหลว: {error}"

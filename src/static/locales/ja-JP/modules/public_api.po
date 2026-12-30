@@ -80,3 +80,39 @@ msgstr "ゲームを一時停止しました"
 
 msgid "Game resumed"
 msgstr "ゲームを再開しました"
+
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "LLM 設定が不完全です：Base URL を入力してください"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr "LLM 設定が不完全です：高性能モデル名を入力してください"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr "LLM 設定が不完全です：高速モデル名を入力してください"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr "LLM 設定が不完全です：高速モデルの Base URL を入力してください"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "LLM 設定が不完全です：API Key を入力してください"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr "LLM 設定が不完全です：高速モデルの API Key を入力してください"
+
+msgid "Normal model connection failed: {error}"
+msgstr "高性能モデルの接続に失敗しました：{error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "高速モデルの接続に失敗しました：{error}"
+
+msgid "Connection failed: {error}"
+msgstr "接続に失敗しました：{error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "接続チェックでエラー：{error}"
+
+msgid "Test failed: {error}"
+msgstr "テストに失敗しました：{error}"
+
+msgid "Save failed: {error}"
+msgstr "保存に失敗しました：{error}"

@@ -80,3 +80,39 @@ msgstr "遊戲已暫停"
 
 msgid "Game resumed"
 msgstr "遊戲已繼續"
+
+msgid "LLM configuration incomplete: please fill in Base URL"
+msgstr "LLM 設定不完整：請填寫 Base URL"
+
+msgid "LLM configuration incomplete: please fill in the normal model name"
+msgstr "LLM 設定不完整：請填寫智能模型名稱"
+
+msgid "LLM configuration incomplete: please fill in the fast model name"
+msgstr "LLM 設定不完整：請填寫快速模型名稱"
+
+msgid "LLM configuration incomplete: please fill in the fast model Base URL"
+msgstr "LLM 設定不完整：請填寫快速模型 Base URL"
+
+msgid "LLM configuration incomplete: please fill in API Key"
+msgstr "LLM 設定不完整：請填寫 API Key"
+
+msgid "LLM configuration incomplete: please fill in the fast model API Key"
+msgstr "LLM 設定不完整：請填寫快速模型 API Key"
+
+msgid "Normal model connection failed: {error}"
+msgstr "智能模型連線失敗：{error}"
+
+msgid "Fast model connection failed: {error}"
+msgstr "快速模型連線失敗：{error}"
+
+msgid "Connection failed: {error}"
+msgstr "連線失敗：{error}"
+
+msgid "Connectivity check error: {error}"
+msgstr "連線檢測異常：{error}"
+
+msgid "Test failed: {error}"
+msgstr "測試出錯: {error}"
+
+msgid "Save failed: {error}"
+msgstr "儲存失敗: {error}"

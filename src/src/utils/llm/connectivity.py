@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from collections.abc import Callable
 
+from src.i18n import t
+
 from .config import LLMConfig
 from .validation import llm_requires_api_key
 
@@ -29,18 +31,18 @@ def check_llm_profile_connectivity(
     resolved_fast_api_key = fast_api_key if use_separate_fast_config else api_key
 
     if not base_url:
-        return False, "LLM 配置不完整：请填写 Base URL"
+        return False, t("LLM configuration incomplete: please fill in Base URL")
     if not model_name:
-        return False, "LLM 配置不完整：请填写智能模型名称"
+        return False, t("LLM configuration incomplete: please fill in the normal model name")
     if not fast_model_name:
-        return False, "LLM 配置不完整：请填写快速模型名称"
+        return False, t("LLM configuration incomplete: please fill in the fast model name")
     if not fast_base_url:
-        return False, "LLM 配置不完整：请填写快速模型 Base URL"
+        return False, t("LLM configuration incomplete: please fill in the fast model Base URL")
     if llm_requires_api_key(base_url=base_url, api_format=api_format) and not api_key:
-        return False, "LLM 配置不完整：请填写 API Key"
+        return False, t("LLM configuration incomplete: please fill in API Key")
 
     if llm_requires_api_key(base_url=fast_base_url, api_format=fast_api_format) and not resolved_fast_api_key:
-        return False, "LLM 配置不完整：请填写快速模型 API Key"
+        return False, t("LLM configuration incomplete: please fill in the fast model API Key")
 
     normal_config = LLMConfig(
         base_url=base_url,
@@ -50,7 +52,7 @@ def check_llm_profile_connectivity(
     )
     success, error_msg = test_connectivity(config=normal_config)
     if not success:
-        return False, f"智能模型连接失败：{error_msg}"
+        return False, t("Normal model connection failed: {error}", error=error_msg)
 
     if (
         fast_model_name == model_name
@@ -68,6 +70,6 @@ def check_llm_profile_connectivity(
     )
     success, error_msg = test_connectivity(config=fast_config)
     if not success:
-        return False, f"快速模型连接失败：{error_msg}"
+        return False, t("Fast model connection failed: {error}", error=error_msg)
 
     return True, ""

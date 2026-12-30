@@ -5,6 +5,10 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — LLM setup errors localized (Phase 3d): connectivity
+  checks (`connectivity.py`, `init_runtime.py`) and settings API 500s
+  now go through `t()`; +12 msgids in `public_api.po` for all 8 locales
+  (zh-CN strings unchanged; th-TH e.g. `เชื่อมต่อโมเดลเร็วล้มเหลว: …`).
 - 2026-12-30 — Space toggles pause + control-button a11y (Phase 3c):
   `useGameControl` Space shortcut guarded for typing/controls/menu;
   pause/menu buttons get aria labels + `aria-keyshortcuts="Space"`;
