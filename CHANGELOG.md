@@ -5,6 +5,9 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Fix: StatusBarPanels modal leave animation: keep the modal
+  mounted until after-leave (`panelVisible` + `@after-leave`); NModal
+  stub + 3 tests for the leave flow.
 - 2026-12-30 — UI transitions (Phase 3):
   - overlay/panel enter+leave via `<Transition>` + global `.motion-*`
     classes: SystemMenuShell, LoadingOverlay (App), InfoPanel, the 3

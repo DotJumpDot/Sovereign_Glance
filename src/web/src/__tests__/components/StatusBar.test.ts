@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { mount } from '@vue/test-utils'
-import { h, defineComponent, nextTick, ref } from 'vue'
+import { h, defineComponent, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { setActivePinia, createPinia } from 'pinia'
 
 // Use vi.hoisted to define mock functions that will be used by vi.mock.
@@ -9,6 +9,21 @@ const { mockGetPhenomenaList, mockChangePhenomenon, mockSuccess, mockError } = v
   mockChangePhenomenon: vi.fn(),
   mockSuccess: vi.fn(),
   mockError: vi.fn(),
+}))
+
+// Pending leave callbacks produced by the NModal stub. Tests flush them
+// explicitly to simulate the end of Naive UI's leave transition.
+const modalLeaveState = vi.hoisted(() => ({
+  pending: [] as Array<{ cancelled: boolean; run: () => void }>,
+  flush() {
+    const entries = this.pending.splice(0)
+    entries.forEach((entry) => {
+      if (!entry.cancelled) entry.run()
+    })
+  },
+  reset() {
+    this.pending.length = 0
+  },
 }))
 
 const refreshDynastyOverviewMock = vi.hoisted(() => vi.fn())
@@ -101,10 +116,51 @@ vi.mock('@/stores/avatarOverview', () => ({
 vi.mock('naive-ui', () => ({
   NModal: defineComponent({
     name: 'NModal',
-    props: ['show', 'preset', 'title'],
-    emits: ['update:show'],
+    props: {
+      show: { type: Boolean, default: false },
+      preset: { type: String, default: undefined },
+      title: { type: String, default: undefined },
+      onAfterLeave: { type: Function, default: undefined },
+    },
+    emits: ['update:show', 'after-leave'],
     setup(props, { slots, emit }) {
-      return () => props.show ? h('div', {
+      // Mirror Naive UI's modal lifecycle: content stays mounted until the
+      // leave transition finishes, then onAfterLeave fires. The leave is
+      // queued so tests can assert the intermediate (leaving) state.
+      const mounted = ref(props.show)
+      let pendingLeave: { cancelled: boolean; run: () => void } | null = null
+
+      watch(() => props.show, (show) => {
+        if (show) {
+          if (pendingLeave) {
+            pendingLeave.cancelled = true
+            pendingLeave = null
+          }
+          mounted.value = true
+          return
+        }
+        if (!mounted.value || pendingLeave) return
+        const entry = {
+          cancelled: false,
+          run: () => {
+            pendingLeave = null
+            mounted.value = false
+            props.onAfterLeave?.()
+            emit('after-leave')
+          },
+        }
+        pendingLeave = entry
+        modalLeaveState.pending.push(entry)
+      })
+
+      onBeforeUnmount(() => {
+        if (pendingLeave) {
+          pendingLeave.cancelled = true
+          pendingLeave = null
+        }
+      })
+
+      return () => mounted.value ? h('div', {
         class: 'n-modal-stub',
         onClick: () => emit('update:show', false),
       }, slots.default?.()) : null
@@ -171,6 +227,7 @@ const StatusWidgetStub = defineComponent({
 })
 
 import StatusBar from '@/components/layout/StatusBar.vue'
+import PhenomenonSelectorModal from '@/components/game/panels/PhenomenonSelectorModal.vue'
 
 describe('StatusBar', () => {
   const globalConfig = {
@@ -190,6 +247,7 @@ describe('StatusBar', () => {
   beforeEach(() => {
     setActivePinia(createPinia())
     vi.clearAllMocks()
+    modalLeaveState.reset()
     vi.stubGlobal('fetch', mockFetch)
 
     // Reset mock values.
@@ -224,6 +282,7 @@ describe('StatusBar', () => {
   })
 
   afterEach(() => {
+    modalLeaveState.reset()
     vi.unstubAllGlobals()
   })
 
@@ -509,5 +568,90 @@ describe('StatusBar', () => {
     await nextTick()
 
     expect(refreshAvatarOverviewMock).toHaveBeenCalled()
+  })
+
+  describe('panel modal leave transition', () => {
+    async function settleUi() {
+      await nextTick()
+      await nextTick()
+    }
+
+    async function openPhenomenonSelector(wrapper: ReturnType<typeof mount>) {
+      await wrapper.findAll('.status-widget-stub')[1].trigger('click')
+      await settleUi()
+    }
+
+    async function closeBySelectingPhenomenon(wrapper: ReturnType<typeof mount>) {
+      await wrapper.findAll('.n-list-item-stub')[0].trigger('click')
+      await settleUi()
+    }
+
+    it('keeps the panel mounted with show=false until the leave transition completes', async () => {
+      const wrapper = mount(StatusBar, globalConfig)
+
+      await openPhenomenonSelector(wrapper)
+
+      let panel = wrapper.findComponent(PhenomenonSelectorModal)
+      expect(panel.exists()).toBe(true)
+      expect(panel.props('show')).toBe(true)
+      expect(wrapper.find('.n-modal-stub').exists()).toBe(true)
+
+      // Select an item, which asks the host to close the panel.
+      await closeBySelectingPhenomenon(wrapper)
+
+      // show is false first, but the panel and modal stay mounted while the
+      // leave transition is still pending.
+      panel = wrapper.findComponent(PhenomenonSelectorModal)
+      expect(panel.exists()).toBe(true)
+      expect(panel.props('show')).toBe(false)
+      expect(wrapper.find('.n-modal-stub').exists()).toBe(true)
+
+      // Leave completes: onAfterLeave clears activePanel and unmounts the panel.
+      modalLeaveState.flush()
+      await settleUi()
+
+      expect(wrapper.findComponent(PhenomenonSelectorModal).exists()).toBe(false)
+      expect(wrapper.find('.n-modal-stub').exists()).toBe(false)
+    })
+
+    it('reopens the panel after it has fully closed and unmounted', async () => {
+      const wrapper = mount(StatusBar, globalConfig)
+
+      await openPhenomenonSelector(wrapper)
+      await closeBySelectingPhenomenon(wrapper)
+      modalLeaveState.flush()
+      await settleUi()
+      expect(wrapper.findComponent(PhenomenonSelectorModal).exists()).toBe(false)
+
+      await openPhenomenonSelector(wrapper)
+
+      const panel = wrapper.findComponent(PhenomenonSelectorModal)
+      expect(panel.exists()).toBe(true)
+      expect(panel.props('show')).toBe(true)
+      expect(wrapper.find('.n-modal-stub').exists()).toBe(true)
+    })
+
+    it('shows the panel again when reopened during a leave transition', async () => {
+      const wrapper = mount(StatusBar, globalConfig)
+
+      await openPhenomenonSelector(wrapper)
+      await closeBySelectingPhenomenon(wrapper)
+      expect(wrapper.findComponent(PhenomenonSelectorModal).props('show')).toBe(false)
+
+      // Reopen before the leave has completed.
+      await openPhenomenonSelector(wrapper)
+
+      const panel = wrapper.findComponent(PhenomenonSelectorModal)
+      expect(panel.exists()).toBe(true)
+      expect(panel.props('show')).toBe(true)
+
+      // Flushing the stale leave must not clear the reopened panel.
+      modalLeaveState.flush()
+      await settleUi()
+
+      expect(wrapper.findComponent(PhenomenonSelectorModal).exists()).toBe(true)
+      expect(wrapper.findComponent(PhenomenonSelectorModal).props('show')).toBe(true)
+      expect(wrapper.find('.n-modal-stub').exists()).toBe(true)
+    })
   })
 })

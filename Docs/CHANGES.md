@@ -30,6 +30,8 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/components/game/panels/info/components/AvatarPortraitPanel.vue` | 2026-12-30 (Phase 3) | `.portrait-panel` wrapped in `<Transition name="motion-pop">` inside `<Teleport>` |
 | `src/web/src/components/game/panels/system/LLMConfigPanel.vue` | 2026-12-30 (Phase 3) | `<LlmHelpModal v-if>` wrapped in `<Transition name="motion-fade">` |
 | `src/web/src/components/game/panels/info/AvatarDetail.vue` | 2026-12-30 (Phase 3) | `<AvatarObjectiveModal v-if>` wrapped in `<Transition name="motion-fade">` |
+| `src/web/src/components/layout/StatusBarPanels.vue` | 2026-12-30 (Phase 3) | Fix: `:show="panelVisible"` instead of constant `true`; close only sets show=false; `@after-leave` clears `activePanel` (guarded against reopen during leave) — modal leave animation can play |
+| `src/web/src/__tests__/components/StatusBar.test.ts` | 2026-12-30 (Phase 3) | NModal stub models the leave lifecycle; +3 leave-flow tests (29 total) |
 
 ## Bumping the pin
 

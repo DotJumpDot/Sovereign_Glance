@@ -61,14 +61,25 @@ const activePanel = ref<StatusBarPanelKey | null>(null)
 const activePanelDefinition = computed(() => (
   activePanel.value ? panelRegistry[activePanel.value] : null
 ))
+const panelVisible = ref(false)
 
 function closeActivePanel() {
-  activePanel.value = null
+  // Keep activePanel mounted so the modal's leave transition can play.
+  panelVisible.value = false
+}
+
+function handlePanelAfterLeave() {
+  // A panel may be reopened while its previous leave transition is still
+  // running; only clear the active panel once it is actually hidden.
+  if (!panelVisible.value) {
+    activePanel.value = null
+  }
 }
 
 async function open(panel: StatusBarPanelKey) {
   await panelRegistry[panel].beforeOpen?.()
   activePanel.value = panel
+  panelVisible.value = true
 }
 
 defineExpose({ open })
@@ -78,7 +89,8 @@ defineExpose({ open })
   <component
     :is="activePanelDefinition.component"
     v-if="activePanelDefinition"
-    :show="true"
+    :show="panelVisible"
     @update:show="value => { if (!value) closeActivePanel() }"
+    @after-leave="handlePanelAfterLeave"
   />
 </template>
