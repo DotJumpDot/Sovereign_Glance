@@ -10,5 +10,7 @@
   "refresh": "重新整理",
   "error": "錯誤",
   "success": "成功",
-  "app_title": "AI修仙世界模擬器"
+  "app_title": "AI修仙世界模擬器",
+  "world": "世界",
+  "list_separator": "、"
 }

@@ -46,6 +46,10 @@ function getLocaleShortLabel(locale: AppLocale | string) {
       return '日本語'
     case 'fr-FR':
       return 'FR'
+    case 'tr-TR':
+      return 'TR'
+    case 'th-TH':
+      return 'ไทย'
     default:
       return String(locale).slice(0, 5).toUpperCase()
   }

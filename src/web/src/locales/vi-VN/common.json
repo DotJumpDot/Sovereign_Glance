@@ -10,5 +10,7 @@
   "refresh": "Làm mới",
   "error": "Lỗi",
   "success": "Thành công",
-  "app_title": "Mô Phỏng Thế Giới Tu Tiên"
+  "app_title": "Mô Phỏng Thế Giới Tu Tiên",
+  "world": "Thế giới",
+  "list_separator": ", "
 }

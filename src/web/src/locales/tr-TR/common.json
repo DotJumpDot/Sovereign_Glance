@@ -10,5 +10,7 @@
   "refresh": "Yenile",
   "error": "Hata",
   "success": "Başarılı",
-  "app_title": "Yetişim Dünyası Simülatörü"
+  "app_title": "Yetişim Dünyası Simülatörü",
+  "world": "Dünya",
+  "list_separator": ", "
 }

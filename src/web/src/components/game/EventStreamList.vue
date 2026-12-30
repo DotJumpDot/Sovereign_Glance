@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import type { EventSubject, GameEvent } from '@/types/core'
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
 
 type EventSegment =
   | { type: 'text'; text: string }
@@ -37,7 +40,7 @@ function subjectStyle(subject: EventSubject) {
 }
 
 function subjectTitle(event: GameEvent): string {
-  return eventSubjects(event).map(subject => subject.name).join('、')
+  return eventSubjects(event).map(subject => subject.name).join(t('common.list_separator'))
 }
 
 function handleSubjectClick(subject: EventSubject) {
@@ -111,7 +114,7 @@ function handleSubjectClick(subject: EventSubject) {
               </span>
             </span>
             <span v-else class="event-stream-list__subjects">
-              <span class="event-stream-list__subject event-stream-list__subject--world">世界</span>
+              <span class="event-stream-list__subject event-stream-list__subject--world">{{ t('common.world') }}</span>
             </span>
           </div>
         </div>
@@ -132,6 +135,7 @@ function handleSubjectClick(subject: EventSubject) {
   gap: 8px;
   padding: 5px 0;
   border-bottom: 1px solid #2a2a2a;
+  animation: event-row-in var(--motion-normal) var(--ease-out) both;
 }
 
 .event-stream-list__row:last-child {
@@ -229,5 +233,16 @@ button.event-stream-list__subject {
 .event-stream-list__link:hover {
   opacity: 0.8;
   text-decoration: underline;
+}
+
+@keyframes event-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 </style>

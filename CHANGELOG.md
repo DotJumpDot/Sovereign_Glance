@@ -5,6 +5,11 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Event stream slide-in + i18n cleanups (Phase 3):
+  - `EventStreamList`: row `event-row-in` animation; hardcoded `世界` →
+    `common.world`; separator `、` → `common.list_separator`
+  - `common.json` ×7: `world`, `list_separator`; `LocaleSwitcher`:
+    `tr-TR` → TR, `th-TH` → ไทย
 - 2026-12-30 — Fix: StatusBarPanels modal leave animation: keep the modal
   mounted until after-leave (`panelVisible` + `@after-leave`); NModal
   stub + 3 tests for the leave flow.

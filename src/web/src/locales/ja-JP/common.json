@@ -10,5 +10,7 @@
   "refresh": "更新",
   "error": "エラー",
   "success": "成功",
-  "app_title": "修仙世界シミュレーター"
+  "app_title": "修仙世界シミュレーター",
+  "world": "世界",
+  "list_separator": "、"
 }

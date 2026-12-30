@@ -97,7 +97,7 @@ function createEventPanelI18n(locale = 'zh') {
             nickname_awarded: '{avatar_name} is now "{nickname}".',
           },
         },
-        common: { loading: 'loading', year: '年', month: '月' },
+        common: { loading: 'loading', year: '年', month: '月', world: '世界', list_separator: '、' },
       },
       vi: {
         game: {
@@ -119,7 +119,7 @@ function createEventPanelI18n(locale = 'zh') {
             nickname_awarded: '{avatar_name} da duoc goi la "{nickname}".',
           },
         },
-        common: { loading: 'loading', year: 'Nam', month: 'Thang' },
+        common: { loading: 'loading', year: 'Nam', month: 'Thang', world: 'Thế giới', list_separator: ', ' },
       },
     },
   })

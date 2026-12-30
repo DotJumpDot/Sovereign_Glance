@@ -10,5 +10,7 @@
   "refresh": "Actualiser",
   "error": "Erreur",
   "success": "Succès",
-  "app_title": "Cultivation World Simulator"
+  "app_title": "Cultivation World Simulator",
+  "world": "Monde",
+  "list_separator": ", "
 }
