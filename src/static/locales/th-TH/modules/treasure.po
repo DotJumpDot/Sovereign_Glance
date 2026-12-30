@@ -4,79 +4,82 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "take_treasure_action_name"
-msgstr "Claim Treasure"
+msgstr "เก็บสมบัติ"
 
 msgid "take_treasure_description"
-msgstr "Attempt to claim a discovered treasure at your current location."
+msgstr "พยายามเก็บสมบัติที่ค้นพบ ณ ตำแหน่งปัจจุบัน"
 
 msgid "take_treasure_requirements"
-msgstr "Must stand at a discovered treasure."
+msgstr "ต้องอยู่ ณ ตำแหน่งของสมบัติที่ค้นพบ"
 
 msgid "Cannot resolve treasure: {poi}"
-msgstr "Cannot resolve treasure: {poi}"
+msgstr "ไม่สามารถระบุสมบัติ: {poi}"
 
 msgid "Treasure has faded away"
-msgstr "The treasure has faded away"
+msgstr "สมบัติสลายไปแล้ว"
 
 msgid "Treasure is unknown"
-msgstr "The treasure is unknown"
+msgstr "ยังไม่รู้จักสมบัตินี้"
 
 msgid "Treasure has already been claimed"
-msgstr "The treasure has already been claimed"
+msgstr "สมบัติถูกเก็บไปแล้ว"
 
 msgid "Must be at the treasure to claim it"
-msgstr "Must stand at the treasure to claim it"
+msgstr "ต้องอยู่ที่สมบัติจึงจะเก็บได้"
 
 msgid "{avatar} failed to claim {treasure}."
-msgstr "{avatar} failed to claim {treasure}."
+msgstr "{avatar} เก็บ{treasure}ไม่สำเร็จ"
 
 msgid "{avatar} triggered the treasure's restriction at {treasure} and was injured for {damage} HP."
-msgstr "{avatar} triggered the treasure's restriction at {treasure} and was injured for {damage} HP."
+msgstr ""
+"{avatar} ไปถูกข้อจำกัดของสมบัติที่{treasure} และได้รับบาดเจ็บ {damage} HP"
 
 msgid "{avatar} found that the treasure at {treasure} had decayed beyond use."
-msgstr "{avatar} found that the treasure at {treasure} had decayed beyond use."
+msgstr "{avatar} พบว่าสมบัติที่{treasure}เสื่อมสลายจนใช้ไม่ได้แล้ว"
 
 msgid "{avatar} successfully claimed {item} from {treasure}."
-msgstr "{avatar} successfully claimed {item} from {treasure}."
+msgstr "{avatar} เก็บ{item}จาก{treasure}ได้สำเร็จ"
 
 msgid "{avatar} claimed {item} from {treasure}. {result}"
-msgstr "{avatar} claimed {item} from {treasure}. {result}"
+msgstr "{avatar} เก็บ{item}จาก{treasure}แล้ว {result}"
 
 msgid "Leave『{new_name}』where it was found"
-msgstr "Leave『{new_name}』where it was found"
+msgstr "ทิ้ง『{new_name}』ไว้ที่เดิม"
 
 msgid "{avatar_name} left {item_name} where it was found."
-msgstr "{avatar_name} left {item_name} where it was found."
+msgstr "{avatar_name} ทิ้ง{item_name}ไว้ที่ที่พบ"
 
 msgid "{realm} treasure"
-msgstr "{realm} treasure"
+msgstr "สมบัติ{realm}"
 
 msgid "An ancient treasure shines with a restrained spiritual radiance."
-msgstr "An ancient treasure shines with a restrained spiritual radiance."
+msgstr "สมบัติโบราณชิ้นหนึ่งเปล่งประกายวิญญาณอันสงบนิ่ง"
 
 msgid "A strange spiritual radiance appeared somewhere in the world. A {realm} treasure seems to have emerged."
-msgstr "A strange spiritual radiance appeared somewhere in the world. A {realm} treasure seems to have emerged."
+msgstr ""
+"ประกายวิญญาณประหลาดปรากฏขึ้นที่ใดที่หนึ่งในโลก "
+"ดูเหมือนว่าสมบัติ{realm}จะถือกำเนิดขึ้น"
 
 msgid "The spiritual radiance of a treasure faded away before anyone could claim it."
-msgstr "The spiritual radiance of a treasure faded away before anyone could claim it."
+msgstr "ประกายวิญญาณของสมบัติจางหายไปก่อนที่ผู้ใดจะเก็บมันได้"
 
 msgid "{avatar} discovered a treasure at {location}: {poi}"
-msgstr "{avatar} discovered a treasure at {location}: {poi}"
+msgstr "{avatar} ค้นพบสมบัติที่ {location}: {poi}"
 
 msgid "treasure_source_ancient_cultivator_relic"
-msgstr "Ancient Cultivator Relic"
+msgstr "อาวุธของผู้บำเพ็ญโบราณ"
 
 msgid "treasure_source_spirit_vein_treasure"
-msgstr "Spirit Vein Treasure"
+msgstr "สมบัติที่เกิดจากเส้นวิญญาณ"
 
 msgid "treasure_source_demon_king_relic"
-msgstr "Demon King Relic"
+msgstr "สมบัติของราชาอสูร"
 
 msgid "treasure_source_demonic_artifact"
-msgstr "Demonic Artifact"
+msgstr "อาวุธวิถีมาร"
 
 msgid "treasure_source_meteorite_relic"
-msgstr "Meteorite Relic"
+msgstr "สมบัติจากอุกกาบาต"
 
 msgid "treasure_source_lost_sect_artifact"
-msgstr "Lost Sect Artifact"
+msgstr "สมบัติวิเศษของสำนักที่สูญหาย"

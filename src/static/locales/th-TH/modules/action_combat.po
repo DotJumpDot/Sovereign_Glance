@@ -14,111 +14,110 @@ msgstr ""
 
 # Action: Assassinate
 msgid "assassinate_action_name"
-msgstr "Assassinate"
+msgstr "ลอบสังหาร"
 
 msgid "assassinate_description"
-msgstr "Assassinate the target; if failed, turns into combat"
+msgstr "ลอบสังหารเป้าหมาย หากล้มเหลวจะกลายเป็นการต่อสู้"
 
 msgid "assassinate_requirements"
-msgstr "No restrictions; cooldown required"
+msgstr "ไม่มีข้อจำกัด ต้องรอคูลดาวน์"
 
 msgid "assassinate_story_prompt_fail"
 msgstr ""
-"This is about a failed assassination. The assassin attempted to kill the "
-"target, but was keenly detected. Both sides then erupted into fierce direct "
-"confrontation. Do not mention specific HP values."
+"เรื่องราวนี้เกี่ยวกับการลอบสังหารที่ล้มเหลว "
+"ผู้ลอบสังหารพยายามจะสังหารเป้าหมาย แต่ถูกจับสังเกตได้อย่างเฉียบไว "
+"ทั้งสองฝ่ายจึงปะทะกันโดยตรงอย่างดุเดือด "
+"ห้ามระบุค่าพลังชีวิตเป็นตัวเลขเฉพาะเจาะจง"
 
 msgid "assassinate_story_prompt_success"
 msgstr ""
-"This is about a successful assassination. No need to describe the combat "
-"process, focus on how the assassin lurked, approached, and delivered the "
-"fatal, silent strike. The target didn't even have time to react before "
-"perishing."
+"เรื่องราวนี้เกี่ยวกับการลอบสังหารที่สำเร็จ "
+"ไม่จำเป็นต้องบรรยายขั้นตอนการต่อสู้ "
+"ให้เน้นว่าผู้ลอบสังหารซ่อนตัวและเข้าใกล้เป้าหมายอย่างไร "
+"และลงมือสังหารอย่างเงียบเชียบอย่างไร เป้าหมายไม่ทันได้ตอบโต้ก็เสียชีวิตลง"
 
 # Action: Attack
 msgid "attack_action_name"
-msgstr "Initiate Battle"
+msgstr "เริ่มการต่อสู้"
 
 msgid "attack_description"
-msgstr "Attack the target and engage in combat"
+msgstr "โจมตีเป้าหมายและเข้าสู่การต่อสู้"
 
 msgid "attack_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 msgid "attack_story_prompt"
 msgstr ""
-"Do not mention specific HP, damage points, or any numerical expressions. The"
-" battle should reflect both sides' techniques, cultivation realms, "
-"equipment, etc."
+"ห้ามระบุค่าพลังชีวิต จุดความเสียหาย หรือสำนวนเชิงตัวเลขใดๆ "
+"การต่อสู้ควรสะท้อนเคล็ดวิชา ขอบเขตการบำเพ็ญ และอุปกรณ์ของทั้งสองฝ่าย ฯลฯ"
 
 # Action: Catch
 msgid "catch_action_name"
-msgstr "Tame Beast"
+msgstr "ฝึกสัตว์"
 
 msgid "catch_description"
 msgstr ""
-"Attempt to tame a spirit beast to become your own. Can only have one spirit "
-"beast, but can replace lower grade with higher grade"
+"พยายามฝึกสัตว์วิญญาณให้เป็นของตน มีสัตว์วิญญาณได้เพียงตัวเดียว "
+"แต่สามารถเปลี่ยนตัวเกรดต่ำด้วยตัวเกรดสูงได้"
 
 msgid "catch_requirements"
 msgstr ""
-"Only Hundred Beasts Sect; in normal area with animals; target animal realm "
-"not higher than character"
+"เฉพาะสำนักร้อยสัตว์ ในพื้นที่ธรรมดาที่มีสัตว์ "
+"และขอบเขตของสัตว์เป้าหมายต้องไม่สูงกว่าตัวละคร"
 
 # Action: DevourPeople
 msgid "devour_people_action_name"
-msgstr "Devour People"
+msgstr "กลืนกินปุถุชน"
 
 msgid "devour_people_description"
-msgstr "Devour people to significantly increase combat power"
+msgstr "กลืนกินปุถุชนเพื่อเพิ่มพลังต่อสู้อย่างมาก"
 
 msgid "devour_people_requirements"
-msgstr "Possess Ten Thousand Souls Banner"
+msgstr "ครอบครองธงหมื่นวิญญาณ"
 
 # Action: Escape
 msgid "escape_action_name"
-msgstr "Escape"
+msgstr "หลบหนี"
 
 msgid "escape_description"
-msgstr "Escape from opponent (success rate based)"
+msgstr "หลบหนีจากคู่ต่อสู้ (ตัดสินตามอัตราความสำเร็จ)"
 
 msgid "escape_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: Hunt
 msgid "hunt_action_name"
-msgstr "Hunt"
+msgstr "ล่าสัตว์"
 
 msgid "hunt_description"
-msgstr "Hunt animals in current area to obtain animal materials"
+msgstr "ล่าสัตว์ในพื้นที่ปัจจุบันเพื่อรับวัสดุจากสัตว์"
 
 msgid "hunt_requirements"
 msgstr ""
-"In normal area with animals, and avatar's realm must be greater than or "
-"equal to animal's realm"
+"อยู่ในพื้นที่ธรรมดาที่มีสัตว์ "
+"และขอบเขตของตัวละครต้องมากกว่าหรือเท่ากับขอบเขตของสัตว์"
 
 # Action: PlunderPeople
 msgid "plunder_people_action_name"
-msgstr "Plunder People"
+msgstr "ปล้นปุถุชน"
 
 msgid "plunder_people_description"
-msgstr "Plunder people in town to obtain small amount of spirit stones"
+msgstr "ปล้นปุถุชนในเมืองเพื่อรับหินวิญญาณจำนวนเล็กน้อย"
 
 msgid "plunder_people_requirements"
-msgstr "Only in city areas, and character alignment must be 'evil'"
+msgstr "เฉพาะในเขตเมือง และฝ่ายของตัวละครต้องเป็น 'ฝ่ายมาร'"
 
 msgid "{avatar} assassinated successfully! {target} fell without any defense."
-msgstr ""
-"{avatar} assassinated successfully! {target} fell without any defense."
+msgstr "{avatar} ลอบสังหารสำเร็จ! {target} ล้มตายลงโดยไม่ทันตั้งรับ"
 
 msgid "{avatar} begins devouring people in town"
-msgstr "{avatar} begins devouring people in town"
+msgstr "{avatar} เริ่มกลืนกินปุถุชนในเมือง"
 
 msgid "{avatar} begins plundering people in town"
-msgstr "{avatar} begins plundering people in town"
+msgstr "{avatar} เริ่มปล้นปุถุชนในเมือง"
 
 msgid "{avatar} failed to tame spirit beast"
-msgstr "{avatar} failed to tame spirit beast"
+msgstr "{avatar} ฝึกสัตว์วิญญาณไม่สำเร็จ"
 
 msgid "{avatar} lurks in the shadows, attempting to assassinate {target}..."
-msgstr "{avatar} lurks in the shadows, attempting to assassinate {target}..."
+msgstr "{avatar} ซ่อนตัวอยู่ในเงามืด พยายามลอบสังหาร {target}..."

@@ -17,33 +17,33 @@ msgid ""
 "Weapon {name}'s weapon_type '{weapon_type_str}' is invalid, must be a valid "
 "weapon type"
 msgstr ""
-"Weapon {name}'s weapon_type '{weapon_type_str}' is invalid, must be a valid "
-"weapon type"
+"อาวุธ {name} มี weapon_type '{weapon_type_str}' ไม่ถูกต้อง "
+"ต้องเป็นประเภทอาวุธที่ถูกต้อง"
 
 msgid "fan"
-msgstr "Fan"
+msgstr "พัด"
 
 msgid "flute"
-msgstr "Flute"
+msgstr "ขลุ่ย"
 
 msgid "hidden_weapon"
-msgstr "Hidden Weapon"
+msgstr "อาวุธลับ"
 
 msgid "saber"
-msgstr "Saber"
+msgstr "ดาบ"
 
 msgid "spear"
-msgstr "Spear"
+msgstr "หอก"
 
 msgid "staff"
-msgstr "Staff"
+msgstr "ไม้เท้า"
 
 # Weapon Type
 msgid "sword"
-msgstr "Sword"
+msgstr "กระบี่"
 
 msgid "whip"
-msgstr "Whip"
+msgstr "แส้"
 
 msgid "zither"
-msgstr "Zither"
+msgstr "พิณ"

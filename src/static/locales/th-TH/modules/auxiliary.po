@@ -14,82 +14,85 @@ msgstr ""
 
 # Auxiliary System - Auxiliaries
 msgid " Devoured Souls: {count}"
-msgstr " Devoured Souls: {count}"
+msgstr " วิญญาณที่กลืนกิน: {count}"
 
 msgid " Devoured Souls: {count}, Battle Bonus: +{bonus}"
-msgstr " Devoured Souls: {count}, Battle Bonus: +{bonus}"
+msgstr " วิญญาณที่กลืนกิน: {count}, โบนัสพลังต่อสู้: +{bonus}"
 
 msgid "A rogue cultivator {name} has appeared in the world."
-msgstr "A rogue cultivator {name} has appeared in the world."
+msgstr "ผู้บำเพ็ญอิสระ {name} ได้ปรากฏตัวขึ้นในโลก"
 
-msgid "A rogue cultivator {name} appeared, but their lifespan was already exhausted."
-msgstr "A rogue cultivator {name} appeared, but their lifespan was already exhausted."
+msgid ""
+"A rogue cultivator {name} appeared, but their lifespan was already "
+"exhausted."
+msgstr "ผู้บำเพ็ญอิสระ {name} ปรากฏตัวขึ้น แต่อายุขัยหมดสิ้นแล้ว"
 
-msgid "{name} awakened spiritual roots, but their lifespan was already exhausted."
-msgstr "{name} awakened spiritual roots, but their lifespan was already exhausted."
+msgid ""
+"{name} awakened spiritual roots, but their lifespan was already exhausted."
+msgstr "{name} ปลุกเร้ารากวิญญาณได้สำเร็จ แต่อายุขัยกลับหมดสิ้นแล้ว"
 
 msgid "Age"
-msgstr "Age"
+msgstr "อายุ"
 
 msgid "Alignment"
-msgstr "Alignment"
+msgstr "ฝ่าย"
 
 msgid "Appearance"
-msgstr "Appearance"
+msgstr "รูปลักษณ์"
 
 msgid "Auxiliary"
-msgstr "Auxiliary"
+msgstr "อุปกรณ์เสริม"
 
 msgid "Backstory"
-msgstr "Backstory"
+msgstr "ภูมิหลัง"
 
 msgid "Backstory: {backstory}"
-msgstr "Backstory: {backstory}"
+msgstr "ภูมิหลัง: {backstory}"
 
 msgid "Fate"
-msgstr "Fate"
+msgstr "ชะตาลิขิต"
 
 msgid "Fate Revelation"
-msgstr "Fate Revelation"
+msgstr "ชะตาลิขิตปรากฏ"
 
 msgid "Current Action"
-msgstr "Current Action"
+msgstr "การกระทำปัจจุบัน"
 
 msgid "Current Action: {action}"
-msgstr "Current Action: {action}"
+msgstr "การกระทำปัจจุบัน: {action}"
 
 msgid "Current Effects"
-msgstr "Current Effects"
+msgstr "ผลปัจจุบัน"
 
 msgid "Emotion"
-msgstr "Emotion"
+msgstr "อารมณ์"
 
 msgid "Gender"
-msgstr "Gender"
+msgstr "เพศ"
 
 msgid "HP"
-msgstr "HP"
+msgstr "พลังชีวิต"
 
 msgid "Long-term Goal"
-msgstr "Long-term Goal"
+msgstr "เป้าหมายระยะยาว"
 
 msgid "Major Events"
-msgstr "Major Events"
+msgstr "เหตุการณ์สำคัญ"
 
 msgid "Materials"
-msgstr "Materials"
+msgstr "วัสดุ"
 
 msgid "Name"
-msgstr "Name"
+msgstr "ชื่อ"
 
 msgid "Nearby Avatars"
-msgstr "Nearby Avatars"
+msgstr "ตัวละครใกล้เคียง"
 
 msgid "Nickname"
-msgstr "Nickname"
+msgstr "ฉายา"
 
 msgid "{desc} (Devoured Souls: {souls})"
-msgstr "{desc} (Devoured Souls: {souls})"
+msgstr "{desc} (วิญญาณที่กลืนกิน: {souls})"
 
 msgid "{desc} (Devoured Souls: {souls}, Battle Bonus: +{bonus})"
-msgstr "{desc} (Devoured Souls: {souls}, Battle Bonus: +{bonus})"
+msgstr "{desc} (วิญญาณที่กลืนกิน: {souls}, โบนัสพลังต่อสู้: +{bonus})"

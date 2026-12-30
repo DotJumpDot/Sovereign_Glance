@@ -14,34 +14,33 @@ msgstr ""
 
 # Item exchange - general
 msgid "decided to equip it"
-msgstr "decided to equip it"
+msgstr "ตัดสินใจสวมใส่"
 
 msgid "decided to keep current equipment"
-msgstr "decided to keep current equipment"
+msgstr "ตัดสินใจเก็บอุปกรณ์เดิมไว้"
 
 msgid "decided to keep current technique"
-msgstr "decided to keep current technique"
+msgstr "ตัดสินใจเก็บเคล็ดวิชาเดิมไว้"
 
 msgid "decided to learn it"
-msgstr "decided to learn it"
+msgstr "ตัดสินใจฝึกฝน"
 
 msgid "item_verb_consume"
-msgstr "consume"
+msgstr "รับประทาน"
 
 msgid "item_verb_consumed"
-msgstr "consumed"
+msgstr "รับประทานแล้ว"
 
 msgid "{name} discarded {item_name}."
-msgstr "{name} discarded {item_name}."
+msgstr "{name} ละทิ้ง{item_name}"
 
 msgid "{name} equipped {grade}{label} '{item_name}'."
-msgstr "{name} equipped {grade}{label} '{item_name}'."
+msgstr "{name} สวมใส่ {grade}{label} '{item_name}'"
 
 # Item exchange - detailed messages
 msgid "{name} obtained {grade}{label} '{item_name}' and equipped it."
-msgstr "{name} obtained {grade}{label} '{item_name}' and equipped it."
+msgstr "{name} ได้รับ {grade}{label} '{item_name}' และสวมใส่แล้ว"
 
 msgid ""
 "{name} sold the newly obtained {item_name}, earning {price} spirit stones."
-msgstr ""
-"{name} sold the newly obtained {item_name}, earning {price} spirit stones."
+msgstr "{name} ขาย{item_name}ที่เพิ่งได้รับ ได้รับ {price} หินวิญญาณ"

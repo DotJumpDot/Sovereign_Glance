@@ -8,25 +8,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "OPPORTUNITY_BOON_LUCK_TITLE"
-msgstr "Heavenly Favor"
+msgstr "ฟ้าโปรดปราน"
 
 msgid "OPPORTUNITY_BOON_LUCK_DESC"
-msgstr "A thread of heavenly mystery tempers fate, slightly increasing luck."
+msgstr "เส้นด้ายแห่งลิขิตฟ้าขัดเกลาชะตา โชควาสนาเพิ่มขึ้นเล็กน้อย"
 
 msgid "OPPORTUNITY_BOON_LIFESPAN_TITLE"
-msgstr "Longevity Insight"
+msgstr "โอกาสยืดอายุขัย"
 
 msgid "OPPORTUNITY_BOON_LIFESPAN_DESC"
-msgstr "Spiritual insight enters the body, slightly increasing lifespan."
+msgstr "โอกาสวิญญาณเข้าสู่กาย อายุขัยเพิ่มขึ้นเล็กน้อย"
 
 msgid "OPPORTUNITY_BOON_CULTIVATION_TITLE"
-msgstr "Dao Afterglow"
+msgstr "เสียงกังวานแห่งเต๋า"
 
 msgid "OPPORTUNITY_BOON_CULTIVATION_DESC"
-msgstr "The mind clears, making cultivation easier for several years."
+msgstr "จิตใจแจ่มใส ทำให้การบำเพ็ญในหลายปีข้างหน้าง่ายขึ้น"
 
 msgid "OPPORTUNITY_BOON_BODY_TITLE"
-msgstr "Spiritual Tempering"
+msgstr "หลอมกายาด้วยวิญญาณ"
 
 msgid "OPPORTUNITY_BOON_BODY_DESC"
-msgstr "Spiritual force tempers the body, improving combat strength for several years."
+msgstr "พลังวิญญาณหล่อหลอมกายา พลังต่อสู้เพิ่มขึ้นในหลายปีข้างหน้า"

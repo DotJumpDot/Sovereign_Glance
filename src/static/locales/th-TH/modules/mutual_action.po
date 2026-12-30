@@ -13,254 +13,253 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid ", sell old {label}『{old_name}』"
-msgstr ", sell old {label}『{old_name}』"
+msgstr ", ขาย{label}เก่า『{old_name}』"
 
 msgid ", {replace} old {label}『{old_name}』"
-msgstr ", {replace} old {label}『{old_name}』"
+msgstr ", {replace}{label}เก่า『{old_name}』"
 
 msgid "Already lovers"
-msgstr "Already lovers"
+msgstr "เป็นคู่บำเพ็ญกันแล้ว"
 
 msgid "Already sworn siblings"
-msgstr "Already sworn siblings"
+msgstr "เป็นพี่น้องร่วมสาบานกันแล้ว"
 
 # MutualAction: Confess
 msgid "confess_action_name"
-msgstr "Confess"
+msgstr "สารภาพรัก"
 
 msgid "confess_description"
 msgstr ""
-"Confess love to a target within interaction range. If accepted, they become "
-"lovers."
+"สารภาพรักต่อเป้าหมายที่อยู่ในระยะมีปฏิสัมพันธ์ หากอีกฝ่ายรับไว้ "
+"ทั้งสองจะได้เป็นคู่บำเพ็ญกัน"
 
 msgid "confess_requirements"
-msgstr "Target within interaction range, and not already lovers."
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์ และยังไม่ได้เป็นคู่บำเพ็ญกัน"
 
 msgid "confess_story_prompt"
 msgstr ""
-"Describe the process of {initiator} confessing their love to {target}. "
-"Include their inner feelings and the atmosphere. If accepted, describe the "
-"romance of them becoming lovers. If rejected, describe the gentle refusal "
-"and regret."
+"บรรยายกระบวนการที่ {initiator} สารภาพรักต่อ {target} "
+"รวมถึงความรู้สึกในใจและบรรยากาศของเหตุการณ์ หากอีกฝ่ายรับไว้ "
+"ให้บรรยายความโรแมนติกของการที่ทั้งสองได้เป็นคู่บำเพ็ญกัน หากถูกปฏิเสธ "
+"ให้บรรยายการปฏิเสธอย่างอ่อนโยนและความเสียใจ"
 
 # MutualAction: Conversation
 msgid "conversation_action_name"
-msgstr "Conversation"
+msgstr "พูดคุย"
 
 msgid "conversation_description"
-msgstr "Have an exchange conversation with other"
+msgstr "แลกเปลี่ยนพูดคุยกับอีกฝ่าย"
 
 msgid "conversation_requirements"
-msgstr "Target within interaction range"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์"
 
 # MutualAction: DriveAway
 msgid "drive_away_action_name"
-msgstr "Drive Away"
+msgstr "ขับไล่"
 
 msgid "drive_away_description"
-msgstr "Intimidate opponent to leave this place with force"
+msgstr "ข่มขู่คู่ต่อสู้ด้วยกำลังให้ออกไปจากที่นี่"
 
 msgid "drive_away_requirements"
-msgstr "Target within interaction range; cannot execute consecutively"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; ไม่สามารถทำติดต่อกันได้"
 
 msgid "feedback_talk"
-msgstr "Talk"
+msgstr "ยอมรับการชวนคุย"
 
 msgid "feedback_yield"
-msgstr "Yield"
+msgstr "ยอมตาม"
 
 # MutualAction: Gift
 msgid "gift_action_name"
-msgstr "Gift"
+msgstr "มอบของขวัญ"
 
 msgid "gift_description"
 msgstr ""
-"Gift spirit stones or items to other. Use 'item_id' parameter: Item ID (int)"
-" or 'SPIRIT_STONE'."
+"มอบหินวิญญาณหรือสิ่งของให้ผู้อื่น ใช้พารามิเตอร์ 'item_id': รหัสสิ่งของ "
+"(ตัวเลข) หรือ 'SPIRIT_STONE'"
 
 msgid "gift_requirements"
 msgstr ""
-"Initiator possesses the item; target within interaction range; elixirs "
-"cannot be gifted"
+"ผู้ริเริ่มมีสิ่งของนั้นอยู่; เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; "
+"ไม่สามารถมอบโอสถเป็นของขวัญได้"
 
 # MutualAction: Impart
 msgid "impart_action_name"
-msgstr "Impart Knowledge"
+msgstr "ถ่ายทอดวิชา"
 
 msgid "impart_description"
 msgstr ""
-"Impart cultivation experience to your disciple, martial grandchild, martial "
-"sibling, child, grandchild, or friend"
+"ถ่ายทอดประสบการณ์บำเพ็ญให้แก่ศิษย์ ศิษย์หลาน พี่น้องร่วมสำนัก ลูก หลาน "
+"หรือเพื่อนของท่าน"
 
 msgid "impart_requirements"
 msgstr ""
-"Target must be your disciple, martial grandchild, martial sibling, child, "
-"grandchild, or friend; initiator level > target level + 20; target within "
-"interaction range; cannot execute consecutively"
+"เป้าหมายต้องเป็นศิษย์ ศิษย์หลาน พี่น้องร่วมสำนัก ลูก หลาน หรือเพื่อนของท่าน;"
+" ระดับผู้ริเริ่ม > ระดับเป้าหมาย + 20; เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; "
+"ไม่สามารถทำติดต่อกันได้"
 
 # MutualAction Base
 msgid "mutual_action_name"
-msgstr "Mutual Action"
+msgstr "การกระทำระหว่างกัน"
 
 msgid "mutual_action_requirements"
-msgstr "Target within interaction range"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์"
 
 # MutualAction: Attack
 msgid "mutual_attack_action_name"
-msgstr "Attack"
+msgstr "โจมตี"
 
 msgid "mutual_attack_description"
-msgstr "Attack the target"
+msgstr "โจมตีเป้าหมาย"
 
 msgid "mutual_attack_requirements"
-msgstr "Target within interaction range; cannot execute consecutively"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; ไม่สามารถทำติดต่อกันได้"
 
 # MutualAction: Occupy
 msgid "occupy_action_name"
-msgstr "Seize Cave Dwelling"
+msgstr "แย่งชิงถ้ำบำเพ็ญ"
 
 msgid "occupy_description"
 msgstr ""
-"Occupy or seize cave dwelling. Note: This may trigger a battle with the cave"
-" dwelling owner"
+"ยึดครองหรือแย่งชิงถ้ำบำเพ็ญ หมายเหตุ: "
+"การกระทำนี้อาจทำให้เกิดการต่อสู้กับเจ้าของถ้ำบำเพ็ญ"
 
 msgid "occupy_requirements"
-msgstr "Target within interaction range; cannot execute consecutively"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; ไม่สามารถทำติดต่อกันได้"
 
 msgid "occupy_story_prompt"
 msgstr ""
-"This is a battle for cave dwelling. Do not mention specific HP or damage "
-"values."
+"นี่คือการต่อสู้เพื่อชิงถ้ำบำเพ็ญ ห้ามกล่าวถึงค่า HP "
+"หรือค่าความเสียหายเป็นตัวเลขโดยเฉพาะ"
 
 # MutualAction: Spar
 msgid "spar_action_name"
-msgstr "Spar"
+msgstr "ประลองยุทธ์"
 
 msgid "spar_description"
 msgstr ""
-"Spar with target, stop at the right moment (greatly increases weapon "
-"proficiency, no damage)"
+"ประลองยุทธ์กับเป้าหมายแบบพอหอมปากหอมคอ (เพิ่มความชำนาญอาวุธอย่างมาก "
+"ไม่มีความเสียหาย)"
 
 msgid "spar_requirements"
-msgstr "Target within interaction range; cannot execute consecutively"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; ไม่สามารถทำติดต่อกันได้"
 
 msgid "spar_story_prompt"
 msgstr ""
-"This is a friendly sparring between two people, stopping at the right "
-"moment, without real harm. Focus on describing the exquisite moves of both "
-"sides and their mutual inspiration. Do not include bloody or severe injury "
-"descriptions."
+"นี่คือการประลองยุทธ์ฉันมิตรระหว่างสองคน "
+"หยุดที่จุดพอเหมาะโดยไม่มีความเสียหายที่แท้จริง "
+"เน้นบรรยายท่วงท่าอันประณีตของทั้งสองฝ่ายและการจุดประกายซึ่งกันและกัน "
+"ห้ามบรรยายภาพเลือดหรือบาดเจ็บสาหัส"
 
 msgid "spirit stones"
-msgstr "spirit stones"
+msgstr "หินวิญญาณ"
 
 msgid "swear_brotherhood_action_name"
-msgstr "Swear Brotherhood"
+msgstr "สาบานเป็นพี่น้อง"
 
 msgid "swear_brotherhood_description"
-msgstr ""
-"Propose to become sworn siblings with a cultivator in interaction range."
+msgstr "ขอสาบานเป็นพี่น้องกับผู้บำเพ็ญที่อยู่ในระยะมีปฏิสัมพันธ์"
 
 msgid "swear_brotherhood_requirements"
-msgstr "Target within interaction range; not already sworn siblings."
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์; ยังไม่ได้เป็นพี่น้องร่วมสาบานกัน"
 
 msgid "swear_brotherhood_story_prompt"
 msgstr ""
-"This is a heroic swearing of brotherhood. Describe their mutual appreciation"
-" and their vow to live and die together."
+"นี่คือการสาบานเป็นพี่น้องอย่างกล้าหาญ "
+"บรรยายความชื่นชมซึ่งกันและกันและคำสาบานที่จะอยู่ร่วมตายด้วยกัน"
 
 # MutualAction: Talk
 msgid "talk_action_name"
-msgstr "Talk"
+msgstr "ชวนคุย"
 
 msgid "talk_description"
-msgstr "Initiate a talk with someone, cannot be self"
+msgstr "เริ่มชวนใครสักคนคุย โดยเลือกตัวเองไม่ได้"
 
 msgid "talk_requirements"
-msgstr "Target within interaction range"
+msgstr "เป้าหมายอยู่ในระยะมีปฏิสัมพันธ์"
 
 msgid "{avatar1} conversation with {avatar2}: {content}"
-msgstr "{avatar1} conversation with {avatar2}: {content}"
+msgstr "{avatar1} พูดคุยกับ {avatar2}: {content}"
 
 msgid "{giver} imparts cultivation knowledge to {receiver}"
-msgstr "{giver} imparts cultivation knowledge to {receiver}"
+msgstr "{giver} ถ่ายทอดความรู้การบำเพ็ญแก่ {receiver}"
 
 msgid ""
 "{initiator} attempted to seize {target}'s cave dwelling {region}, {target} "
 "rejected and engaged in battle"
 msgstr ""
-"{initiator} attempted to seize {target}'s cave dwelling {region}, {target} "
-"rejected and engaged in battle"
+"{initiator} พยายามแย่งชิงถ้ำบำเพ็ญ {region} ของ {target} {target} "
+"ปฏิเสธและเข้าต่อสู้"
 
 msgid "{initiator} attempts to gift {item} to {target}"
-msgstr "{initiator} attempts to gift {item} to {target}"
+msgstr "{initiator} พยายามมอบ {item} ให้ {target}"
 
 msgid "{initiator} attempts to seize {region} from {host}"
-msgstr "{initiator} attempts to seize {region} from {host}"
+msgstr "{initiator} พยายามแย่งชิง {region} จาก {host}"
 
 msgid "{initiator} begins occupying unclaimed cave dwelling {region}"
-msgstr "{initiator} begins occupying unclaimed cave dwelling {region}"
+msgstr "{initiator} เริ่มยึดครองถ้ำบำเพ็ญไร้เจ้าของ {region}"
 
 msgid "{initiator} and {target} enjoyed a tea gathering"
-msgstr "{initiator} and {target} enjoyed a tea gathering"
+msgstr "{initiator} และ {target} ร่วมงานเลี้ยงน้ำชาด้วยกันอย่างเพลิดเพลิน"
 
 msgid "{initiator} and {target} played a game of chess"
-msgstr "{initiator} and {target} played a game of chess"
+msgstr "{initiator} และ {target} เล่นหมากกันหนึ่งกระดาน"
 
 msgid "{initiator} challenges {target} to spar"
-msgstr "{initiator} challenges {target} to spar"
+msgstr "{initiator} ท้าประลองยุทธ์ {target}"
 
 msgid "{initiator} confesses their love to {target}"
-msgstr "{initiator} confesses their love to {target}"
+msgstr "{initiator} สารภาพรักต่อ {target}"
 
 msgid "{initiator} forced {target} to yield {region}"
-msgstr "{initiator} forced {target} to yield {region}"
+msgstr "{initiator} บีบบังคับให้ {target} ยอมยก {region} ให้"
 
 msgid "{initiator} initiates {action} with {target}"
-msgstr "{initiator} initiates {action} with {target}"
+msgstr "{initiator} เริ่ม {action} กับ {target}"
 
 msgid "{initiator} proposes to become sworn siblings with {target}"
-msgstr "{initiator} proposes to become sworn siblings with {target}"
+msgstr "{initiator} เสนอสาบานเป็นพี่น้องกับ {target}"
 
 msgid "{initiator} successfully gifted {item} to {target}"
-msgstr "{initiator} successfully gifted {item} to {target}"
+msgstr "{initiator} มอบ {item} ให้ {target} สำเร็จแล้ว"
 
 msgid "{master} imparts cultivation knowledge to apprentice {apprentice}"
-msgstr "{master} imparts cultivation knowledge to apprentice {apprentice}"
+msgstr "{master} ถ่ายทอดความรู้การบำเพ็ญแก่ศิษย์ {apprentice}"
 
 msgid "{region} is not a cultivation area, cannot occupy"
-msgstr "{region} is not a cultivation area, cannot occupy"
+msgstr "{region} ไม่ใช่พื้นที่บำเพ็ญ ไม่สามารถยึดครองได้"
 
 msgid "{target} accepted {initiator}'s confession, they became lovers"
-msgstr "{target} accepted {initiator}'s confession, they became lovers"
+msgstr "{target} รับคำสารภาพรักของ {initiator} ทั้งสองจึงได้เป็นคู่บำเพ็ญกัน"
 
 msgid "{target} accepted {initiator}'s proposal, they became sworn siblings"
-msgstr "{target} accepted {initiator}'s proposal, they became sworn siblings"
+msgstr "{target} รับข้อเสนอของ {initiator} ทั้งสองจึงได้เป็นพี่น้องร่วมสาบาน"
 
 msgid "{target} accepted {initiator}'s talk invitation"
-msgstr "{target} accepted {initiator}'s talk invitation"
+msgstr "{target} รับคำชวนคุยของ {initiator}"
 
 msgid "{target} feedback to {initiator}: {feedback}"
-msgstr "{target}'s response to {initiator}: {feedback}"
+msgstr "{target} ตอบกลับ {initiator}: {feedback}"
 
 msgid "{avatar} occupied cave dwelling {region}"
-msgstr "{avatar} occupied cave dwelling {region}"
+msgstr "{avatar} ยึดครองถ้ำบำเพ็ญ {region}"
 
 msgid "{target} rejected {initiator}'s confession"
-msgstr "{target} rejected {initiator}'s confession"
+msgstr "{target} ปฏิเสธคำสารภาพรักของ {initiator}"
 
 msgid "{target} rejected {initiator}'s proposal to become sworn siblings"
-msgstr "{target} rejected {initiator}'s proposal to become sworn siblings"
+msgstr "{target} ปฏิเสธข้อเสนอสาบานเป็นพี่น้องของ {initiator}"
 
 msgid "{target} rejected {initiator}'s talk invitation"
-msgstr "{target} rejected {initiator}'s talk invitation"
+msgstr "{target} ปฏิเสธคำชวนคุยของ {initiator}"
 
 msgid "{target} rejected {initiator}'s gift: {item}"
-msgstr "{target} rejected {initiator}'s gift: {item}"
+msgstr "{target} ปฏิเสธของขวัญจาก {initiator}: {item}"
 
 msgid ""
 "{winner} gained slight advantage in sparring, defeated {loser}. ({winner} "
 "proficiency +{w_gain}, {loser} proficiency +{l_gain})"
 msgstr ""
-"{winner} gained slight advantage in sparring, defeated {loser}. ({winner} "
-"proficiency +{w_gain}, {loser} proficiency +{l_gain})"
+"{winner} ได้เปรียบเล็กน้อยในการประลองยุทธ์ เอาชนะ {loser} ({winner} "
+"ความชำนาญ +{w_gain}, {loser} ความชำนาญ +{l_gain})"

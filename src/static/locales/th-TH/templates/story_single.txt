@@ -1,28 +1,30 @@
-You are a novelist in a Xianxia world; you need to expand an event into a story of about 200-500 words.
+ท่านเป็นนักประพันธ์ในโลกเซียน ต้องขยายเหตุการณ์หนึ่งให้เป็นเรื่องราวความยาวประมาณ 200–500 คำ
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-The dict[AvatarName, info] of the NPCs you need to make decisions for is:
+dict[AvatarName, info] ของ NPC ที่ท่านต้องตัดสินใจแทนคือ:
 {avatar_infos}
 
-Writing style prompt: {style}
-Extra theme prompt: {story_prompt}
+คำสั่งสไตล์การเขียน: {style}
+คำสั่งธีมเพิ่มเติม: {story_prompt}
 
-The event that occurred is:
+เหตุการณ์ที่เกิดขึ้นคือ:
 {event}
-The result is:
+ผลลัพธ์คือ:
 {res}
 
-Requirements:
-- If an event participant is yao, the story text must show racial traits through movement, senses, rhythm, or value judgment. Racial description takes priority over ordinary persona; do not write yao as human cultivators with only a race label changed.
+ข้อกำหนด:
+- หากผู้ร่วมเหตุการณ์เป็นเผ่าอสูร เนื้อเรื่องต้องแสดงลักษณะของเผ่าพันธุ์ผ่านการเคลื่อนไหว ประสาทสัมผัส จังหวะ หรือการตัดสินคุณค่า ลักษณะของเผ่าพันธุ์มีความสำคัญเหนือบุคลิกทั่วไป ห้ามเขียนเผ่าอสูรให้เป็นผู้บำเพ็ญที่เป็นมนุษย์ซึ่งเพียงเปลี่ยนป้ายชื่อเผ่าพันธุ์
 
-Note: Return the results in JSON format only, in the format:
+หมายเหตุ: ส่งกลับผลลัพธ์เป็นรูปแบบ JSON เท่านั้น ในรูปแบบดังนี้:
 {{
-    "thinking": ..., // Brief reflection on the story plot
-    "story": "" // The main text of the story in the third person, in a Xianxia language style.
+    "thinking": ..., // การทบทวนโครงเรื่องอย่างย่อ
+    "story": "" // เนื้อเรื่องหลักในมุมมองบุคคลที่สาม ใช้สำนวนภาษาแบบโลกเซียน
 }}
-

@@ -13,89 +13,86 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid ", defended {region}"
-msgstr ", defended {region}"
+msgstr ", ป้องกัน {region} ไว้ได้"
 
 msgid ", successfully seized {region}"
-msgstr ", successfully seized {region}"
+msgstr ", ยึด {region} ได้สำเร็จ"
 
 msgid "Already the owner of this cave dwelling"
-msgstr "Already the owner of this cave dwelling"
+msgstr "เป็นเจ้าของถ้ำบำเพ็ญเพียรนี้อยู่แล้ว"
 
 msgid "Cannot drive away in wilderness"
-msgstr "Cannot drive away in wilderness"
+msgstr "ไม่สามารถไล่ออกได้ในเขตรกร้าง"
 
 msgid "Cannot find region: {region}"
-msgstr "Cannot find region: {region}"
+msgstr "ไม่พบภูมิภาค: {region}"
 
 msgid "Cannot initiate interaction with self"
-msgstr "Cannot initiate interaction with self"
+msgstr "ไม่สามารถโต้ตอบกับตนเองได้"
 
 msgid "Elixirs cannot be gifted"
-msgstr "Elixirs cannot be gifted"
+msgstr "ไม่สามารถมอบโอสถเป็นของขวัญได้"
 
 msgid "Gift you {item}"
-msgstr "Gift you {item}"
+msgstr "มอบ {item} ให้ท่าน"
 
 msgid "Insufficient item: {name}"
-msgstr "Insufficient item: {name}"
+msgstr "ไอเทมไม่เพียงพอ: {name}"
 
 msgid "Insufficient spirit stones (current: {current}, need: {need})"
-msgstr "Insufficient spirit stones (current: {current}, need: {need})"
+msgstr "หินวิญญาณไม่เพียงพอ (ปัจจุบัน: {current}, ต้องใช้: {need})"
 
 msgid "Item not equipped: {name}"
-msgstr "Item not equipped: {name}"
+msgstr "ยังไม่ได้สวมใส่อุปกรณ์: {name}"
 
 msgid "Item not found: {name}"
-msgstr "Item not found: {name}"
+msgstr "ไม่พบไอเทม: {name}"
 
 msgid ""
 "Level difference insufficient, need 20 levels (current gap: {diff} levels)"
-msgstr ""
-"Level difference insufficient, need 20 levels (current gap: {diff} levels)"
+msgstr "ระดับต่างกันไม่พอ ต้องต่าง 20 ระดับ (ปัจจุบันต่าง {diff} ระดับ)"
 
 msgid "Target is not your apprentice"
-msgstr "Target is not your apprentice"
+msgstr "เป้าหมายไม่ใช่ศิษย์ของท่าน"
 
 msgid ""
 "Target is not your disciple, martial grandchild, martial sibling, child, "
 "grandchild, or friend"
-msgstr ""
-"Target is not your disciple, martial grandchild, martial sibling, child, "
-"grandchild, or friend"
+msgstr "เป้าหมายไม่ใช่ศิษย์ ศิษย์รุ่นถัดไป ศิษย์ร่วมสำนัก บุตร หลาน หรือเพื่อนของท่าน"
 
 msgid "Target not within interaction range"
-msgstr "Target not within interaction range"
+msgstr "เป้าหมายไม่อยู่ในระยะโต้ตอบ"
 
 # Misfortune messages
 msgid "misfortune_event_base"
-msgstr "Encountered misfortune ({title}), {result}"
+msgstr "ประสบเคราะห์ร้าย ({title}) {result}"
 
 msgid "misfortune_result_backlash"
-msgstr "{name} cultivation regressed by {amount} points"
+msgstr "{name} พลังบำเพ็ญถอยลง {amount} แต้ม"
 
 msgid "misfortune_result_injury"
-msgstr "{name} took {damage} damage, HP remaining {current}/{max}"
+msgstr "{name} ได้รับบาดเจ็บ {damage} แต้ม, HP คงเหลือ {current}/{max}"
 
 msgid "misfortune_result_loss_spirit_stone"
-msgstr "{name} lost {amount} spirit stones"
+msgstr "{name} สูญเสียหินวิญญาณ {amount} เม็ด"
 
 msgid "misfortune_title_backlash"
-msgstr "Cultivation Backlash"
+msgstr "พลังบำเพ็ญถอยลง"
 
 msgid "misfortune_title_injury"
-msgstr "Accidental Injury"
+msgstr "บาดเจ็บโดยไม่คาดคิด"
 
 msgid "misfortune_title_loss_spirit_stone"
-msgstr "Financial Loss"
+msgstr "เสียเงินแก้เคราะห์"
 
 msgid "misfortune_title_mystery"
-msgstr "Mysterious Misfortune"
+msgstr "เคราะห์ร้ายลึกลับ"
 
 msgid "{name} cultivation regressed by {amount} points"
-msgstr "{name} cultivation regressed by {amount} points"
+msgstr "{name} พลังบำเพ็ญถอยลง {amount} แต้ม"
 
 msgid "{name} lost {amount} spirit stones"
-msgstr "{name} lost {amount} spirit stones"
+msgstr "{name} สูญเสียหินวิญญาณ {amount} เม็ด"
 
 msgid "{name} took {damage} damage, HP remaining {current}/{max}"
-msgstr "{name} took {damage} damage, HP remaining {current}/{max}"
+msgstr "{name} ได้รับความเสียหาย {damage} แต้ม, HP คงเหลือ {current}/{max}"

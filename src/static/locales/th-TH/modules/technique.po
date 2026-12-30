@@ -14,57 +14,57 @@ msgstr ""
 
 # Technique System - Techniques
 msgid " Effect: {effect_desc}"
-msgstr " Effect: {effect_desc}"
+msgstr " ผล: {effect_desc}"
 
 msgid "Cave Dwelling"
-msgstr "Cave Dwelling"
+msgstr "ถ้ำบำเพ็ญเพียร"
 
 msgid "City Region"
-msgstr "City Region"
+msgstr "เขตเมือง"
 
 msgid "Normal Region"
-msgstr "Normal Region"
+msgstr "พื้นที่ธรรมดา"
 
 msgid "Ruins"
-msgstr "Ruins"
+msgstr "ซากปรักหักพัง"
 
 msgid "dark_attribute"
-msgstr "Dark"
+msgstr "ความมืด"
 
 msgid "earth_attribute"
-msgstr "Earth"
+msgstr "ดิน"
 
 msgid "evil_attribute"
-msgstr "Evil"
+msgstr "มาร"
 
 msgid "fire_attribute"
-msgstr "Fire"
+msgstr "ไฟ"
 
 # Technique Attribute
 msgid "gold_attribute"
-msgstr "Gold"
+msgstr "ทอง"
 
 msgid "ice_attribute"
-msgstr "Ice"
+msgstr "น้ำแข็ง"
 
 # Technique Grade
 msgid "lower_grade"
-msgstr "Inferior Grade"
+msgstr "ชั้นต่ำ"
 
 msgid "middle_grade"
-msgstr "Medium Grade"
+msgstr "ชั้นกลาง"
 
 msgid "thunder_attribute"
-msgstr "Thunder"
+msgstr "สายฟ้า"
 
 msgid "upper_grade"
-msgstr "Superior Grade"
+msgstr "ชั้นเลิศ"
 
 msgid "water_attribute"
-msgstr "Water"
+msgstr "น้ำ"
 
 msgid "wind_attribute"
-msgstr "Wind"
+msgstr "ลม"
 
 msgid "wood_attribute"
-msgstr "Wood"
+msgstr "ไม้"

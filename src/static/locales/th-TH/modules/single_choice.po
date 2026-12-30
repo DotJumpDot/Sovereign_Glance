@@ -18,34 +18,34 @@ msgid ""
 "\n"
 "{choices}"
 msgstr ""
-"Current situation: {context}\n"
+"สถานการณ์ปัจจุบัน: {context}\n"
 "\n"
 "{choices}"
 
 msgid "Current {label}: {info}"
-msgstr "Current {label}: {info}"
+msgstr "{label}ปัจจุบัน: {info}"
 
 msgid "Discard '{new_name}'"
-msgstr "Discard '{new_name}'"
+msgstr "ทิ้ง '{new_name}'"
 
 msgid "Equip new {label} '{new_name}'"
-msgstr "Equip new {label} '{new_name}'"
+msgstr "สวมใส่{label}ใหม่ '{new_name}'"
 
 msgid "New {label}: {info}"
-msgstr "New {label}: {info}"
+msgstr "{label}ใหม่: {info}"
 
 msgid "Sell new {label} '{new_name}' for spirit stones, keep current"
-msgstr "Sell new {label} '{new_name}' for spirit stones, keep current"
+msgstr "ขาย{label}ใหม่ '{new_name}' แลกหินวิญญาณ และเก็บของเดิมไว้"
 
 # SingleChoice System - Item Decisions
 msgid "Accept new item"
-msgstr "Accept new item"
+msgstr "รับไอเทมใหม่"
 
 msgid "Reject new item"
-msgstr "Reject new item"
+msgstr "ปฏิเสธไอเทมใหม่"
 
 msgid "Automatically accept the new item."
-msgstr "Automatically accept the new item."
+msgstr "รับไอเทมใหม่อัตโนมัติ"
 
 # Decision Interface
 msgid ""
@@ -53,6 +53,6 @@ msgid ""
 "\n"
 "{choices}"
 msgstr ""
-"【Current Situation】: {context}\n"
+"【สถานการณ์ปัจจุบัน】: {context}\n"
 "\n"
 "{choices}"

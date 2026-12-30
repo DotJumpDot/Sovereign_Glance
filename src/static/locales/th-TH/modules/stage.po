@@ -16,15 +16,15 @@ msgid ""
 "Competition: In the auction for {item_name}, {winner_name} outbid "
 "{runner_up_name} (bid: {bid})."
 msgstr ""
-"Competition: In the auction for {item_name}, {winner_name} outbid "
-"{runner_up_name} (bid: {bid})."
+"การแข่งขัน: ในการประมูล{item_name} {winner_name} "
+"เสนอราคาสูงกว่า{runner_up_name} (ราคาเสนอ: {bid})"
 
 # Stage
 msgid "early_stage"
-msgstr "Early Stage"
+msgstr "ช่วงต้น"
 
 msgid "late_stage"
-msgstr "Late Stage"
+msgstr "ช่วงปลาย"
 
 msgid "middle_stage"
-msgstr "Middle Stage"
+msgstr "ช่วงกลาง"

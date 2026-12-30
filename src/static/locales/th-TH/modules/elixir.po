@@ -13,20 +13,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "earth_essence"
-msgstr "Earth"
+msgstr "ดิน"
 
 # Elixir System - Elixirs
 msgid "elixir_type_breakthrough"
-msgstr "Breakthrough"
+msgstr "ทะลวงขั้น"
 
 msgid "elixir_type_burn_blood"
-msgstr "Burn Blood"
+msgstr "เผาเลือด"
 
 msgid "elixir_type_heal"
-msgstr "Heal"
+msgstr "รักษาบาดแผล"
 
 msgid "elixir_type_lifespan"
-msgstr "Lifespan"
+msgstr "ยืดอายุ"
 
 msgid "fire_essence"
-msgstr "Fire"
+msgstr "ไฟ"

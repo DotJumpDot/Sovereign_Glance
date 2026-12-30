@@ -14,41 +14,41 @@ msgstr ""
 
 # Root Element
 msgid "gold_element"
-msgstr "Gold"
+msgstr "ทอง"
 
 msgid "root_dark"
-msgstr "Dark Root"
+msgstr "รากวิญญาณความมืด"
 
 msgid "root_earth"
-msgstr "Earth Root"
+msgstr "รากวิญญาณดิน"
 
 msgid "root_fire"
-msgstr "Fire Root"
+msgstr "รากวิญญาณไฟ"
 
 # Root Keys
 msgid "root_gold"
-msgstr "Gold Root"
+msgstr "รากวิญญาณทอง"
 
 msgid "root_heaven"
-msgstr "Heaven Root"
+msgstr "รากวิญญาณสวรรค์"
 
 msgid "root_ice"
-msgstr "Ice Root"
+msgstr "รากวิญญาณน้ำแข็ง"
 
 msgid "root_thunder"
-msgstr "Thunder Root"
+msgstr "รากวิญญาณสายฟ้า"
 
 msgid "root_water"
-msgstr "Water Root"
+msgstr "รากวิญญาณน้ำ"
 
 msgid "root_wind"
-msgstr "Wind Root"
+msgstr "รากวิญญาณลม"
 
 msgid "root_wood"
-msgstr "Wood Root"
+msgstr "รากวิญญาณไม้"
 
 msgid "water_element"
-msgstr "Water"
+msgstr "น้ำ"
 
 msgid "wood_element"
-msgstr "Wood"
+msgstr "ไม้"

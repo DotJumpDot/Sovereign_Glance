@@ -1,45 +1,47 @@
-You are a creator of a Xianxia world. I will provide you with an original world background and a piece of "worldview and history".
-You need to understand the worldview first, then refer to the historical context to modify the sect information and their corresponding sect-region information in this world.
-Note: the current sect system has been separated into "sect entity" and "sect region", so you may only modify the existing name/desc of each part and must not invent new structure.
-Specifically:
-- A sect entity desc should focus on sect identity, cultivation style, internal structure, core facilities, overall temperament, and latent tensions.
-- A sect region desc should focus on terrain, architecture, spatial layering, environmental anomalies, dynamic scenery, and sensory atmosphere.
-- Sect desc and sect region desc should complement each other and should not repeat the same batch of information.
+ท่านเป็นผู้สร้างโลกเซียน ข้าจะให้ภูมิหลังโลกดั้งเดิมและ "โลกทัศน์และประวัติศาสตร์" ช่วงหนึ่งแก่ท่าน
+ท่านต้องเข้าใจโลกทัศน์ก่อน จากนั้นจึงอ้างอิงบริบททางประวัติศาสตร์เพื่อแก้ไขข้อมูลสำนักและข้อมูลภูมิภาคสำนักที่สอดคล้องกันในโลกนี้
+หมายเหตุ: ระบบสำนักปัจจุบันได้แยกเป็น "เอนทิตีสำนัก" และ "ภูมิภาคสำนัก" แล้ว ดังนั้นท่านจึงแก้ไขได้เฉพาะ name/desc เดิมของแต่ละส่วนเท่านั้น และห้ามสร้างโครงสร้างใหม่ขึ้นมา
+กล่าวคือ:
+- desc ของเอนทิตีสำนักควรเน้นอัตลักษณ์ของสำนัก แนวทางการบำเพ็ญ โครงสร้างภายใน สถานที่สำคัญหลัก อุปนิสัยโดยรวม และความตึงเครียดที่ซ่อนอยู่
+- desc ของภูมิภาคสำนักควรเน้นภูมิประเทศ สถาปัตยกรรม การแบ่งชั้นของพื้นที่ ความผิดปกติของสิ่งแวดล้อม ทิวทัศน์ที่เคลื่อนไหว และบรรยากาศที่รับรู้ได้ทางประสาทสัมผัส
+- desc ของสำนักและ desc ของภูมิภาคสำนักควรเติมเต็มกันและกัน และไม่ควรกล่าวซ้ำข้อมูลชุดเดียวกัน
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-Sect Information:
+ข้อมูลสำนัก:
 {sects}
 
-Sect Region Information:
+ข้อมูลภูมิภาคสำนัก:
 {sect_regions}
 
-Based on the above information, analyze and return modification suggestions.
+จากข้อมูลข้างต้น จงวิเคราะห์และส่งกลับข้อเสนอการแก้ไข
 
-Return in JSON format:
+ส่งกลับในรูปแบบ JSON:
 {{
-    "thinking": "Analyze what kind of modifications should be made",
+    "thinking": "วิเคราะห์ว่าควรแก้ไขอย่างไร",
     "sects_change": 
         {{
-            "id": {{ // original id
-                "name": str // new name
-                "desc": desc // new desc
+            "id": {{ // id เดิม
+                "name": str // ชื่อใหม่
+                "desc": desc // คำบรรยายใหม่
             }}
         }},
-    "sect_regions_change": {{}} // dict, structure as above, for sect regions
+    "sect_regions_change": {{}} // dict โครงสร้างเหมือนข้างต้น สำหรับภูมิภาคสำนัก
 }}
 
-Requirements:
-1. "thinking" only needs to briefly explain the basis of the modification; focus on the returned results.
-2. Modifications should prioritize the worldview setting and then the historical context, and must be logically sound.
-3. If an item has no modifications, return an empty dictionary {{}}.
-4. For items to be modified, only return "name" and "desc", and no other keys.
-5. Each desc should be around 120-180 words in Chinese-length density; keep it concise but sufficiently detailed.
-6. Do not restate sect rules, prohibitions, punishments, or expulsion logic.
-7. Do not include player bonuses, numeric effects, or gameplay/mechanical explanations.
-8. Sect desc and sect region desc must have clear division of labor and should avoid repeating each other.
-
+ข้อกำหนด:
+1. "thinking" เพียงอธิบายเหตุผลพื้นฐานของการแก้ไขอย่างสั้น ๆ เน้นที่ผลลัพธ์ที่ส่งกลับ
+2. การแก้ไขควรให้น้ำหนักกับการตั้งค่าโลกทัศน์ก่อน แล้วจึงอ้างอิงบริบททางประวัติศาสตร์ และต้องสมเหตุสมผล
+3. หากรายการใดไม่มีการแก้ไข ให้ส่งกลับเป็นพจนานุกรมว่าง {{}}
+4. สำหรับรายการที่ต้องแก้ไข ให้ส่งกลับเฉพาะ "name" และ "desc" เท่านั้น และห้ามมีคีย์อื่น
+5. desc แต่ละรายการควรยาวประมาณ 120–180 คำ รักษาความกระชับแต่มีรายละเอียดเพียงพอ
+6. ห้ามกล่าวซ้ำกฎของสำนัก ข้อห้าม การลงโทษ หรือตรรกะการขับออกจากสำนัก
+7. ห้ามใส่โบนัสผู้เล่น ผลกระทบเชิงตัวเลข หรือคำอธิบายเกี่ยวกับเกมเพลย์/กลไกเกม
+8. desc ของสำนักและ desc ของภูมิภาคสำนักต้องแบ่งหน้าที่กันอย่างชัดเจน และควรหลีกเลี่ยงการกล่าวซ้ำกัน

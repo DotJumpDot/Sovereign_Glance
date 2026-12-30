@@ -18,8 +18,8 @@ only its Epic Games Store wrapper. Maintained by
 |---|---|
 | Link the folder to a new GitHub repo, upstream kept as a `src/` subtree | done 2026-12-30 |
 | Basic setup on Windows (py 3.11 venv, npm, boots with the local LLM) | done 2026-12-30 — `Docs/HOW_TO_RUN.md` |
-| Thai (`th-TH`) locale: UI, content, NPC narration | planned — glossary goes to the owner first |
-| UX/UI pass: transitions, overlays, Thai typography | planned |
+| Thai (`th-TH`) locale: UI, content, NPC narration | done 2026-12-30 — glossary v2 + full translation (`Docs/THAI_STYLE.md`, `Docs/thai/`) |
+| UX/UI pass: transitions, overlays, Thai typography | done 2026-12-30 |
 
 ## Run it
 

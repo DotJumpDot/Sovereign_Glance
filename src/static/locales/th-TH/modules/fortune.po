@@ -15,83 +15,79 @@ msgstr ""
 # Fortune Event Text - Technique
 msgid ""
 "You comprehended an upper-grade technique『{technique_name}』in your fortune."
-msgstr ""
-"You comprehended a superior-grade technique『{technique_name}』in your "
-"fortune."
+msgstr "ท่านตระหนักรู้เคล็ดวิชาชั้นเลิศ『{technique_name}』ในวาสนา"
 
 msgid "You comprehended superior technique '{technique}' during the fortune."
-msgstr "You comprehended superior technique '{technique}' during the fortune."
+msgstr "ท่านตระหนักรู้เคล็ดวิชาชั้นเลิศ '{technique}' ระหว่างประสบวาสนา"
 
 msgid ""
 "You discovered a {realm} auxiliary equipment '{auxiliary}' during the "
 "fortune."
-msgstr ""
-"You discovered a {realm} auxiliary equipment '{auxiliary}' during the "
-"fortune."
+msgstr "ท่านค้นพบอุปกรณ์เสริมขอบเขต{realm} '{auxiliary}' ระหว่างประสบวาสนา"
 
 # Fortune Event Text - Auxiliary
 msgid "You discovered a {realm} auxiliary『{auxiliary_name}』in your fortune."
-msgstr "You discovered a {realm} auxiliary『{auxiliary_name}』in your fortune."
+msgstr "ท่านค้นพบอุปกรณ์เสริมขอบเขต{realm}『{auxiliary_name}』ในวาสนาของท่าน"
 
 # Fortune - discovery intro messages
 msgid "You discovered a {realm} weapon '{weapon}' during the fortune."
-msgstr "You discovered a {realm} weapon '{weapon}' during the fortune."
+msgstr "ท่านค้นพบอาวุธขอบเขต{realm} '{weapon}' ระหว่างประสบวาสนา"
 
 # Fortune Event Text - Weapon
 msgid "You discovered a {realm} weapon『{weapon_name}』in your fortune."
-msgstr "You discovered a {realm} weapon『{weapon_name}』in your fortune."
+msgstr "ท่านค้นพบอาวุธขอบเขต{realm}『{weapon_name}』ในวาสนาของท่าน"
 
 msgid "fortune_dynamic_story_prompt"
 msgstr ""
-"The character's current realm is {realm}. They were just at {location} performing the action: [{action_desc}]. The final result is: [{result}].\n"
-"Task: Based on the character's realm, background, and the [action they were performing], please automatically deduce a reasonable, coherent, and creative reason for the fortune as a bridge to explain why this action led to this result. Describe rich environmental details and the character's psychological activities. Keep the word count between 100-200 words."
+"ขอบเขตปัจจุบันของตัวละครคือ{realm} เมื่อครู่ตัวละครอยู่ที่ {location} และกำลังทำการกระทำ: [{action_desc}] ผลลัพธ์สุดท้ายคือ: [{result}]\n"
+"ภารกิจ: จากขอบเขต พื้นหลังของตัวละคร และ [การกระทำที่ตัวละครกำลังทำ] โปรดอนุมานเหตุผลของวาสนาที่สมเหตุสมผล กลมกล่อม และสร้างสรรค์ เป็นสะพานเชื่อมเพื่ออธิบายว่าการกระทำนี้ส่งผลให้เกิดผลลัพธ์นี้ได้อย่างไร พรรณนารายละเอียดสภาพแวดล้อมอย่างสมบูรณ์และกิจกรรมทางจิตใจของตัวละคร ความยาวระหว่าง 100-200 คำ"
 
 # Fortune messages
 msgid "fortune_event_base"
-msgstr "Encountered fortune ({title}), {result}"
+msgstr "ประสบวาสนา ({title}), {result}"
 
 msgid "fortune_title_auxiliary"
-msgstr "Rare Treasure Appears"
+msgstr "สมบัติล้ำค่าปรากฏ"
 
 msgid "fortune_title_cultivation"
-msgstr "Cultivation Advancement"
+msgstr "การบำเพ็ญก้าวหน้า"
 
 msgid "fortune_title_find_master"
-msgstr "Guided by a Master"
+msgstr "ปรมาจารย์ชี้ทาง"
 
 msgid "fortune_title_mystery"
-msgstr "Mysterious Fortune"
+msgstr "วาสนาลึกลับ"
 
 msgid "fortune_title_spirit_stone"
-msgstr "Unexpected Wealth"
+msgstr "ลาภลอยไม่คาดฝัน"
 
 msgid "fortune_title_technique"
-msgstr "Technique Enlightenment"
+msgstr "บรรลุธรรมในเคล็ดวิชา"
 
 msgid "fortune_title_weapon"
-msgstr "Divine Weapon Descends"
+msgstr "อาวุธสวรรค์ประทานลงมา"
 
 msgid "unknown location"
-msgstr "unknown location"
+msgstr "สถานที่นิรนาม"
 
 msgid "wandering aimlessly"
-msgstr "wandering aimlessly"
+msgstr "ร่อนเร่ไปอย่างไร้จุดหมาย"
 
 msgid "{apprentice} became disciple of {master}"
-msgstr "{apprentice} became disciple of {master}"
+msgstr "{apprentice} เข้าเป็นศิษย์ของ {master}"
 
 # Fortune Event Text - Other Types
 msgid "{avatar_name} became disciple of {master_name}"
-msgstr "{avatar_name} became disciple of {master_name}"
+msgstr "{avatar_name} เข้าเป็นศิษย์ของ {master_name}"
 
 msgid "{avatar_name} gained {exp_gain} cultivation experience"
-msgstr "{avatar_name} gained {exp_gain} cultivation experience"
+msgstr "{avatar_name} ได้รับประสบการณ์บำเพ็ญ {exp_gain}"
 
 msgid "{avatar_name} obtained {amount} spirit stones"
-msgstr "{avatar_name} obtained {amount} spirit stones"
+msgstr "{avatar_name} ได้รับหินวิญญาณ {amount} ก้อน"
 
 msgid "{name} cultivation increased by {exp} points"
-msgstr "{name} cultivation increased by {exp} points"
+msgstr "การบำเพ็ญของ {name} เพิ่มขึ้น {exp} แต้ม"
 
 msgid "{name} obtained {amount} spirit stones"
-msgstr "{name} obtained {amount} spirit stones"
+msgstr "{name} ได้รับหินวิญญาณ {amount} ก้อน"

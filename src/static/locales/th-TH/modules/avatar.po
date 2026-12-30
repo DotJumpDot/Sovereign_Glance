@@ -15,149 +15,146 @@ msgstr ""
 # Avatar System
 # Field Labels (info_dict keys)
 msgid "Origin"
-msgstr "Origin"
+msgstr "พื้นเพ"
 
 msgid "Origin: {origin}"
-msgstr "Origin: {origin}"
+msgstr "พื้นเพ: {origin}"
 
 msgid "Orthodoxy"
-msgstr "Orthodoxy"
+msgstr "สายธรรม"
 
 msgid "Ranking"
-msgstr "Ranking"
+msgstr "อันดับ"
 
 msgid "Realm"
-msgstr "Realm"
+msgstr "ขอบเขต"
 
 msgid "Recent Events"
-msgstr "Recent Events"
+msgstr "เหตุการณ์ล่าสุด"
 
 msgid "Region"
-msgstr "Region"
+msgstr "พื้นที่"
 
 msgid "Relations"
-msgstr "Relations"
+msgstr "ความสัมพันธ์"
 
 msgid "Sect"
-msgstr "Sect"
+msgstr "สำนัก"
 
 msgid "Short-term Goal"
-msgstr "Short-term Goal"
+msgstr "เป้าหมายระยะสั้น"
 
 msgid "Spirit Animal"
-msgstr "Spirit Animal"
+msgstr "สัตว์วิญญาณ"
 
 msgid "Spirit Stones"
-msgstr "Spirit Stones"
+msgstr "หินวิญญาณ"
 
 msgid "Technique"
-msgstr "Technique"
+msgstr "เคล็ดวิชา"
 
 msgid "Traits"
-msgstr "Traits"
+msgstr "อุปนิสัย"
 
 msgid "Weapon"
-msgstr "Weapon"
+msgstr "อาวุธ"
 
 msgid "appearance_10_desc_female"
-msgstr ""
-"Your beauty is so breathtaking that one remembers you at a single glance."
+msgstr "ความงามของท่านชวนตะลึง เพียงชำเลืองเดียวก็จดจำไม่ลืม"
 
 msgid "appearance_10_desc_male"
-msgstr "You are so beautiful that you seem otherworldly."
+msgstr "ท่านงดงามราวกับไม่ใช่ผู้อยู่บนโลกใบนี้"
 
 msgid "appearance_10_name"
-msgstr "Breathtaking"
+msgstr "งามตะลึง"
 
 msgid "appearance_1_desc_female"
-msgstr "You are very ugly, with discordant features, making people avoid you."
+msgstr "ท่านอัปลักษณ์ยิ่งนัก เครื่องหน้าไม่ลงตัวจนผู้คนพากันหลบเลี่ยง"
 
 msgid "appearance_1_desc_male"
-msgstr "You are very ugly, with discordant features, often drawing stares."
+msgstr "ท่านอัปลักษณ์ยิ่งนัก เครื่องหน้าไม่ลงตัว มักถูกผู้คนจ้องมอง"
 
 # Automatically added missing keys
 msgid "appearance_1_name"
-msgstr "Hideous"
+msgstr "อัปลักษณ์"
 
 msgid "appearance_2_desc_female"
-msgstr "Your appearance is crude, with some features appearing quite abrupt."
+msgstr "รูปลักษณ์ของท่านหยาบกระด้าง เครื่องหน้าบางส่วนดูโดดจนสะดุดตา"
 
 msgid "appearance_2_desc_male"
-msgstr "Your appearance is crude, with some features appearing quite abrupt."
+msgstr "รูปลักษณ์ของท่านหยาบกระด้าง เครื่องหน้าบางส่วนดูโดดจนสะดุดตา"
 
 msgid "appearance_2_name"
-msgstr "Ugly"
+msgstr "น่าเกลียด"
 
 msgid "appearance_3_desc_female"
-msgstr "Your appearance is mediocre and not very pleasant to look at."
+msgstr "รูปลักษณ์ของท่านธรรมดาสามัญ มองแล้วไม่ค่อยสบายตา"
 
 msgid "appearance_3_desc_male"
-msgstr "Your appearance is mediocre and not very pleasant to look at."
+msgstr "รูปลักษณ์ของท่านธรรมดาสามัญ มองแล้วไม่ค่อยสบายตา"
 
 msgid "appearance_3_name"
-msgstr "Coarse"
+msgstr "หยาบกระด้าง"
 
 msgid "appearance_4_desc_female"
-msgstr "You look very ordinary, easily lost in a crowd."
+msgstr "ท่านดูธรรมดาสามัญยิ่ง กลืนหายไปกับฝูงชนได้ง่ายนัก"
 
 msgid "appearance_4_desc_male"
-msgstr "You look very ordinary, easily lost in a crowd."
+msgstr "ท่านดูธรรมดาสามัญยิ่ง กลืนหายไปกับฝูงชนได้ง่ายนัก"
 
 msgid "appearance_4_name"
-msgstr "Plain"
+msgstr "ธรรมดา"
 
 msgid "appearance_5_desc_female"
-msgstr "You have delicate features and are quite pleasant to look at."
+msgstr "ท่านมีเครื่องหน้าละเอียดอ่อน มองแล้วสบายตานัก"
 
 msgid "appearance_5_desc_male"
-msgstr "You have delicate features and are quite pleasant to look at."
+msgstr "ท่านมีเครื่องหน้าละเอียดอ่อน มองแล้วสบายตานัก"
 
 msgid "appearance_5_name"
-msgstr "Delicate"
+msgstr "งามละมุน"
 
 msgid "appearance_6_desc_female"
-msgstr "You have regular features and look very energetic."
+msgstr "ท่านมีเครื่องหน้าลงตัว แลดูมีชีวิตชีวายิ่ง"
 
 msgid "appearance_6_desc_male"
-msgstr "You have regular features and look very energetic."
+msgstr "ท่านมีเครื่องหน้าลงตัว แลดูมีชีวิตชีวายิ่ง"
 
 msgid "appearance_6_name"
-msgstr "Elegant"
+msgstr "สง่างาม"
 
 msgid "appearance_7_desc_female"
-msgstr "You are very beautiful and eye-catching."
+msgstr "ท่านงดงามยิ่งนัก สะดุดตาผู้พบเห็น"
 
 msgid "appearance_7_desc_male"
-msgstr "You are very handsome, with a high head-turning rate."
+msgstr "ท่านหล่อเหลายิ่งนัก เห็นแล้วผู้คนมักหันมามองไม่ขาดสาย"
 
 msgid "appearance_7_name"
-msgstr "Handsome/Beautiful"
+msgstr "งามหล่อเหลา"
 
 msgid "appearance_8_desc_female"
-msgstr "You are so beautiful that it's stunning."
+msgstr "ท่านงดงามจนผู้พบเห็นตะลึง"
 
 msgid "appearance_8_desc_male"
-msgstr ""
-"You have an outstanding appearance and are eye-catching wherever you go."
+msgstr "ท่านมีรูปลักษณ์โดดเด่น ไปที่ใดก็เป็นที่สะดุดตา"
 
 msgid "appearance_8_name"
-msgstr "Stunning"
+msgstr "งามล่มเมือง"
 
 msgid "appearance_9_desc_female"
-msgstr "Your beauty is breathtaking, almost unforgettable at first sight."
+msgstr "ความงามของท่านชวนตะลึง เห็นครั้งแรกก็แทบลืมไม่ลง"
 
 msgid "appearance_9_desc_male"
-msgstr "Both your looks and aura are top-tier, often attracting side glances."
+msgstr ""
+"ทั้งรูปลักษณ์และรัศมีของท่านล้วนอยู่ระดับสูงสุด มักทำให้ผู้คนชำเลืองมอง"
 
 msgid "appearance_9_name"
-msgstr "Exquisite"
+msgstr "งามไร้ที่ติ"
 
 msgid "daughter"
-msgstr "daughter"
+msgstr "ลูกสาว"
 
 msgid ""
 "{name} has awakened their spiritual roots and embarked on the path of "
 "cultivation."
-msgstr ""
-"{name} has awakened their spiritual roots and embarked on the path of "
-"cultivation."
+msgstr "{name} ได้ปลุกเร้ารากวิญญาณและก้าวย่างเข้าสู่เส้นทางการบำเพ็ญเซียน"

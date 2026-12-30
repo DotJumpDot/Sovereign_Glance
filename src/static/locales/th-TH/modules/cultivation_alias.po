@@ -7,124 +7,124 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "cultivation_alias.profile.dao"
-msgstr "Daoist"
+msgstr "วิถีเต๋า"
 
 msgid "cultivation_alias.profile.sanxiu"
-msgstr "Rogue Cultivator"
+msgstr "ผู้บำเพ็ญอิสระ"
 
 msgid "cultivation_alias.profile.wu"
-msgstr "Martial Path"
+msgstr "วิถีบู๊"
 
 msgid "cultivation_alias.profile.confucianism"
-msgstr "Confucian Path"
+msgstr "วิถีขงจื่อ"
 
 msgid "cultivation_alias.profile.buddhism"
-msgstr "Buddhist Path"
+msgstr "วิถีพุทธ"
 
 msgid "cultivation_alias.profile.yao"
-msgstr "Yao"
+msgstr "เผ่าอสูร"
 
 msgid "cultivation_alias.dao.realm.qi_refinement"
-msgstr "Qi Refinement"
+msgstr "กลั่นลมปราณ"
 
 msgid "cultivation_alias.dao.realm.foundation_establishment"
-msgstr "Foundation Establishment"
+msgstr "สร้างฐานราก"
 
 msgid "cultivation_alias.dao.realm.core_formation"
-msgstr "Core Formation"
+msgstr "ก่อแก่นทอง"
 
 msgid "cultivation_alias.dao.realm.nascent_soul"
-msgstr "Nascent Soul"
+msgstr "กำเนิดทารกวิญญาณ"
 
 msgid "cultivation_alias.dao.stage.early"
-msgstr " Early Stage"
+msgstr " ช่วงต้น"
 
 msgid "cultivation_alias.dao.stage.middle"
-msgstr " Middle Stage"
+msgstr " ช่วงกลาง"
 
 msgid "cultivation_alias.dao.stage.late"
-msgstr " Late Stage"
+msgstr " ช่วงปลาย"
 
 msgid "cultivation_alias.wu.realm.qi_refinement"
-msgstr "Body Tempering"
+msgstr "หลอมกายา"
 
 msgid "cultivation_alias.wu.realm.foundation_establishment"
-msgstr "Tendon-Tempering"
+msgstr "หล่อเส้นเอ็น"
 
 msgid "cultivation_alias.wu.realm.core_formation"
-msgstr "Martial Master"
+msgstr "ปรมาจารย์"
 
 msgid "cultivation_alias.wu.realm.nascent_soul"
-msgstr "Martial Saint"
+msgstr "จอมยุทธ์ศักดิ์สิทธิ์"
 
 msgid "cultivation_alias.wu.stage.early"
-msgstr ", Initial Attainment"
+msgstr ", บรรลุขั้นต้น"
 
 msgid "cultivation_alias.wu.stage.middle"
-msgstr ", Mid Attainment"
+msgstr ", บรรลุขั้นกลาง"
 
 msgid "cultivation_alias.wu.stage.late"
-msgstr ", Great Attainment"
+msgstr ", บรรลุขั้นใหญ่"
 
 msgid "cultivation_alias.confucianism.realm.qi_refinement"
-msgstr "Vital Qi Cultivation"
+msgstr "หล่อเลี้ยงลมปราณ"
 
 msgid "cultivation_alias.confucianism.realm.foundation_establishment"
-msgstr "Principle Illumination"
+msgstr "แจ่มแจ้งหลักธรรม"
 
 msgid "cultivation_alias.confucianism.realm.core_formation"
-msgstr "Mandate Establishment"
+msgstr "สถาปนาชีวิต"
 
 msgid "cultivation_alias.confucianism.realm.nascent_soul"
-msgstr "Great Scholar"
+msgstr "มหาปราชญ์"
 
 msgid "cultivation_alias.confucianism.stage.early"
-msgstr ", Early Realm"
+msgstr ", ขั้นต้น"
 
 msgid "cultivation_alias.confucianism.stage.middle"
-msgstr ", Middle Realm"
+msgstr ", ขั้นกลาง"
 
 msgid "cultivation_alias.confucianism.stage.late"
-msgstr ", Completion"
+msgstr ", สมบูรณ์"
 
 msgid "cultivation_alias.buddhism.realm.qi_refinement"
-msgstr "Novice Monk"
+msgstr "สามเณร"
 
 msgid "cultivation_alias.buddhism.realm.foundation_establishment"
-msgstr "Monk"
+msgstr "ภิกษุ"
 
 msgid "cultivation_alias.buddhism.realm.core_formation"
-msgstr "Arhat"
+msgstr "พระอรหันต์"
 
 msgid "cultivation_alias.buddhism.realm.nascent_soul"
-msgstr "Bodhisattva"
+msgstr "พระโพธิสัตว์"
 
 msgid "cultivation_alias.buddhism.stage.early"
-msgstr ", Early Realm"
+msgstr ", ขั้นต้น"
 
 msgid "cultivation_alias.buddhism.stage.middle"
-msgstr ", Middle Realm"
+msgstr ", ขั้นกลาง"
 
 msgid "cultivation_alias.buddhism.stage.late"
-msgstr ", Completion"
+msgstr ", สมบูรณ์"
 
 msgid "cultivation_alias.yao.realm.qi_refinement"
-msgstr "Spirit Awakening"
+msgstr "เปิดวิญญาณ"
 
 msgid "cultivation_alias.yao.realm.foundation_establishment"
-msgstr "Form Transformation"
+msgstr "แปลงกาย"
 
 msgid "cultivation_alias.yao.realm.core_formation"
-msgstr "Demon Core"
+msgstr "แก่นอสูร"
 
 msgid "cultivation_alias.yao.realm.nascent_soul"
-msgstr "Demon King"
+msgstr "ราชาอสูร"
 
 msgid "cultivation_alias.yao.stage.early"
-msgstr " Early Stage"
+msgstr " ช่วงต้น"
 
 msgid "cultivation_alias.yao.stage.middle"
-msgstr " Middle Stage"
+msgstr " ช่วงกลาง"
 
 msgid "cultivation_alias.yao.stage.late"
-msgstr " Late Stage"
+msgstr " ช่วงปลาย"

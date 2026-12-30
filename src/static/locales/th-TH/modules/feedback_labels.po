@@ -15,145 +15,143 @@ msgstr ""
 msgid ""
 "\n"
 "--- Current Effects Detail ---"
-msgstr ""
-"\n"
-"--- Current Effects Detail ---"
+msgstr "\n--- รายละเอียดเอฟเฟกต์ปัจจุบัน ---"
 
 msgid "Contains elements: {elements}"
-msgstr "Contains elements: {elements}"
+msgstr "มีธาตุ: {elements}"
 
 msgid "Identity: {identity}"
-msgstr "Identity: {identity}"
+msgstr "ตัวตน: {identity}"
 
 msgid "No additional effects"
-msgstr "No additional effects"
+msgstr "ไม่มีเอฟเฟกต์เพิ่มเติม"
 
 msgid "Performing {action}"
-msgstr "Performing {action}"
+msgstr "กำลัง{action}"
 
 msgid "Realm: {realm}"
-msgstr "Realm: {realm}"
+msgstr "ขอบเขต: {realm}"
 
 # Feedback labels
 msgid "feedback_accept"
-msgstr "Accept"
+msgstr "ยอมรับ"
 
 msgid "feedback_attack"
-msgstr "Stand and fight"
+msgstr "รับศึก"
 
 msgid "feedback_escape"
-msgstr "Escape"
+msgstr "หลบหนี"
 
 msgid "feedback_move_away_from_avatar"
-msgstr "Attempt to move away"
+msgstr "พยายามถอยห่าง"
 
 msgid "feedback_move_away_from_region"
-msgstr "Leave this place"
+msgstr "ออกจากที่นี่"
 
 msgid "feedback_reject"
-msgstr "Reject"
+msgstr "ปฏิเสธ"
 
 msgid "Goldfinger"
-msgstr "Goldfinger"
+msgstr "พรสวรรค์พิเศษ"
 
 msgid "{avatar} attempted to escape from {target}: {result}"
-msgstr "{avatar} attempted to escape from {target}: {result}"
+msgstr "{avatar} พยายามหลบหนีจาก {target}: {result}"
 
 msgid "{avatar} attempts to escape from {target}"
-msgstr "{avatar} attempts to escape from {target}"
+msgstr "{avatar} พยายามหลบหนีจาก {target}"
 
 msgid "{avatar} attempts to tame spirit beast at {location}"
-msgstr "{avatar} attempts to tame spirit beast at {location}"
+msgstr "{avatar} พยายามฝึกสัตว์วิญญาณที่ {location}"
 
 msgid "{avatar} begins harvesting at {location}"
-msgstr "{avatar} begins harvesting at {location}"
+msgstr "{avatar} เริ่มเก็บเกี่ยวที่ {location}"
 
 msgid "{avatar} begins hunting at {location}"
-msgstr "{avatar} begins hunting at {location}"
+msgstr "{avatar} เริ่มล่าสัตว์ที่ {location}"
 
 msgid "{avatar} begins leaving {region}"
-msgstr "{avatar} begins leaving {region}"
+msgstr "{avatar} เริ่มออกจาก {region}"
 
 msgid "{avatar} begins mining at {location}"
-msgstr "{avatar} begins mining at {location}"
+msgstr "{avatar} เริ่มขุดแร่ที่ {location}"
 
 msgid "{avatar} begins moving away from {target}"
-msgstr "{avatar} begins moving away from {target}"
+msgstr "{avatar} เริ่มถอยห่างจาก {target}"
 
 msgid "{avatar} begins moving toward {direction}"
-msgstr "{avatar} begins moving toward {direction}"
+msgstr "{avatar} เริ่มเคลื่อนไปทาง{direction}"
 
 msgid "{avatar} begins moving toward {region}"
-msgstr "{avatar} begins moving toward {region}"
+msgstr "{avatar} เริ่มเคลื่อนไปยัง {region}"
 
 msgid "{avatar} begins moving toward {target}"
-msgstr "{avatar} begins moving toward {target}"
+msgstr "{avatar} เริ่มเคลื่อนไปยัง {target}"
 
 msgid "{avatar} begins nurturing {weapon}"
-msgstr "{avatar} begins nurturing {weapon}"
+msgstr "{avatar} เริ่มบำรุง{weapon}"
 
 msgid "{avatar} begins respiring at {location}, {efficiency}"
-msgstr "{avatar} begins respiring at {location}, {efficiency}"
+msgstr "{avatar} เริ่มฝึกลมหายใจที่ {location}, {efficiency}"
 
 msgid "{avatar} begins resting and healing at {location}"
-msgstr "{avatar} begins resting and healing at {location}"
+msgstr "{avatar} เริ่มพักผ่อนรักษาบาดแผลที่ {location}"
 
 msgid "{avatar} breakthrough result: {result}"
-msgstr "{avatar} breakthrough result: {result}"
+msgstr "{avatar} ผลการทะลวงขั้น: {result}"
 
 msgid "tribulation_inner_demon"
-msgstr "inner demon"
+msgstr "เคราะห์จิตมาร"
 
 msgid "tribulation_lightning_tribulation"
-msgstr "lightning"
+msgstr "เคราะห์สายฟ้า"
 
 msgid "tribulation_body_reforging"
-msgstr "body"
+msgstr "เคราะห์กายา"
 
 msgid "tribulation_vengeance"
-msgstr "vengeance"
+msgstr "เคราะห์การแก้แค้น"
 
 msgid "tribulation_love_tribulation"
-msgstr "love"
+msgstr "เคราะห์ความรัก"
 
 msgid "tribulation_solar_force"
-msgstr "solar force"
+msgstr "เคราะห์หยางแข็ง"
 
 msgid "tribulation_thunderflame"
-msgstr "thunderflame"
+msgstr "เคราะห์สายฟ้าเพลิง"
 
 msgid "tribulation_wind_disaster"
-msgstr "windstorm"
+msgstr "เคราะห์วายุ"
 
 msgid "tribulation_nether_prison"
-msgstr "nether prison"
+msgstr "เคราะห์คุกนรก"
 
 msgid "tribulation_demonic_tribulation"
-msgstr "demonic"
+msgstr "เคราะห์มาร"
 
 msgid "{avatar} encountered {calamity} tribulation, breakthrough {result}"
-msgstr "{avatar} encountered {calamity} tribulation, breakthrough {result}"
+msgstr "{avatar} เผชิญ{calamity}, ทะลวงขั้น{result}"
 
 msgid "{avatar} finished harvesting, obtained: {materials}"
-msgstr "{avatar} finished harvesting, obtained: {materials}"
+msgstr "{avatar} เก็บเกี่ยวเสร็จสิ้น ได้รับ: {materials}"
 
 msgid "{avatar} finished hunting, obtained: {materials}"
-msgstr "{avatar} finished hunting, obtained: {materials}"
+msgstr "{avatar} ล่าสัตว์เสร็จสิ้น ได้รับ: {materials}"
 
 msgid "{avatar} finished mining, obtained: {materials}"
-msgstr "{avatar} finished mining, obtained: {materials}"
+msgstr "{avatar} ขุดแร่เสร็จสิ้น ได้รับ: {materials}"
 
 msgid "{avatar} finished moving toward {direction}"
-msgstr "{avatar} finished moving toward {direction}"
+msgstr "{avatar} เคลื่อนไปทาง{direction}เสร็จสิ้น"
 
 msgid "{avatar} spent {price} spirit stones in town, {action} {item}{suffix}"
-msgstr "{avatar} spent {price} spirit stones in town, {action} {item}{suffix}"
+msgstr "{avatar} ใช้ {price} หินวิญญาณในเมือง {action} {item}{suffix}"
 
 msgid "{avatar} starts {action}"
-msgstr "{avatar} starts {action}"
+msgstr "{avatar} เริ่ม {action}"
 
 msgid "{label}: {names}"
-msgstr "{label}: {names}"
+msgstr "{label} ได้แก่ {names}"
 
 # Complex Formatted String (get_other_avatar_info)
 msgid ""
@@ -161,17 +159,13 @@ msgid ""
 "{sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: "
 "{goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, "
 "HP: {hp}"
-msgstr ""
-"{name}, Nickname: {nickname}, Realm: {realm}, Relation: {relation}, Sect: "
-"{sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: "
-"{goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, "
-"HP: {hp}"
+msgstr "{name}, ชื่อเล่น: {nickname}, ขอบเขต: {realm}, ความสัมพันธ์: {relation}, สำนัก: {sect}, ฝ่าย: {alignment}, รูปลักษณ์: {appearance}, พรสวรรค์พิเศษ: {goldfinger}, เคล็ดวิชา: {technique}, อาวุธ: {weapon}, อุปกรณ์เสริม: {aux}, HP: {hp}"
 
 msgid "{name}, Realm: {realm}"
-msgstr "{name}, Realm: {realm}"
+msgstr "{name}, ขอบเขต: {realm}"
 
 msgid "{region} does not sell {item}"
-msgstr "{region} does not sell {item}"
+msgstr "{region} ไม่ขาย {item}"
 
 msgid "{sect} {rank}"
-msgstr "{sect} {rank}"
+msgstr "{sect} ตำแหน่ง {rank}"

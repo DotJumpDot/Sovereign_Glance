@@ -13,164 +13,163 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "bought"
-msgstr "bought"
+msgstr "ซื้อแล้ว"
 
 msgid "bought and consumed"
-msgstr "bought and consumed"
+msgstr "ซื้อและกินแล้ว"
 
 msgid "bought and equipped"
-msgstr "bought and equipped"
+msgstr "ซื้อและสวมใส่แล้ว"
 
 # Action: Buy
 msgid "buy_action_name"
-msgstr "Buy"
+msgstr "ซื้อ"
 
 msgid "buy_description"
-msgstr "Buy items/equipment/elixirs in town"
+msgstr "ซื้อสิ่งของ อุปกรณ์ และโอสถในเมือง"
 
 msgid "buy_requirements"
-msgstr "In town and have enough money"
+msgstr "อยู่ในเมืองและมีเงินเพียงพอ"
 
 # Action: HelpPeople
 msgid "help_people_action_name"
-msgstr "Help People"
+msgstr "ช่วยเหลือปุถุชน"
 
 msgid "help_people_description"
-msgstr "Help people in town, consumes small amount of spirit stones"
+msgstr "ช่วยเหลือปุถุชนในเมือง ใช้หินวิญญาณจำนวนเล็กน้อย"
 
 msgid "help_people_requirements"
-msgstr "Only in city areas, and have enough spirit stones"
+msgstr "เฉพาะในเขตเมือง และมีหินวิญญาณเพียงพอ"
 
 # Action: Mine
 msgid "mine_action_name"
-msgstr "Mine"
+msgstr "ขุดแร่"
 
 msgid "mine_description"
-msgstr "Mine ore veins in current area to obtain ore materials"
+msgstr "ขุดแหล่งแร่ในพื้นที่ปัจจุบันเพื่อให้ได้วัสดุแร่"
 
 msgid "mine_requirements"
 msgstr ""
-"In normal area with ore veins, and avatar's realm must be greater than or "
-"equal to vein's realm"
+"อยู่ในพื้นที่ปกติที่มีแหล่งแร่ "
+"และขอบเขตของตัวละครต้องไม่ต่ำกว่าขอบเขตของแหล่งแร่"
 
 # Action: Move (Base)
 msgid "move_action_name"
-msgstr "Move"
+msgstr "เคลื่อนที่"
 
 # Action: MoveAwayFromAvatar
 msgid "move_away_from_avatar_action_name"
-msgstr "Move Away from Character"
+msgstr "ถอยห่างจากตัวละคร"
 
 msgid "move_away_from_avatar_description"
-msgstr "Continuously move away from specified character"
+msgstr "ถอยห่างจากตัวละครที่ระบุอย่างต่อเนื่อง"
 
 msgid "move_away_from_avatar_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: MoveAwayFromRegion
 msgid "move_away_from_region_action_name"
-msgstr "Leave Region"
+msgstr "ออกจากพื้นที่"
 
 msgid "move_away_from_region_description"
-msgstr "Leave specified region"
+msgstr "ออกจากพื้นที่ที่ระบุ"
 
 msgid "move_away_from_region_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 msgid "move_description"
-msgstr "Move to a relative position"
+msgstr "เคลื่อนที่ไปยังตำแหน่งสัมพัทธ์"
 
 # Action: MoveToAvatar
 msgid "move_to_avatar_action_name"
-msgstr "Move to Character"
+msgstr "เคลื่อนที่ไปหาตัวละคร"
 
 msgid "move_to_avatar_description"
-msgstr "Move to a specific character's location"
+msgstr "เคลื่อนที่ไปยังตำแหน่งของตัวละครที่ระบุ"
 
 msgid "move_to_avatar_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: MoveToDirection
 msgid "move_to_direction_action_name"
-msgstr "Move & Explore"
+msgstr "สำรวจ"
 
 msgid "move_to_direction_description"
-msgstr "Explore unknown areas in a direction"
+msgstr "สำรวจพื้นที่ที่ไม่รู้จักในทิศทางหนึ่ง"
 
 msgid "move_to_direction_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: MoveToRegion
 msgid "move_to_region_action_name"
-msgstr "Move to Region"
+msgstr "เคลื่อนที่ไปพื้นที่"
 
 msgid "move_to_region_description"
-msgstr "Move to a specific region"
+msgstr "เคลื่อนที่ไปยังพื้นที่ที่ระบุ"
 
 msgid "move_to_region_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: Sell
 msgid "sell_action_name"
-msgstr "Sell"
+msgstr "ขาย"
 
 msgid "sell_description"
 msgstr ""
-"Sell all possessed items of a certain type, or current equipment in town"
+"ขายสิ่งของทุกชิ้นในประเภทที่ระบุซึ่งถืออยู่ หรืออุปกรณ์ปัจจุบัน ในเมือง"
 
 msgid "sell_requirements"
-msgstr "In town and possess sellable items/equipment"
+msgstr "อยู่ในเมืองและมีสิ่งของหรืออุปกรณ์ที่ขายได้"
 
 msgid "wilderness"
-msgstr "wilderness"
+msgstr "ถิ่นทุรกันดาร"
 
 msgid "{avatar} attempted to move but target is invalid"
-msgstr "{avatar} attempted to move but target is invalid"
+msgstr "{avatar} พยายามเคลื่อนที่แต่เป้าหมายไม่ถูกต้อง"
 
 msgid "{avatar} begins helping people in town"
-msgstr "{avatar} begins aiding people in town"
+msgstr "{avatar} เริ่มช่วยเหลือปุถุชนในเมือง"
 
 msgid "{avatar} sold {item} in town"
-msgstr "{avatar} sold {item} in town"
+msgstr "{avatar} ขาย {item} ในเมือง"
 
 msgid "plant_action_name"
-msgstr "Plant"
+msgstr "ปลูก"
 
 msgid "plant_description"
-msgstr ""
-"Plant spirit crops to earn a small amount of spirit stones. Lasts 6 months."
+msgstr "ปลูกพืชวิญญาณเพื่อหาเงินหินวิญญาณจำนวนเล็กน้อย ใช้เวลา 6 เดือน"
 
 msgid "plant_requirements"
-msgstr "Requires normal region"
+msgstr "ต้องเป็นพื้นที่ปกติ"
 
 msgid "{avatar} begins planting at {location}"
-msgstr "{avatar} begins planting at {location}"
+msgstr "{avatar} เริ่มปลูกพืชที่ {location}"
 
 msgid "{avatar} finished planting, earned {stones} Spirit Stones"
-msgstr "{avatar} finished planting, earned {stones} Spirit Stones"
+msgstr "{avatar} ปลูกพืชเสร็จสิ้น ได้รับหินวิญญาณ {stones} ก้อน"
 
 # POI actions
 
 msgid "move_to_poi_action_name"
-msgstr "Move to Location"
+msgstr "เคลื่อนที่ไปยังสถานที่"
 
 msgid "move_to_poi_description"
-msgstr "Move to a known point of interest"
+msgstr "เคลื่อนที่ไปยังสถานที่สำคัญที่รู้จักแล้ว"
 
 msgid "move_to_poi_requirements"
-msgstr "Requires knowledge of that location"
+msgstr "ต้องรู้จักสถานที่นั้น"
 
 msgid "{avatar} begins moving toward {poi}"
-msgstr "{avatar} begins moving toward {poi}"
+msgstr "{avatar} เริ่มเคลื่อนที่ไปยัง {poi}"
 
 msgid "Cannot resolve point of interest: {poi}"
-msgstr "Cannot resolve point of interest: {poi}"
+msgstr "ไม่สามารถระบุสถานที่สำคัญ: {poi}"
 
 msgid "Point of interest has expired"
-msgstr "Point of interest has expired"
+msgstr "สถานที่สำคัญนั้นหายไปแล้ว"
 
 msgid "Point of interest is unknown"
-msgstr "Point of interest is unknown"
+msgstr "ยังไม่รู้จักสถานที่สำคัญนั้น"
 
 msgid "Point of interest is out of bounds"
-msgstr "Point of interest is out of bounds"
+msgstr "สถานที่สำคัญนั้นอยู่นอกขอบเขตแผนที่"

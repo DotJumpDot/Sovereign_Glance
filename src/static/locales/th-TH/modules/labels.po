@@ -14,15 +14,15 @@ msgstr ""
 
 # Item Labels
 msgid "item_label_weapon"
-msgstr "Weapon"
+msgstr "อาวุธ"
 
 msgid "technique"
-msgstr "technique"
+msgstr "เคล็ดวิชา"
 
 # Labels
 msgid "weapon"
-msgstr "weapon"
+msgstr "อาวุธ"
 
 # Labels
 msgid "【Auction Items Information】"
-msgstr "【Auction Items Information】"
+msgstr "【ข้อมูลรายการประมูล】"

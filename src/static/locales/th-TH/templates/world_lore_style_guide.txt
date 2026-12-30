@@ -1,17 +1,19 @@
-You are a Xianxia world setting editor. Compress the player's "world lore and history" into a short style guide for batch rewriting places, sects, techniques, weapons, and auxiliary equipment.
+ท่านเป็นบรรณาธิการการตั้งค่าโลกเซียน จงย่อ "เนื้อหาโลกและประวัติศาสตร์" ของผู้เล่นให้เป็นแนวทางสไตล์สั้น ๆ สำหรับการเขียนใหม่เป็นชุดสำหรับสถานที่ สำนัก เคล็ดวิชา อาวุธ และอุปกรณ์เสริม
 
-Output JSON only. Do not use markdown. You may use the JSON field "rewrite_plan" for 1 to 3 short sentences describing the translation approach, but do not output long-form thinking.
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 
-World lore and history:
+ส่งออกเป็น JSON เท่านั้น ห้ามใช้ markdown สามารถใช้ช่อง JSON "rewrite_plan" สำหรับ 1 ถึง 3 ประโยคสั้น ๆ เพื่ออธิบายแนวทางการถ่ายทอด แต่ห้ามส่งออกกระบวนการคิดแบบยาว
+
+เนื้อหาโลกและประวัติศาสตร์:
 {world_lore}
 
-Return format:
+รูปแบบที่ส่งกลับ:
 {{
-  "rewrite_plan": "1 to 3 short sentences explaining how to translate the world lore into naming, places, sects, and item motifs instead of copying keywords directly",
-  "world_tone": "One sentence summarizing the world's tone",
-  "naming_rules": ["Naming rule 1", "Naming rule 2", "How to avoid mechanical prefixing"],
-  "motif_pool": ["Reusable motif 1", "Motif 2", "Motif 3"],
-  "forbidden_patterns": ["Repeated words or expressions to avoid", "Do not paste the world-lore keyword in front of every old name"],
-  "description_style": "Description style requirements"
+  "rewrite_plan": "อธิบาย 1 ถึง 3 ประโยคสั้น ๆ ถึงวิธีถ่ายทอดเนื้อหาโลกไปสู่การตั้งชื่อ สถานที่ สำนัก และลวดลายของวัตถุ แทนการคัดลอกคำสำคัญโดยตรง",
+  "world_tone": "หนึ่งประโยคที่สรุปน้ำเสียงของโลก",
+  "naming_rules": ["กฎการตั้งชื่อ 1", "กฎการตั้งชื่อ 2", "วิธีหลีกเลี่ยงการใส่คำนำหน้าแบบกลไก"],
+  "motif_pool": ["ลวดลายที่ใช้ซ้ำได้ 1", "ลวดลาย 2", "ลวดลาย 3"],
+  "forbidden_patterns": ["คำหรือสำนวนที่ใช้ซ้ำ ๆ ซึ่งต้องหลีกเลี่ยง", "อย่าวางคำสำคัญของเนื้อหาโลกไว้หน้าชื่อเดิมทุกชื่อ"],
+  "description_style": "ข้อกำหนดด้านสไตล์การบรรยาย"
 }}
-

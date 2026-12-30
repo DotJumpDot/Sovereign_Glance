@@ -1,40 +1,42 @@
-You are a creator of a Xianxia world. I will provide you with an original world background and a piece of history.
-Based on the world background and this history, you need to modify the information of techniques, weapons, and auxiliary equipment existing in this world.
+ท่านเป็นผู้สร้างโลกเซียน ข้าจะให้ภูมิหลังโลกดั้งเดิมและประวัติศาสตร์ช่วงหนึ่งแก่ท่าน
+จากภูมิหลังโลกและประวัติศาสตร์นี้ ท่านต้องแก้ไขข้อมูลเคล็ดวิชา อาวุธ และอุปกรณ์เสริมที่มีอยู่ในโลกนี้
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-History Text:
+เนื้อหาประวัติศาสตร์:
 {world_lore}
 
-Technique Information:
+ข้อมูลเคล็ดวิชา:
 {techniques}
 
-Weapon Information:
+ข้อมูลอาวุธ:
 {weapons}
 
-Auxiliary Equipment Information:
+ข้อมูลอุปกรณ์เสริม:
 {auxiliarys}
 
-Based on the above information, analyze and return modification suggestions.
+จากข้อมูลข้างต้น จงวิเคราะห์และส่งกลับข้อเสนอการแก้ไข
 
-Return in JSON format:
+ส่งกลับในรูปแบบ JSON:
 {{
-    "thinking": "Analyze what kind of modifications should be made",
+    "thinking": "วิเคราะห์ว่าควรแก้ไขอย่างไร",
     "techniques_change": 
         {{
-            "id": {{ // original id
-                "name": str // new name
-                "desc": desc // new desc
+            "id": {{ // id เดิม
+                "name": str // ชื่อใหม่
+                "desc": desc // คำบรรยายใหม่
             }}
         }},
-    "weapons_change": {{}}, // dict, structure as above
-    "auxiliarys_change": {{}} // dict, structure as above
+    "weapons_change": {{}}, // dict โครงสร้างเหมือนข้างต้น
+    "auxiliarys_change": {{}} // dict โครงสร้างเหมือนข้างต้น
 }}
 
-Requirements:
-1. "thinking" is your thought process; please provide a detailed analysis.
-2. Modifications should be based on the content of the history and be logically sound.
-3. If an item has no modifications, return an empty dictionary {{}}.
-4. For items to be modified, only return "name" and "desc", and no other keys.
-
+ข้อกำหนด:
+1. "thinking" คือกระบวนการคิดของท่าน โปรดวิเคราะห์อย่างละเอียด
+2. การแก้ไขควรยึดตามเนื้อหาของประวัติศาสตร์และสมเหตุสมผล
+3. หากรายการใดไม่มีการแก้ไข ให้ส่งกลับเป็นพจนานุกรมว่าง {{}}
+4. สำหรับรายการที่ต้องแก้ไข ให้ส่งกลับเฉพาะ "name" และ "desc" เท่านั้น และห้ามมีคีย์อื่น

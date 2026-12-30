@@ -14,16 +14,16 @@ msgstr ""
 
 # Condition Translation
 msgid "Conditional effect"
-msgstr "Conditional effect"
+msgstr "เอฟเฟกต์ตามเงื่อนไข"
 
 msgid "Has [{trait}] trait"
-msgstr "Has [{trait}] trait"
+msgstr "มีคุณลักษณะ [{trait}]"
 
 msgid "When {condition}"
-msgstr "When {condition}"
+msgstr "เมื่อ {condition}"
 
 msgid "[{condition}] {effects}"
-msgstr "[{condition}] {effects}"
+msgstr "[{condition}] ผล: {effects}"
 
 msgid "condition_confucian_orthodoxy"
-msgstr "When following Confucianism"
+msgstr "เมื่อยึดถือสายธรรมขงจื่อ"

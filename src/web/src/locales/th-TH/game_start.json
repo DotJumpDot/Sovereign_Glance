@@ -1,35 +1,35 @@
 {
-  "title": "Start Game",
-  "description": "Configure initial world state. Note: These settings cannot be changed once the game starts.",
+  "title": "เริ่มเกม",
+  "description": "ตั้งค่าสถานะเริ่มต้นของโลก หมายเหตุ: การตั้งค่าเหล่านี้ไม่สามารถเปลี่ยนแปลงได้หลังเริ่มเกม",
   "labels": {
-    "map": "World Map",
-    "init_npc_num": "Initial Cultivators",
-    "sect_num": "Active Sects",
-    "new_npc_rate": "Monthly New Cultivator Rate",
-    "world_lore": "Worldview and History",
-    "world_secret": "World Secret",
-    "test_mode": "Test Mode"
+    "map": "แผนที่โลก",
+    "init_npc_num": "ผู้บำเพ็ญเริ่มต้น",
+    "sect_num": "สำนักที่ดำรงอยู่",
+    "new_npc_rate": "อัตราผู้บำเพ็ญใหม่รายเดือน",
+    "world_lore": "โลกทัศน์และประวัติศาสตร์",
+    "world_secret": "ความลับของโลก",
+    "test_mode": "โหมดทดสอบ"
   },
   "tips": {
-    "sect_num": "Sect number should be less than half of initial cultivators.",
-    "test_mode": "For testing features and the overall game flow only. No real LLM is called; AI results use built-in rules."
+    "sect_num": "จำนวนสำนักควรน้อยกว่าครึ่งหนึ่งของผู้บำเพ็ญเริ่มต้น",
+    "test_mode": "สำหรับทดสอบฟังก์ชันและลำดับเกมโดยรวมเท่านั้น จะไม่มีการเรียก LLM จริง ผลลัพธ์ AI ใช้กฎที่ฝังในเกม"
   },
   "placeholders": {
-    "world_lore": "Describe the cultivation system, moral alignment, sect ecosystem, and regional flavor first, then add major historical eras and events. Enabling this uses the LLM and noticeably increases initialization time. (Optional)"
+    "world_lore": "อธิบายระบบการบำเพ็ญ การแบ่งฝ่ายธรรมะกับมาร ระบบนิเวศของสำนัก และเอกลักษณ์ของแต่ละภูมิภาคก่อน จากนั้นจึงเพิ่มยุคสมัยและเหตุการณ์ทางประวัติศาสตร์สำคัญ การเปิดใช้ส่วนนี้จะเรียกใช้ LLM และทำให้เวลาเริ่มต้นนานขึ้นอย่างเห็นได้ชัด (ไม่บังคับ)"
   },
   "options": {
-    "test_mode": "Enable rule-based test mode"
+    "test_mode": "เปิดใช้โหมดทดสอบแบบใช้กฎ"
   },
   "actions": {
-    "start": "Start"
+    "start": "เริ่ม"
   },
   "messages": {
-    "load_failed": "Failed to load configuration",
-    "start_success": "Configuration saved, initializing world...",
-    "start_failed": "Failed to start game"
+    "load_failed": "โหลดการตั้งค่าไม่สำเร็จ",
+    "start_success": "บันทึกการตั้งค่าแล้ว กำลังเริ่มต้นโลก...",
+    "start_failed": "เริ่มเกมไม่สำเร็จ"
   },
   "fallback_map": {
-    "name": "Central Nine Provinces",
+    "name": "เก้าแคว้นกลาง",
     "desc": ""
   }
 }

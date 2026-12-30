@@ -14,10 +14,10 @@ msgstr ""
 
 # Frontend UI Translations
 msgid "Sect Headquarters"
-msgstr "Sect Headquarters"
+msgstr "ที่ตั้งสำนัก"
 
 msgid "LLM connection failed"
-msgstr "LLM connection failed"
+msgstr "การเชื่อมต่อ LLM ล้มเหลว"
 
 msgid "Random"
-msgstr "Random"
+msgstr "สุ่ม"

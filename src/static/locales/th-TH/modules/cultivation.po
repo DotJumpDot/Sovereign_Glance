@@ -13,27 +13,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Died from severe injuries"
-msgstr "Died from severe injuries"
+msgstr "เสียชีวิตจากบาดแผลสาหัส"
 
 msgid "Died of old age"
-msgstr "Died of old age"
+msgstr "เสียชีวิตเพราะอายุขัยหมดสิ้น"
 
 # Cultivation System - Realm
 # Realm Status
 msgid "Needs breakthrough"
-msgstr "Needs breakthrough"
+msgstr "ต้องทะลวงขั้น"
 
 msgid "No"
-msgstr "No"
+msgstr "ไม่"
 
 msgid "Not at bottleneck, no breakthrough needed"
-msgstr "Not at bottleneck, no breakthrough needed"
+msgstr "ยังไม่ถึงคอขวด ไม่จำเป็นต้องทะลวงขั้น"
 
 msgid "Yes"
-msgstr "Yes"
+msgstr "ใช่"
 
 msgid "{realm}{stage}(Level {level}). At bottleneck: {status}"
-msgstr "{realm}{stage}(Level {level}). At bottleneck: {status}"
+msgstr "{realm}{stage}(เลเวล {level}) ที่คอขวด: {status}"
 
 msgid "{realm}{stage}(Level {level}){status}"
-msgstr "{realm}{stage}(Level {level}){status}"
+msgstr "{realm}{stage}(เลเวล {level}){status}"

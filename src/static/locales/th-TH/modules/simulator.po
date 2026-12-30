@@ -13,31 +13,38 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "(Choosing to replace will sell the old {label})"
-msgstr "(Choosing to replace will sell the old {label})"
+msgstr "(หากเลือกเปลี่ยนจะขาย{label}เก่าทิ้ง)"
 
 msgid ", keep current '{old_name}'"
-msgstr ", keep current '{old_name}'"
+msgstr ", เก็บ '{old_name}' ที่มีอยู่ไว้"
 
 msgid ", replace old {label} '{old_name}'"
-msgstr ", replace old {label} '{old_name}'"
+msgstr ", เปลี่ยน{label}เก่า '{old_name}'"
 
 msgid ", sell old {label} '{old_name}'"
-msgstr ", sell old {label} '{old_name}'"
+msgstr ", ขาย{label}เก่า '{old_name}'"
 
 # Simulator & Event Translations
 msgid ""
 "{avatar_name} passed by {region_name}, found it ownerless, and occupied it."
-msgstr ""
-"{avatar_name} passed by {region_name}, found it ownerless, and occupied it."
+msgstr "{avatar_name} ผ่านไปยัง {region_name} พบว่าไร้เจ้าของจึงยึดครองไว้"
 
 msgid "{dynasty_title} has enthroned a new ruler, and {emperor_name} ascends as emperor."
-msgstr "{dynasty_title} has enthroned a new ruler: {emperor_name} ascends as emperor."
+msgstr ""
+"{dynasty_title} สถาปนาผู้ปกครององค์ใหม่ {emperor_name} "
+"ขึ้นครองราชย์เป็นจักรพรรดิ"
 
 msgid "Emperor {emperor_name} of {dynasty_title} has passed away at the age of {age}."
-msgstr "Emperor {emperor_name} of {dynasty_title} has passed away at the age of {age}."
+msgstr ""
+"จักรพรรดิ {emperor_name} แห่ง {dynasty_title} สวรรคตด้วยพระชนมายุ {age} "
+"พรรษา"
 
 msgid "A new emperor ascends in {dynasty_title}: {emperor_name} inherits the throne."
-msgstr "A new emperor ascends in {dynasty_title}: {emperor_name} inherits the throne."
+msgstr ""
+"จักรพรรดิองค์ใหม่ขึ้นครองราชย์ใน {dynasty_title}: {emperor_name} "
+"สืบสันตติวงศ์"
 
 msgid "{avatar} neglected governance for too long, losing court reputation and falling from {old_rank} to {new_rank}."
-msgstr "{avatar} neglected governance for too long, losing court reputation and falling from {old_rank} to {new_rank}."
+msgstr ""
+"{avatar} ทอดทิ้งการปกครองมานานเกินไป เกียรติยศในราชสำนักจึงตกต่ำ หล่นจาก "
+"{old_rank} ลงเป็น {new_rank}"

@@ -13,106 +13,106 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "custom_content.category.technique"
-msgstr "technique"
+msgstr "เคล็ดวิชา"
 
 msgid "custom_content.category.weapon"
-msgstr "weapon"
+msgstr "อาวุธ"
 
 msgid "custom_content.category.auxiliary_equipment"
-msgstr "auxiliary equipment"
+msgstr "อุปกรณ์เสริม"
 
 msgid "custom_content.label.name"
-msgstr "Name"
+msgstr "ชื่อ"
 
 msgid "custom_content.label.description"
-msgstr "Description"
+msgstr "คำอธิบาย"
 
 msgid "custom_content.label.attribute"
-msgstr "Attribute"
+msgstr "ธาตุ"
 
 msgid "custom_content.label.grade"
-msgstr "Grade"
+msgstr "ชั้น"
 
 msgid "custom_content.label.weapon_type"
-msgstr "Weapon Type"
+msgstr "ประเภทอาวุธ"
 
 msgid "custom_content.label.realm"
-msgstr "Realm"
+msgstr "ขอบเขต"
 
 msgid "custom_content.label.effect_summary"
-msgstr "Effect Summary"
+msgstr "สรุปผล"
 
 msgid "custom_content.label.effects"
-msgstr "effects"
+msgstr "ผล"
 
 msgid "custom_content.label.value_type"
-msgstr "value type"
+msgstr "ประเภทค่า"
 
 msgid "custom_content.label.example"
-msgstr "example"
+msgstr "ตัวอย่าง"
 
 msgid "custom_content.label.magnitude_guidance"
-msgstr "magnitude guidance"
+msgstr "แนวทางกำหนดขนาด"
 
 msgid "custom_content.reference.same_category"
-msgstr "Reference items of the same category:"
+msgstr "รายการอ้างอิงประเภทเดียวกัน:"
 
 msgid "custom_content.reference.same_category_realm"
-msgstr "Reference items of the same category and realm:"
+msgstr "รายการอ้างอิงประเภทและขอบเขตเดียวกัน:"
 
 msgid "custom_content.scope.without_realm"
-msgstr "This is a new {category_label}; no realm needs to be specified."
+msgstr "นี่คือ{category_label}ใหม่ ไม่ต้องระบุขอบเขต"
 
 msgid "custom_content.scope.with_realm"
-msgstr "This is a {category_label} at the \"{realm}\" realm tier."
+msgstr "นี่คือ{category_label}ในระดับขอบเขต \"{realm}\""
 
 msgid "small"
-msgstr "small"
+msgstr "เล็ก"
 
 msgid "medium"
-msgstr "medium"
+msgstr "กลาง"
 
 msgid "large"
-msgstr "large"
+msgstr "ใหญ่"
 
 msgid "cap"
-msgstr "cap"
+msgstr "เพดาน"
 
 msgid "very high"
-msgstr "very high"
+msgstr "สูงมาก"
 
 msgid "base chance"
-msgstr "base chance"
+msgstr "โอกาสพื้นฐาน"
 
 msgid "base value"
-msgstr "base value"
+msgstr "ค่าพื้นฐาน"
 
 msgid "ordinary"
-msgstr "ordinary"
+msgstr "ธรรมดา"
 
 msgid "fortunate"
-msgstr "fortunate"
+msgstr "โชคดี"
 
 msgid "protagonist-tier"
-msgstr "protagonist-tier"
+msgstr "ระดับตัวเอก"
 
 msgid "unlucky"
-msgstr "unlucky"
+msgstr "โชคร้าย"
 
 msgid "tanky"
-msgstr "tanky"
+msgstr "อึด"
 
 msgid "profit-focused"
-msgstr "profit-focused"
+msgstr "เน้นผลกำไร"
 
 msgid "safer"
-msgstr "safer"
+msgstr "ปลอดภัยกว่า"
 
 msgid "riskier"
-msgstr "riskier"
+msgstr "เสี่ยงกว่า"
 
 msgid "talent-tier"
-msgstr "talent-tier"
+msgstr "ระดับอัจฉริยะ"
 
 msgid "final multiplier >= 1.0"
-msgstr "final multiplier >= 1.0"
+msgstr "ตัวคูณสุดท้าย >= 1.0"

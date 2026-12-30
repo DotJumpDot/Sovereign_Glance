@@ -7,49 +7,49 @@ msgstr ""
 
 # Story Styles
 msgid "story_style.plain_narration"
-msgstr "Plain narration: Use restrained language and minimal embellishment, as if recording events from the sidelines."
+msgstr "การเล่าแบบเรียบง่าย: ใช้ภาษาที่ควบคุมไว้และประดับประดาน้อยที่สุด ราวกับบันทึกเหตุการณ์จากข้างสนาม"
 
 msgid "story_style.emotion_in_scenery"
-msgstr "Emotion through scenery: Let landscape and setting carry the feeling, blending inner emotion into the scene."
+msgstr "อารมณ์ผ่านทิวทัศน์: ให้ภูมิประเทศและฉากเป็นผู้แบกความรู้สึก หลอมอารมณ์ภายในเข้ากับฉาก"
 
 msgid "story_style.freehand_ancient"
-msgstr "Freehand classical style: Favor imagery and metaphor; be concise and avoid obscure archaic wording."
+msgstr "สำนวนคลาสสิกแบบอาลักษณ์: เน้นภาพพจน์และการเปรียบเปรย กระชับ หลีกเลี่ยงถ้อยคำโบราณที่เข้าใจยาก"
 
 msgid "story_style.marketplace_life"
-msgstr "Marketplace life: Keep the prose grounded, colloquial, plain, and natural, without affectation."
+msgstr "ชีวิตตลาด: รักษาสำนวนให้ติดดิน เป็นกันเอง เรียบง่ายและเป็นธรรมชาติ ไม่เสแสร้ง"
 
 msgid "story_style.poetic_lyricism"
-msgstr "Poetic lyricism: Use short sentences and occasional parallel phrasing; allude sparingly and avoid flowery excess."
+msgstr "กวีนิพนธ์ไพเราะ: ใช้ประโยคสั้นและมีการเล่นคำคู่ขนานเป็นครั้งคราว อ้างอิงพอประมาณ หลีกเลี่ยงคำฟูฟ่องเกินงาม"
 
 msgid "story_style.philosophical_fable"
-msgstr "Philosophical fable: Let events raise a question or reveal one or two sharp insights, without preaching."
+msgstr "นิทานปรัชญา: ให้เหตุการณ์ตั้งคำถามหรือเผยให้เห็นแง่มุมคมคายหนึ่งหรือสองข้อ ไม่เทศนา"
 
 msgid "story_style.chronicle"
-msgstr "Chronicle style: Recount events in clear order like a historian; use few adjectives."
+msgstr "สำนวนจดบันทึก: เล่าเหตุการณ์ตามลำดับชัดเจนดั่งนักประวัติศาสตร์ ใช้คำคุณศัพท์น้อย"
 
 msgid "story_style.personified_scenery"
-msgstr "Personified scenery: Give the landscape a light touch of personification and place aspirations in the view without overusing it."
+msgstr "ทิวทัศน์มีชีวิต: ให้ภูมิทัศน์มีบุคลาธิษฐานเบาๆ และฝากความมุ่งมั่นไว้ในภาพ โดยไม่ใช้เกินงาม"
 
 msgid "story_style.taoist_nature"
-msgstr "Taoist nature: Tint the prose with accessible Daoist vocabulary and bring the piece back to one central thought."
+msgstr "ธรรมชาติเต๋า: โทนสำนวนด้วยศัพท์เต๋าที่เข้าใจง่าย แล้วย้อนกลับสู่ความคิดแกนกลางหนึ่งเดียว"
 
 msgid "story_style.buddhist_emptiness"
-msgstr "Buddhist emptiness: Weave in impermanence and emptiness lightly, without making the prose cryptic."
+msgstr "สุญญตาแห่งพุทธ: สอดแทรกอนิจจังและความว่างเปล่าอย่างเบาๆ โดยไม่ทำให้ข้อความลี้ลับ"
 
 msgid "story_style.folk_storytelling"
-msgstr "Folk storytelling: Use the written voice of a lively storyteller, with brisk pacing and vivid interest."
+msgstr "การเล่าแบบชาวบ้าน: ใช้เสียงเขียนของนักเล่านิทานที่มีชีวิตชีวา จังหวะกระฉับกระเฉง น่าสนใจชัดเจน"
 
 msgid "story_style.elegant_scholarly"
-msgstr "Elegant scholarly style: Maintain a learned atmosphere with a slight touch of quotation, never showing off."
+msgstr "สำนวนปราชญ์งดงาม: รักษาบรรยากาศทางวิชาการด้วยการอ้างอิงเล็กน้อย ไม่โอ้อวด"
 
 msgid "story_style.bold_and_open"
-msgstr "Bold and open: Use expansive words and majestic momentum; speak feelings directly and without restraint."
+msgstr "กล้าหาญเปิดกว้าง: ใช้ถ้อยคำกว้างใหญ่และจังหวะยิ่งใหญ่ พูดความรู้สึกออกมาตรงๆ อย่างไม่ยึดติด"
 
 msgid "story_style.gorgeous_and_bizarre"
-msgstr "Gorgeous and bizarre: Lean into sensory detail, ornate and alluring language, and strange light and color."
+msgstr "งดงามพิลึก: เน้นรายละเอียดทางสัมผัส ถ้อยคำวิจิตรเย้ายวน และแสงสีอันแปลกประหลาด"
 
 msgid "story_style.cold_and_concise"
-msgstr "Cold and concise: Prefer short sentences; make every word count like metal striking stone, with no surplus sentiment."
+msgstr "เย็นชากระชับ: ใช้ประโยคสั้น ทุกคำมีน้ำหนักดั่งโลหะกระทบหิน ไม่มีอารมณ์ส่วนเกิน"
 
 msgid "story_style.fine_line_drawing"
-msgstr "Fine line drawing: Add no decoration; catch subtle movement and expression so the spirit emerges through precise detail."
+msgstr "ลายเส้นละเอียด: ไม่ประดับประดา จับความเคลื่อนไหวและสีหน้าเล็กน้อยเพื่อให้จิตวิญญาณปรากฏออกมาอย่างละเอียดจริง"

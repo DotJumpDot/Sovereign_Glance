@@ -1,10 +1,12 @@
-# Thai style (th-TH) — DRAFT v2 for owner approval
+# Thai style (th-TH)
 
-Status: **draft v2, 2026-12-30** — revised after real-text research
-(counts in [thai/TERMS.md](thai/TERMS.md), sources in
-[thai/SOURCES.md](thai/SOURCES.md)). The `thai` column of
+Status: **applied, approved by owner 2026-12-30** (v2, revised after
+real-text research — counts in [thai/TERMS.md](thai/TERMS.md), sources
+in [thai/SOURCES.md](thai/SOURCES.md)). The `thai` column of
 `src/docs/glossary.csv` (567 terms) is the terminology source; this page
-is the rule sheet. **Still pending owner approval.**
+is the rule sheet. The full `th-TH` locale (UI, content, NPC narration)
+was translated against it — workflow in
+[thai/TRANSLATION-WORKFLOW.md](thai/TRANSLATION-WORKFLOW.md).
 
 ## 1. Name style (translated-novel Mandarin)
 
@@ -33,10 +35,10 @@ Rules and tables: [thai/NAME-TRANSLITERATION.md](thai/NAME-TRANSLITERATION.md).
   北京=ปักกิ่ง) are NOT used by default — modern translated novels use the
   Mandarin rule form.
 - **Name joining**: R3 confirms Thai editions write a full name as ONE
-  word ("หานลี่"). Upstream currently joins given + last name with a
-  space for non-zh/ja/ko `html_lang` (so `th` would give "ฉิน เจิง"). At
-  locale build, make `th` connected (`src/src/i18n/locale_registry.py`
-  `uses_space_separated_names`). Flagged, not yet changed.
+  word ("หานลี่"). Upstream joined given + last name with a space for
+  non-zh/ja/ko `html_lang`; `src/src/i18n/locale_registry.py`
+  `uses_space_separated_names` now treats `th` as connected
+  (`tests/test_language.py::test_space_separated_names_by_locale`).
 
 ## 2. Core terms (v2 — excerpt; full list in `src/docs/glossary.csv`)
 
@@ -114,14 +116,12 @@ en-US pattern with the Thai replacements:
 - Prose quality: audit every Thai text against `Tool/kien-thai/`
   (natural Thai, not translationese) — especially the templates.
 
-## Open decisions (owner)
+## Decisions (owner, 2026-12-30)
 
-1. Approve (or amend) the 567-term `thai` column in
-   `src/docs/glossary.csv` — especially §2 and the full
-   `sect`/`technique`/`event` names.
-2. NPC name style: Thai-script transliteration (proposed) vs keeping
-   pinyin in Latin script.
-3. Scope: full Thai (UI + content + NPC narration, as proposed) vs
-   UI-only first.
-4. Name joining for `th`: connected (novel style) vs upstream's
-   space-joined default.
+1. The 567-term `thai` column in `src/docs/glossary.csv` (v2/v2b/v2c)
+   is approved as the terminology source.
+2. NPC name style: Thai-script transliteration of the Mandarin reading
+   (connected, one word) — approved.
+3. Scope: full Thai (UI + content + NPC narration) — approved.
+4. Name joining for `th`: connected (novel style) — approved; applied
+   in `src/i18n/locale_registry.py`.

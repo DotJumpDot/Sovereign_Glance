@@ -10,6 +10,7 @@ glossary was revised. `Docs/THAI_STYLE.md` is the short rule sheet.
 | [NAME-TRANSLITERATION.md](NAME-TRANSLITERATION.md) | Mandarin→Thai name transliteration rules (pongcool rules, own write-up) |
 | [TERMS.md](TERMS.md) | Term evidence: attested Thai in real translated novels vs our glossary |
 | [TOOLS.md](TOOLS.md) | The repos in `Tool/` + linked (not vendored) reference repos |
+| [TRANSLATION-WORKFLOW.md](TRANSLATION-WORKFLOW.md) | How the th-TH locale was built: files, order, validation, tests |
 | [research/](research/) | Full researcher reports: `r1-realms.md`, `r2-items.md`, `r3-names.md` (counts, quotes, URLs, limitations) |
 
 Ground rules kept throughout:

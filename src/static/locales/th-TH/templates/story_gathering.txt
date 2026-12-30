@@ -1,32 +1,34 @@
-You are a novelist in a Xianxia world; you need to take a collective event in this cultivation world, select an interesting angle or perspective, and create a short story of 300-800 words.
+ท่านคือนักประพันธ์ในโลกบำเพ็ญเซียน ท่านต้องนำเหตุการณ์รวมกลุ่มกันในโลกบำเพ็ญเซียนนี้ เลือกราจากมุมมองหรือแง่มุมที่น่าสนใจ แล้วสร้างเรื่องสั้นประมาณ 300–800 คำ
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-Event Setting:
+ฉากเหตุการณ์:
 {gathering_info}
 
-events:
+เหตุการณ์:
 {events}
 
-Event Details:
+รายละเอียดเหตุการณ์:
 {details}
 
-Writing style prompt: {style}
-Extra theme prompt: {story_prompt}
+พรอมต์สไตล์การเขียน: {style}
+พรอมต์ธีมเพิ่มเติม: {story_prompt}
 
-Note:
-1. Do not try to describe all events exhaustively; please **select yourself** the most interesting and dramatic parts to expand upon.
-2. Focus on describing interactions between characters, psychological maneuvering, competition, or cooperation.
-3. Focus on describing the tense atmosphere during the bidding process.
-4. If any participant is yao, the story text must show racial traits through movement, senses, rhythm, or value judgment. Racial description takes priority over ordinary persona; do not write yao as human cultivators with only a race label changed.
+หมายเหตุ:
+1. ห้ามพยายามบรรยายทุกเหตุการณ์อย่างละเอียดถี่ถ้วน โปรด**เลือกเอง**ส่วนที่น่าสนใจและเปี่ยมอารมณ์ที่สุดมาขยายความ
+2. เน้นการบรรยายปฏิสัมพันธ์ระหว่างตัวละคร การประลองความคิด การแข่งขัน หรือความร่วมมือ
+3. เน้นการบรรยายบรรยากาศตึงเครียดระหว่างการประมูล
+4. หากมีผู้เข้าร่วมคนใดเป็นชาวเผ่าอสูร ข้อความในเรื่องต้องแสดงลักษณะเฉพาะเผ่าผ่านการเคลื่อนไหว ประสาทสัมผัส จังหวะ หรือการตัดสินคุณค่า การบรรยายลักษณะเผ่ามีความสำคัญเหนือบุคลิกทั่วไป ห้ามเขียนให้ชาวเผ่าอสูรเป็นผู้บำเพ็ญมนุษย์ที่เพียงเปลี่ยนป้ายชื่อเผ่า
 
-Return the results in JSON format only, in the format:
+ส่งคืนผลลัพธ์ในรูปแบบ JSON เท่านั้น ในรูปแบบ:
 {{
-    "thinking": ..., // Brief reflection on the story plot
-    "story": "" // The main text of the story in the third person, in a Xianxia language style.
+    "thinking": ..., // บทครุ่นคิดสั้น ๆ เกี่ยวกับโครงเรื่อง
+    "story": "" // เนื้อเรื่องหลักในรูปแบบบุคคลที่สาม ด้วยสำนวนภาษาแบบบำเพ็ญเซียน
 }}
-

@@ -1,17 +1,27 @@
 ﻿msgid "Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name} improved (+{value_int} for {duration_months} months)."
-msgstr "Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name} improved (+{value_int} for {duration_months} months)."
+msgstr ""
+"เนื่องจาก{reason_fragment} ความสัมพันธ์ระหว่าง {sect_a_name} และ "
+"{sect_b_name} จึงดีขึ้น (+{value_int} เป็นเวลา {duration_months} เดือน)"
 
 msgid "Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name} worsened (-{value_int} for {duration_months} months)."
-msgstr "Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name} worsened (-{value_int} for {duration_months} months)."
+msgstr ""
+"เนื่องจาก{reason_fragment} ความสัมพันธ์ระหว่าง {sect_a_name} และ "
+"{sect_b_name} จึงแย่ลง (-{value_int} เป็นเวลา {duration_months} เดือน)"
 
 msgid "Because {reason_fragment}, {sect_a_name} gained +{value_int} magic stones."
-msgstr "Because {reason_fragment}, {sect_a_name} gained +{value_int} magic stones."
+msgstr ""
+"เนื่องจาก{reason_fragment} {sect_a_name} ได้รับหินวิญญาณเพิ่ม +{value_int}"
 
 msgid "Because {reason_fragment}, {sect_a_name} lost -{value_int} magic stones."
-msgstr "Because {reason_fragment}, {sect_a_name} lost -{value_int} magic stones."
+msgstr ""
+"เนื่องจาก{reason_fragment} {sect_a_name} สูญเสียหินวิญญาณ -{value_int}"
 
 msgid "Because {reason_fragment}, {sect_a_name} gained +{value} extra income per tile for {duration_months} months."
-msgstr "Because {reason_fragment}, {sect_a_name} gained +{value} extra income per tile for {duration_months} months."
+msgstr ""
+"เนื่องจาก{reason_fragment} {sect_a_name} ได้รับรายได้เพิ่มขึ้นต่อแปลง "
+"+{value} เป็นเวลา {duration_months} เดือน"
 
 msgid "Because {reason_fragment}, {sect_a_name} suffered -{value} income per tile for {duration_months} months."
-msgstr "Because {reason_fragment}, {sect_a_name} suffered -{value} income per tile for {duration_months} months."
+msgstr ""
+"เนื่องจาก{reason_fragment} {sect_a_name} มีรายได้ต่อแปลงลดลง -{value} "
+"เป็นเวลา {duration_months} เดือน"

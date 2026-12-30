@@ -17,39 +17,39 @@ msgid ""
 "【Related Avatars Information】"
 msgstr ""
 "\n"
-"【Related Avatars Information】"
+"【ข้อมูลตัวละครที่เกี่ยวข้อง】"
 
 msgid "auxiliary"
-msgstr "auxiliary equipment"
+msgstr "อุปกรณ์เสริม"
 
 msgid "elixir"
-msgstr "elixir"
+msgstr "โอสถ"
 
 msgid "item_label_auxiliary"
-msgstr "Auxiliary"
+msgstr "อุปกรณ์เสริม"
 
 msgid "item_label_elixir"
-msgstr "Elixir"
+msgstr "โอสถ"
 
 msgid "item_label_technique"
-msgstr "Technique"
+msgstr "เคล็ดวิชา"
 
 # Item Verbs
 msgid "item_verb_equip"
-msgstr "equip"
+msgstr "สวมใส่"
 
 msgid "item_verb_equipped"
-msgstr "equipped"
+msgstr "สวมใส่แล้ว"
 
 msgid "item_verb_practice"
-msgstr "practice"
+msgstr "ฝึกฝน"
 
 msgid "item_verb_replace"
-msgstr "replace"
+msgstr "เปลี่ยน"
 
 msgid "item_verb_switched"
-msgstr "switched to"
+msgstr "เปลี่ยนเป็น"
 
 # Auto-equip Message
 msgid "{avatar_name} obtained {grade} {label}『{item_name}』and {action}."
-msgstr "{avatar_name} obtained {grade} {label}『{item_name}』and {action}."
+msgstr "{avatar_name} ได้รับ {grade} {label}『{item_name}』และ{action}"

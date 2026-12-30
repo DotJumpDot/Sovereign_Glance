@@ -15,23 +15,23 @@ msgstr ""
 # Hidden Domain
 msgid "hidden_domain_story_prompt"
 msgstr ""
-"Describe the exploration of the hidden domain. Focus on individual "
-"experiences or interactions between multiple people (such as encounters, "
-"cooperation, competition, or even attacks). Cover dangers encountered, "
-"opportunities gained, or the disappointment of returning empty-handed, "
-"creating a mysterious, tense, or unpredictable atmosphere."
+"บรรยายการสำรวจดินแดนลับ อาจมุ่งเน้นประสบการณ์ของบุคคลคนเดียว "
+"หรือปฏิสัมพันธ์ระหว่างหลายคน (เช่น การพบปะ ความร่วมมือ การแข่งขัน "
+"หรือแม้แต่การโจมตีกัน) เนื้อหาควรครอบคลุมอันตรายที่เผชิญ วาสนาที่ได้รับ "
+"หรือความผิดหวังจากการกลับออกมาด้วยมือเปล่า สร้างบรรยากาศลึกลับ ตึงเครียด "
+"หรือเต็มไปด้วยความไม่แน่นอน"
 
 msgid "perished"
-msgstr "perished"
+msgstr "วายชนม์"
 
 msgid "{names} returned from {domain} empty-handed."
-msgstr "{names} returned from {domain} empty-handed."
+msgstr "{names} กลับจาก{domain}อย่างมือเปล่า"
 
 msgid "{name} found a treasure {loot} in {domain}!"
-msgstr "{name} found a treasure {loot} in {domain}!"
+msgstr "{name} พบสมบัติ {loot} ใน{domain}!"
 
 msgid "{name} perished in the hidden domain {domain}."
-msgstr "{name} perished in the hidden domain {domain}."
+msgstr "{name} วายชนม์ในดินแดนลับ {domain}"
 
 msgid "{}: {}"
 msgstr "{}: {}"

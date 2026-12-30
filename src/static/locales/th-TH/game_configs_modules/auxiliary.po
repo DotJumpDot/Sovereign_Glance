@@ -14,271 +14,306 @@ msgstr ""
 
 #. auxiliary.csv: 以灵木纤维编织，生机盎然，防御尚可....
 msgid "AUXILIARY_2001_DESC"
-msgstr "Woven with spiritual wood fibers"
+msgstr ""
+"ถักทอจากเส้นใยไม้วิญญาณ เต็มเปี่ยมด้วยพลังชีวิต การป้องกันอยู่ในเกณฑ์พอใช้"
 
 #. auxiliary.csv: 木灵甲
 msgid "AUXILIARY_2001_NAME"
-msgstr "Wood Spirit Armor"
+msgstr "เกราะวิญญาณไม้"
 
 #. auxiliary.csv: 生于火麒麟滴血之处，重伤必治，无伤增功....
 msgid "AUXILIARY_2002_DESC"
 msgstr ""
-"Born in the place of extreme yang, the color is like blood. It not only "
-"heals wounds but also improves cultivation."
+"เกิดในดินแดนหยางบริสุทธิ์ สีแดงราวโลหิต ไม่เพียงรักษาบาดแผล "
+"แต่ยังเพิ่มพูนพลังบำเพ็ญอีกด้วย"
 
 #. auxiliary.csv: 血菩提
 msgid "AUXILIARY_2002_NAME"
-msgstr "Blood Essence Fruit"
+msgstr "ผลโพธิ์เลือด"
 
 #. auxiliary.csv: 虽不及真品，闻一闻也能活三百六十岁....
 msgid "AUXILIARY_2003_DESC"
-msgstr "Though not as good as the real thing"
+msgstr ""
+"แม้จะเทียบของแท้ไม่ได้ แต่เพียงได้กลิ่นก็มีชีวิตอยู่ได้ถึงสามร้อยหกสิบปี"
 
 #. auxiliary.csv: 人参果(伪)
 msgid "AUXILIARY_2003_NAME"
-msgstr "Ginseng Fruit (Pseudo)"
+msgstr "ผลโสมเทียม"
 
 #. auxiliary.csv: 千帆城通用的高级商令。...
 msgid "AUXILIARY_2004_DESC"
-msgstr "A high-level commercial token commonly used in Thousand Sails City."
+msgstr "ป้ายการค้าขั้นสูงที่ใช้กันทั่วไปในเมืองพันใบเรือ"
 
 #. auxiliary.csv: 万宝令
 msgid "AUXILIARY_2004_NAME"
-msgstr "Wanbao Token"
+msgstr "ป้ายคำสั่งหมื่นสมบัติ"
 
 #. auxiliary.csv: 提炼百斤凡铁才得一两，提升法器品质的基础...
 msgid "AUXILIARY_2005_DESC"
-msgstr "Refined from a hundred jin of common iron to get one tael"
+msgstr ""
+"ถลุงจากเหล็กธรรมดาร้อยจินจึงได้เพียงหนึ่งตำลึง "
+"เป็นวัสดุพื้นฐานสำหรับยกระดับคุณภาพเครื่องมือวิเศษ"
 
 #. auxiliary.csv: 铁精
 msgid "AUXILIARY_2005_NAME"
-msgstr "Iron Essence"
+msgstr "แก่นเหล็กกลั่น"
 
 #. auxiliary.csv: 可勘破虚妄，直视本源，寻龙定穴....
 msgid "AUXILIARY_2006_DESC"
 msgstr ""
-"It can see through falsehoods, gain insight into the origin, seek the "
-"spiritual opportunities of heaven and earth, and look directly at the Great "
-"Dao."
+"สามารถมองทะลุความลวง ล่วงรู้ต้นกำเนิด ค้นหาปราณฟ้าดิน และมองตรงสู่มหาเต๋าได้"
 
 #. auxiliary.csv: 源天神眼
 msgid "AUXILIARY_2006_NAME"
-msgstr "Heaven-Reaching Dharma Eye"
+msgstr "ดวงตาสวรรค์ต้นกำเนิด"
 
 #. auxiliary.csv: 步履生云，身轻如燕，赶路必备....
 msgid "AUXILIARY_2007_DESC"
-msgstr "Steps born on clouds"
+msgstr ""
+"ยามก้าวเท้าเกิดเมฆา ร่างกายเบาสบายดั่งนกนางแอ่น จำเป็นสำหรับการเดินทางไกล"
 
 #. auxiliary.csv: 踏云靴
 msgid "AUXILIARY_2007_NAME"
-msgstr "Cloud Treading Boots"
+msgstr "รองเท้าเหยียบเมฆ"
 
 #. auxiliary.csv: 佛门至宝，持之可灵台清明，悟性大增....
 msgid "AUXILIARY_2008_DESC"
-msgstr "A supreme treasure of Buddhism"
+msgstr ""
+"สมบัติสูงสุดแห่งฝ่ายพุทธ "
+"ผู้ถือไว้จะทำให้จิตใจกระจ่างใสและปัญญาตระหนักรู้เพิ่มขึ้นมาก"
 
 #. auxiliary.csv: 菩提子
 msgid "AUXILIARY_2008_NAME"
-msgstr "Bodhi Seed"
+msgstr "เมล็ดโพธิ์"
 
 #. auxiliary.csv: 刀枪不入，水火不侵，贴身软甲....
 msgid "AUXILIARY_2009_DESC"
-msgstr "Invulnerable to swords and spears"
+msgstr ""
+"เกราะอ่อนสวมแนบเนื้อ ไม่มีดาบหรือหอกใดทำอันตรายได้ "
+"ทั้งน้ำและไฟก็ไม่อาจแทรกซึม"
 
 #. auxiliary.csv: 金丝软甲
 msgid "AUXILIARY_2009_NAME"
-msgstr "Golden Thread Soft Armor"
+msgstr "เกราะอ่อนไหมทอง"
 
 #. auxiliary.csv: 古墓派至宝，在此床上修炼，事半功倍，且无...
 msgid "AUXILIARY_2010_DESC"
 msgstr ""
-"Made of extreme northern black ice. Cultivating on it can suppress the fire "
-"of the heart and yield twice the result with half the effort."
+"สร้างขึ้นจากน้ำแข็งทมิฬสุดขั้วแดนเหนือ "
+"การบำเพ็ญบนเตียงนี้สามารถกดระงับไฟในใจได้ ผลลัพธ์จึงทวีคูณ"
 
 #. auxiliary.csv: 寒玉床
 msgid "AUXILIARY_2010_NAME"
-msgstr "Black Ice Jade Couch"
+msgstr "เตียงหยกเย็น"
 
 #. auxiliary.csv: 千人千面，不仅掩盖容貌，更能掩盖气息....
 msgid "AUXILIARY_2011_DESC"
-msgstr "A thousand faces for a thousand people"
+msgstr ""
+"พันคนพันหน้า ไม่เพียงปิดบังใบหน้า แต่ยังปิดบังลมหายใจและกลิ่นอายได้อีกด้วย"
 
 #. auxiliary.csv: 无相面具
 msgid "AUXILIARY_2011_NAME"
-msgstr "Formless Mask"
+msgstr "หน้ากากไร้ลักษณ์"
 
 #. auxiliary.csv: 飞行法器，速度极快，居家旅行杀人越货必备...
 msgid "AUXILIARY_2051_DESC"
-msgstr "A flying artifact"
+msgstr ""
+"เครื่องมือวิเศษสำหรับบินได้ ความเร็วสูงยิ่ง "
+"เป็นของจำเป็นสำหรับการเดินทางท่องเที่ยวและงานฆ่าฟันปล้นชิง"
 
 #. auxiliary.csv: 神风舟
 msgid "AUXILIARY_2051_NAME"
-msgstr "Divine Wind Boat"
+msgstr "เรือลมเทพ"
 
 #. auxiliary.csv: 上古神器，拥有穿梭时空之力，此为仿品，仅...
 msgid "AUXILIARY_2052_DESC"
 msgstr ""
-"An ancient divine artifact with the power to travel through time and space; "
-"this is an imitation"
+"สมบัติเทพโบราณ มีพลังท่องทะลุกาลเวลาและห้วงอวกาศ ชิ้นนี้เป็นของเลียนแบบ "
+"จึงเพียงสอดส่องได้ไกลเท่านั้น"
 
 #. auxiliary.csv: 昆仑镜
 msgid "AUXILIARY_2052_NAME"
-msgstr "Kunlun Mirror"
+msgstr "กระจกคุนหลุน"
 
 #. auxiliary.csv: 夺天地之造化，聚日月之精华，催熟万物....
 msgid "AUXILIARY_2053_DESC"
 msgstr ""
-"Seizing the creation of heaven and earth, gathering the essence of the sun "
-"and moon. The spiritual liquid in the bottle can ripen all things."
+"ชิงความสร้างสรรค์แห่งฟ้าดิน รวบรวมแก่นสารสุริยันจันทรา "
+"ของเหลววิญญาณในขวดสามารถเร่งให้สรรพสิ่งสุกงอมได้"
 
 #. auxiliary.csv: 掌天瓶
 msgid "AUXILIARY_2053_NAME"
-msgstr "Creation Emerald Bottle"
+msgstr "ขวดกุมฟ้า"
 
 #. auxiliary.csv: 龙凤和鸣，心意相通，双修进境一日千里....
 msgid "AUXILIARY_2054_DESC"
-msgstr "Dragon and phoenix in harmony"
+msgstr ""
+"มังกรและหงส์ประสานเสียง จิตใจสื่อถึงกัน "
+"บำเพ็ญคู่แล้วความก้าวหน้าดั่งพันลี้ในวันเดียว"
 
 #. auxiliary.csv: 龙凤呈祥戒
 msgid "AUXILIARY_2054_NAME"
-msgstr "Dragon and Phoenix Ring"
+msgstr "แหวนมังกรหงส์มงคล"
 
 #. auxiliary.csv: 披上后身形尽隐，连神识也难以察觉....
 msgid "AUXILIARY_2055_DESC"
-msgstr "When worn"
+msgstr ""
+"เมื่อสวมคลุมแล้วรูปร่างจะเลือนหายไปทั้งหมด "
+"แม้แต่จิตสัมผัสก็ยังยากที่จะรับรู้ได้"
 
 #. auxiliary.csv: 隐形披风
 msgid "AUXILIARY_2055_NAME"
-msgstr "Invisibility Cloak"
+msgstr "ผ้าคลุมล่องหน"
 
 #. auxiliary.csv: 套在妖兽颈上，任其凶焰滔天，也要乖乖听命...
 msgid "AUXILIARY_2056_DESC"
-msgstr "Placed on a demonic beast's neck"
+msgstr ""
+"เมื่อสวมไว้ที่คอสัตว์อสูร ไม่ว่ามันจะเหี้ยมโหดเพียงใด "
+"ก็ต้องยอมเชื่อฟังแต่โดยดี"
 
 #. auxiliary.csv: 御兽环
 msgid "AUXILIARY_2056_NAME"
-msgstr "Beast Taming Ring"
+msgstr "ห่วงควบคุมสัตว์"
 
 #. auxiliary.csv: 太虚幻境所化，万法不沾，防御力惊人....
 msgid "AUXILIARY_2057_DESC"
-msgstr "Transformed from the Void Illusion Realm"
+msgstr "แปรสภาพมาจากแดนมายาสุญญตา ไม่มีวิชาใดแตะต้องได้ พลังป้องกันน่าตกตะลึง"
 
 #. auxiliary.csv: 太虚甲
 msgid "AUXILIARY_2057_NAME"
-msgstr "Void Armor"
+msgstr "เกราะสุญญตา"
 
 #. auxiliary.csv: 仿太上老君炼丹炉，丹成九转，药效倍增....
 msgid "AUXILIARY_2058_DESC"
-msgstr "An imitation of Grand Supreme Elder Lord's alchemy furnace"
+msgstr ""
+"เลียนแบบเตาปรุงโอสถของไท่ซ่างเล่าจวิน หลอมโอสถครบเก้าครั้งกลั่น "
+"ยาสรรพคุณทวีคูณ"
 
 #. auxiliary.csv: 八卦炉
 msgid "AUXILIARY_2058_NAME"
-msgstr "Eight Trigrams Furnace"
+msgstr "เตาแปดทิศ"
 
 #. auxiliary.csv: 放入一文，取出万贯，财源滚滚....
 msgid "AUXILIARY_2059_DESC"
-msgstr "Put in one coin"
+msgstr ""
+"ใส่เงินหนึ่งเหรียญทองแดง หยิบออกมาได้หมื่นพวง ทรัพย์ศฤงคารไหลมามิขาดสาย"
 
 #. auxiliary.csv: 聚宝盆
 msgid "AUXILIARY_2059_NAME"
-msgstr "Treasure Basin"
+msgstr "อ่างรวมสมบัติ"
 
 #. auxiliary.csv: 以天地为炉，造化为工，炼制万物....
 msgid "AUXILIARY_2060_DESC"
-msgstr "Using heaven and earth as the furnace and creation as the worker"
+msgstr "ใช้ฟ้าดินเป็นเตา ใช้การสร้างสรรค์เป็นช่าง หลอมสรรพสิ่ง"
 
 #. auxiliary.csv: 天地烘炉
 msgid "AUXILIARY_2060_NAME"
-msgstr "Heaven and Earth Furnace"
+msgstr "เตาหลอมฟ้าดิน"
 
 #. auxiliary.csv: 背负六道，剑出轮回，悟剑良伴....
 msgid "AUXILIARY_2061_DESC"
-msgstr "Carrying the six paths"
+msgstr ""
+"แบกหกภพไว้ด้านหลัง กระบี่ออกคือวัฏจักรเวียนว่าย "
+"เป็นสหายคู่คิดในการหยั่งรู้กระบี่"
 
 #. auxiliary.csv: 六道剑匣
 msgid "AUXILIARY_2061_NAME"
-msgstr "Six Paths Sword Casket"
+msgstr "กล่องกระบี่หกภพ"
 
 #. auxiliary.csv: 受命于天，既寿永昌。皇威浩荡，震慑宵小....
 msgid "AUXILIARY_2062_DESC"
-msgstr "Mandated by Heaven"
+msgstr ""
+"ได้รับบัญชาจากสวรรค์ ทรงพระชนม์ยืนยาวและรุ่งเรืองตลอดกาล "
+"พระบารมีจักรพรรดิแผ่ไพศาล ข่มขวัญคนพาล"
 
 #. auxiliary.csv: 传国玉玺
 msgid "AUXILIARY_2062_NAME"
-msgstr "Imperial Seal"
+msgstr "ตราหยกสืบราชบัลลังก์"
 
 #. auxiliary.csv: 可移动的灵气之源，随身携带的洞天福地....
 msgid "AUXILIARY_2063_DESC"
 msgstr ""
-"A movable source of spiritual energy, a cultivation treasure land carried "
-"with you."
+"ดวงตาปราณวิญญาณที่เคลื่อนย้ายได้ "
+"เป็นดินแดนบำเพ็ญอันล้ำค่าที่พกพาติดตัวไปได้ทุกที่"
 
 #. auxiliary.csv: 灵眼之泉
 msgid "AUXILIARY_2063_NAME"
-msgstr "Spirit Spring Eye"
+msgstr "น้ำพุตาวิญญาณ"
 
 #. auxiliary.csv: 血海不枯，冥河不死。极度邪恶的掠夺法宝....
 msgid "AUXILIARY_2064_DESC"
-msgstr "The sea of blood never dries"
+msgstr ""
+"ทะเลเลือดไม่เคยเหือดแห้ง แม่น้ำนรกไม่เคยตาย "
+"เป็นสมบัติวิเศษชิงทรัพย์อันชั่วร้ายสุดขีด"
 
 #. auxiliary.csv: 万魂幡
 msgid "AUXILIARY_2064_NAME"
-msgstr "Ten Thousand Souls Banner"
+msgstr "ธงหมื่นวิญญาณ"
 
 #. auxiliary.csv: 木系至宝，不仅可炼制神丹，鼎中更自成一界...
 msgid "AUXILIARY_2065_DESC"
 msgstr ""
-"Carved from ancient divine wood. It can not only refine divine pills but "
-"also form a space of its own to ripen spirit herbs."
+"แกะสลักจากไม้เทพโบราณ ไม่เพียงใช้ปรุงโอสถได้ "
+"แต่ยังก่อเกิดห้วงมิติของตัวเองเพื่อเร่งให้ยาวิเศษสุกงอมได้"
 
 #. auxiliary.csv: 神木王鼎
 msgid "AUXILIARY_2065_NAME"
-msgstr "Green Wood Divine Cauldron"
+msgstr "เตาไม้เทพราชา"
 
 msgid "AUXILIARY_2081_DESC"
-msgstr "A formation disk engraved with basic spirit-calling patterns, able to draw on local spiritual energy to set a temporary formation."
+msgstr ""
+"แผ่นค่ายกลที่สลักลวดลายเชิญวิญญาณพื้นฐานไว้ "
+"สามารถดึงพลังวิญญาณของพื้นที่ปัจจุบันเพื่อวางค่ายกลชั่วคราวได้"
 
 msgid "AUXILIARY_2081_NAME"
-msgstr "Spirit-Calling Formation Disk"
+msgstr "แผ่นค่ายกลเชิญวิญญาณ"
 
 msgid "AUXILIARY_2082_DESC"
-msgstr "Its patterns connect to shallow leylines, making formations steadier and slightly improving their power and duration."
+msgstr ""
+"ลวดลายค่ายกลบนแผ่นเชื่อมต่อกับเส้นชีพจรแผ่นดินชั้นตื้น "
+"ทำให้ค่ายกลที่วางไว้มั่นคงขึ้น และอานุภาพกับระยะเวลาคงอยู่เพิ่มขึ้นเล็กน้อย"
 
 msgid "AUXILIARY_2082_NAME"
-msgstr "Leyline-Gathering Formation Disk"
+msgstr "แผ่นค่ายกลรวมชีพจรแผ่นดิน"
 
 msgid "AUXILIARY_2083_DESC"
-msgstr "Mystic pivot patterns coordinate multiple spirit circuits, empowering formations and reducing part of their spirit stone loss."
+msgstr ""
+"ใช้วงลวดลายวิญญาณแกนลึกลับครอบคลุมเส้นทางวิญญาณหลายสาย "
+"เมื่อวางค่ายกลจะทำให้พลังค่ายกลแรงกล้าขึ้น และลดการสูญเสียหินวิญญาณลงบางส่วน"
 
 msgid "AUXILIARY_2083_NAME"
-msgstr "Mystic Pivot Formation Disk"
+msgstr "แผ่นค่ายกลแกนลึกลับ"
 
 msgid "AUXILIARY_2084_DESC"
-msgstr "Its spirit patterns form a self-contained cycle, drawing void spiritual energy to greatly improve formation power, duration, and efficiency."
+msgstr ""
+"ลวดลายวิญญาณก่อตัวเป็นวัฏจักรครบรอบในตัวเอง "
+"สามารถอาศัยพลังวิญญาณแห่งความว่างเปล่าเติมเต็มค่ายกล ทำให้อานุภาพ ระยะเวลา "
+"และประสิทธิภาพการทำงานของค่ายกลเพิ่มขึ้นอย่างมาก"
 
 msgid "AUXILIARY_2084_NAME"
-msgstr "Great Void Formation Disk"
+msgstr "แผ่นค่ายกลสุญญตา"
 
 msgid "AUXILIARY_2071_DESC"
-msgstr "A Gu pouch made of coarse cloth and beast hide, used to hold common spirit insects."
+msgstr "ถุงกู่ที่ทำจากผ้าดิบและหนังสัตว์ ใช้สำหรับใส่แมลงวิญญาณทั่วไป"
 
 msgid "AUXILIARY_2071_NAME"
-msgstr "Hundred-Bug Pouch"
+msgstr "ถุงร้อยแมลง"
 
 msgid "AUXILIARY_2072_DESC"
-msgstr "A Gu vessel refined through the mutual generation method of the five venoms. Its Gu nature is relatively stable."
+msgstr ""
+"โหลกู่ที่หลอมขึ้นด้วยวิธีห้าพิษเสริมกัน ธรรมชาติของกู่จึงค่อนข้างมั่นคง"
 
 msgid "AUXILIARY_2072_NAME"
-msgstr "Five-Venom Gu Vessel"
+msgstr "โหลกู่ห้าพิษ"
 
 msgid "AUXILIARY_2073_DESC"
-msgstr "A Gu box combining mechanisms and Gu arts, suitable for concealed Gu infliction."
+msgstr "กล่องกู่ที่ผสานกลไกเข้ากับวิชากู่ สะดวกต่อการลงกู่อย่างเร้นลับ"
 
 msgid "AUXILIARY_2073_NAME"
-msgstr "Thousand-Mechanism Gu Box"
+msgstr "กล่องกู่พันกลไก"
 
 msgid "AUXILIARY_2074_DESC"
-msgstr "A brood nest occupied by mother Gu, able to command many Gu."
+msgstr "แม่กู่พำนักอยู่ในรังนี้ สามารถบังคับบัญชากู่ทั้งปวงได้"
 
 msgid "AUXILIARY_2074_NAME"
-msgstr "Myriad-Gu Brood Nest"
+msgstr "รังแม่กู่หมื่นตัว"

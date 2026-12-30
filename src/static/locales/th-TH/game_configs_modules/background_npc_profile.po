@@ -6,184 +6,184 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "BACKGROUND_NPC_ROLE_HERB_VENDOR"
-msgstr "herb vendor"
+msgstr "พ่อค้ายาสมุนไพร"
 
 msgid "BACKGROUND_NPC_ROLE_STORYTELLER"
-msgstr "teahouse storyteller"
+msgstr "นักเล่านิทานโรงน้ำชา"
 
 msgid "BACKGROUND_NPC_ROLE_PATROL_RUNNER"
-msgstr "street patrol runner"
+msgstr "เวรลาดตระเวนถนน"
 
 msgid "BACKGROUND_NPC_ROLE_TIDE_GUIDE"
-msgstr "tide guide"
+msgstr "ผู้นำทางกระแสน้ำ"
 
 msgid "BACKGROUND_NPC_ROLE_DOCK_LABORER"
-msgstr "dock laborer"
+msgstr "กรรมกรท่าเรือ"
 
 msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_GUARD"
-msgstr "mountain pass guard"
+msgstr "ทหารยามช่องเขา"
 
 msgid "BACKGROUND_NPC_ROLE_MINE_SURVIVOR"
-msgstr "mine survivor"
+msgstr "ผู้รอดชีวิตจากเหมือง"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_GATE_CHILD"
-msgstr "sect gate child"
+msgstr "เด็กเฝ้าประตูสำนัก"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_ERRAND_SERVANT"
-msgstr "outer sect servant"
+msgstr "คนรับใช้สายนอก"
 
 msgid "BACKGROUND_NPC_ROLE_YAMEN_CLERK"
-msgstr "yamen clerk"
+msgstr "เสมียนที่ว่าการ"
 
 msgid "BACKGROUND_NPC_ROLE_GRAIN_KEEPER"
-msgstr "granary keeper"
+msgstr "ผู้ดูแลยุ้งฉาง"
 
 msgid "BACKGROUND_NPC_ROLE_BLACK_MARKET_BROKER"
-msgstr "black-market broker"
+msgstr "นายหน้าตลาดมืด"
 
 msgid "BACKGROUND_NPC_ROLE_APPRAISER"
-msgstr "goods appraiser"
+msgstr "ผู้ประเมินสินค้า"
 
 msgid "BACKGROUND_NPC_ROLE_MEDICINE_ASSISTANT"
-msgstr "medicine shop assistant"
+msgstr "ลูกจ้างร้านยา"
 
 msgid "BACKGROUND_NPC_ROLE_TEA_SHED_ELDER"
-msgstr "tea shed elder"
+msgstr "ผู้เฒ่าโรงน้ำชา"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_FIELD_FARMER"
-msgstr "sect field farmer"
+msgstr "ชาวนาไร่ยา"
 
 msgid "BACKGROUND_NPC_ROLE_ALCHEMY_FIREWORKER"
-msgstr "alchemy fireworker"
+msgstr "คนคุมไฟปรุงโอสถ"
 
 msgid "BACKGROUND_NPC_ROLE_SCRIPTURE_COPYIST"
-msgstr "scripture copyist"
+msgstr "ผู้คัดลอกคัมภีร์"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_TENANT"
-msgstr "sect tenant farmer"
+msgstr "ผู้เช่าที่ดินเชิงเขา"
 
 msgid "BACKGROUND_NPC_ROLE_IMMORTAL_SEEKING_PARENT"
-msgstr "immortal-seeking parent"
+msgstr "พ่อแม่ผู้แสวงหาทางเซียน"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_BUYER"
-msgstr "sect buyer"
+msgstr "ผู้จัดซื้อของสำนัก"
 
 msgid "BACKGROUND_NPC_ROLE_HUNTER"
-msgstr "hunter"
+msgstr "พรานป่า"
 
 msgid "BACKGROUND_NPC_ROLE_HERB_GATHERER"
-msgstr "herb gatherer"
+msgstr "คนเก็บยาสมุนไพร"
 
 msgid "BACKGROUND_NPC_ROLE_FERRYMAN"
-msgstr "ferryman"
+msgstr "คนพายเรือข้ามฟาก"
 
 msgid "BACKGROUND_NPC_ROLE_CARAVAN_MERCHANT"
-msgstr "traveling merchant"
+msgstr "พ่อค้าเดินทางไกล"
 
 msgid "BACKGROUND_NPC_ROLE_POSTAL_COURIER"
-msgstr "courier"
+msgstr "คนส่งสาร"
 
 msgid "BACKGROUND_NPC_ROLE_INNKEEPER"
-msgstr "innkeeper"
+msgstr "เจ้าของโรงเตี๊ยม"
 
 msgid "BACKGROUND_NPC_ROLE_BLACKSMITH"
-msgstr "blacksmith"
+msgstr "ช่างตีเหล็ก"
 
 msgid "BACKGROUND_NPC_ROLE_ARTIFACT_SHOPKEEPER"
-msgstr "artifact shopkeeper"
+msgstr "เจ้าของร้านสมบัติวิเศษ"
 
 msgid "BACKGROUND_NPC_ROLE_WEAPON_SHOPKEEPER"
-msgstr "weapon shopkeeper"
+msgstr "เจ้าของร้านอาวุธ"
 
 msgid "BACKGROUND_NPC_ROLE_PAWNSHOP_CLERK"
-msgstr "pawnshop appraiser"
+msgstr "ผู้ตีราคาร้านรับจำนำ"
 
 msgid "BACKGROUND_NPC_ROLE_TAX_COLLECTOR"
-msgstr "tax collector"
+msgstr "เจ้าพนักงานเก็บภาษี"
 
 msgid "BACKGROUND_NPC_ROLE_CONSTABLE"
-msgstr "constable"
+msgstr "มือปราบ"
 
 msgid "BACKGROUND_NPC_ROLE_NIGHT_WATCHMAN"
-msgstr "night watchman"
+msgstr "ยามกลางคืน"
 
 msgid "BACKGROUND_NPC_ROLE_HOUSEHOLD_CLERK"
-msgstr "registry clerk"
+msgstr "เสมียนทะเบียนราษฎร"
 
 msgid "BACKGROUND_NPC_ROLE_NOTICE_CRIER"
-msgstr "notice crier"
+msgstr "คนตีฆ้องประกาศข่าว"
 
 msgid "BACKGROUND_NPC_ROLE_RELIEF_OFFICER"
-msgstr "relief officer"
+msgstr "เจ้าหน้าที่บรรเทาทุกข์"
 
 msgid "BACKGROUND_NPC_ROLE_GOVERNMENT_GATEKEEPER"
-msgstr "yamen gatekeeper"
+msgstr "คนเฝ้าประตูที่ว่าการ"
 
 msgid "BACKGROUND_NPC_ROLE_IMPERIAL_COURIER"
-msgstr "imperial courier"
+msgstr "เจ้าหน้าที่ส่งสารหลวง"
 
 msgid "BACKGROUND_NPC_ROLE_PALACE_ATTENDANT"
-msgstr "palace attendant"
+msgstr "ข้ารับใช้ในวัง"
 
 msgid "BACKGROUND_NPC_ROLE_CENSOR_RETAINER"
-msgstr "censor's retainer"
+msgstr "ผู้ติดตามขุนนางตรวจการ"
 
 msgid "BACKGROUND_NPC_ROLE_SHIPWRIGHT"
-msgstr "shipwright"
+msgstr "ช่างต่อเรือ"
 
 msgid "BACKGROUND_NPC_ROLE_SALT_STEWARD"
-msgstr "salt warehouse steward"
+msgstr "ผู้ดูแลยุ้งเกลือ"
 
 msgid "BACKGROUND_NPC_ROLE_FISHERMAN"
-msgstr "fisherman"
+msgstr "ชาวประมง"
 
 msgid "BACKGROUND_NPC_ROLE_PEARL_DIVER"
-msgstr "pearl diver"
+msgstr "คนเก็บไข่มุก"
 
 msgid "BACKGROUND_NPC_ROLE_CHART_PEDDLER"
-msgstr "chart peddler"
+msgstr "พ่อค้าแผนที่ทะเล"
 
 msgid "BACKGROUND_NPC_ROLE_PORT_TAX_COLLECTOR"
-msgstr "port tax collector"
+msgstr "เจ้าพนักงานเก็บภาษีท่าเรือ"
 
 msgid "BACKGROUND_NPC_ROLE_SHIP_CAPTAIN"
-msgstr "ship captain"
+msgstr "กัปตันเรือ"
 
 msgid "BACKGROUND_NPC_ROLE_POST_STATION_MASTER"
-msgstr "post station master"
+msgstr "หัวหน้าสถานีส่งสาร"
 
 msgid "BACKGROUND_NPC_ROLE_MINE_FOREMAN"
-msgstr "mine foreman"
+msgstr "หัวหน้าคนงานเหมือง"
 
 msgid "BACKGROUND_NPC_ROLE_MINER"
-msgstr "miner"
+msgstr "กรรมกรขุดแร่"
 
 msgid "BACKGROUND_NPC_ROLE_ORE_APPRAISER"
-msgstr "ore appraiser"
+msgstr "ผู้ตรวจคุณภาพแร่"
 
 msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_PEDDLER"
-msgstr "mountain peddler"
+msgstr "พ่อค้าเร่สินค้าภูเขา"
 
 msgid "BACKGROUND_NPC_ROLE_GINSENG_GATHERER"
-msgstr "ginseng gatherer"
+msgstr "คนหาโสม"
 
 msgid "BACKGROUND_NPC_ROLE_LUMBERJACK"
-msgstr "lumberjack"
+msgstr "คนตัดไม้"
 
 msgid "BACKGROUND_NPC_ROLE_BEAST_KEEPER"
-msgstr "spirit beast keeper"
+msgstr "ผู้เลี้ยงสัตว์วิญญาณ"
 
 msgid "BACKGROUND_NPC_ROLE_FORGE_ARTISAN"
-msgstr "forge artisan"
+msgstr "ช่างหล่อหลอมสมบัติ"
 
 msgid "BACKGROUND_NPC_ROLE_SECT_COOK"
-msgstr "sect cook"
+msgstr "พ่อครัวสำนัก"
 
 msgid "BACKGROUND_NPC_ROLE_SWEEPER_CHILD"
-msgstr "sweeper child"
+msgstr "เด็กทำความสะอาด"
 
 msgid "BACKGROUND_NPC_ROLE_VASSAL_STEWARD"
-msgstr "vassal steward"
+msgstr "ผู้ดูแลตระกูลบริวาร"
 
 msgid "BACKGROUND_NPC_ROLE_LETTER_SERVANT"
-msgstr "letter servant"
+msgstr "คนส่งจดหมาย"

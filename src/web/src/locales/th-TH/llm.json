@@ -1,95 +1,95 @@
 {
-  "loading": "Loading...",
-  "fetch_failed": "Failed to fetch configuration",
-  "test_success": "Connection test successful",
-  "save_success": "Configuration saved",
-  "test_save_failed": "Test or save failed: {error}",
-  "test_save_failed_title": "Test or Save Failed",
-  "api_key_required": "Please fill in API Key",
-  "base_url_required": "Please fill in Base URL",
-  "api_key_saved_hint": "API Key is saved. Leave it empty to keep using it, or enter a new key to replace it.",
-  "preset_applied": "Applied {name} preset ({extra})",
-  "preset_extra_key": "Please fill in API Key",
-  "preset_extra_keep_saved_key": "will keep using the saved API Key; enter a new key if you changed providers",
-  "preset_extra_keep_draft_key": "kept the API Key you already entered",
-  "preset_extra_local": "Please ensure Ollama is running",
+  "loading": "กำลังโหลด...",
+  "fetch_failed": "โหลดการตั้งค่าไม่สำเร็จ",
+  "test_success": "ทดสอบการเชื่อมต่อสำเร็จ",
+  "save_success": "บันทึกการตั้งค่าแล้ว",
+  "test_save_failed": "ทดสอบหรือบันทึกไม่สำเร็จ: {error}",
+  "test_save_failed_title": "ทดสอบหรือบันทึกไม่สำเร็จ",
+  "api_key_required": "โปรดกรอก API Key",
+  "base_url_required": "โปรดกรอก Base URL",
+  "api_key_saved_hint": "บันทึก API Key ไว้แล้ว เว้นว่างไว้เพื่อใช้คีย์เดิม หรือกรอกคีย์ใหม่เพื่อแทนที่",
+  "preset_applied": "ใช้ค่าพรีเซ็ต {name} แล้ว ({extra})",
+  "preset_extra_key": "โปรดกรอก API Key",
+  "preset_extra_keep_saved_key": "จะใช้ API Key ที่บันทึกไว้ต่อไป กรอกคีย์ใหม่หากเปลี่ยนผู้ให้บริการ",
+  "preset_extra_keep_draft_key": "ใช้ API Key ที่กรอกไว้แล้ว",
+  "preset_extra_local": "โปรดตรวจสอบว่า Ollama กำลังทำงานอยู่",
   "clear_key": {
-    "title": "Clear saved API Key?",
-    "content": "After clearing it, providers that require a key will not connect until you enter a new API Key.",
-    "confirm": "Clear",
-    "success": "Saved API Key cleared",
-    "failed": "Failed to clear API Key"
+    "title": "ล้าง API Key ที่บันทึกไว้หรือ?",
+    "content": "หลังจากล้างแล้ว ผู้ให้บริการที่ต้องใช้คีย์จะเชื่อมต่อไม่ได้จนกว่าจะกรอก API Key ใหม่",
+    "confirm": "ล้าง",
+    "success": "ล้าง API Key ที่บันทึกไว้แล้ว",
+    "failed": "ล้าง API Key ไม่สำเร็จ"
   },
   "sections": {
-    "normal_model_config": "Normal Model Configuration",
-    "fast_model_config": "Fast Model Configuration",
-    "quick_fill": "Quick Fill",
-    "api_config": "API Configuration",
-    "model_selection": "Model Selection",
-    "run_mode": "Run Mode"
+    "normal_model_config": "การตั้งค่าโมเดลปกติ",
+    "fast_model_config": "การตั้งค่าโมเดลเร็ว",
+    "quick_fill": "กรอกด่วน",
+    "api_config": "การตั้งค่า API",
+    "model_selection": "เลือกโมเดล",
+    "run_mode": "โหมดการทำงาน"
   },
   "labels": {
-    "separate_fast_config": "Use separate service configuration for the fast model",
-    "api_key": "API Key",
-    "base_url": "Base URL",
-    "normal_model": "Normal Model (Normal)",
-    "fast_model": "Fast Model (Fast)",
-    "max_concurrent_requests": "Max Concurrent Requests",
-    "what_is_api": "What is API / How to get?",
-    "api_format": "API Format"
+    "separate_fast_config": "ใช้การตั้งค่าบริการแยกสำหรับโมเดลเร็ว",
+    "api_key": "คีย์ API",
+    "base_url": "ที่อยู่ Base URL",
+    "normal_model": "โมเดลปกติ (Normal)",
+    "fast_model": "โมเดลเร็ว (Fast)",
+    "max_concurrent_requests": "คำขอพร้อมกันสูงสุด",
+    "what_is_api": "API คืออะไร / รับอย่างไร?",
+    "api_format": "รูปแบบ API"
   },
   "descs": {
-    "separate_fast_config": "When enabled, the fast model can use a different Base URL, API Key, and API format; otherwise it shares the normal model service configuration.",
-    "normal_model": "Used for complex logic, story generation, etc.",
-    "fast_model": "Used for simple judgments, frequent interactions, etc.",
-    "max_concurrent_requests": "Number of concurrent requests to AI. Higher value increases speed but may trigger API Rate Limit. Recommended: 5-20."
+    "separate_fast_config": "เมื่อเปิดใช้งาน โมเดลเร็วสามารถใช้ Base URL, API Key และรูปแบบ API ที่แตกต่างได้ มิฉะนั้นจะใช้การตั้งค่าบริการเดียวกับโมเดลปกติ",
+    "normal_model": "ใช้สำหรับตรรกะที่ซับซ้อน การสร้างเนื้อเรื่อง ฯลฯ",
+    "fast_model": "ใช้สำหรับการตัดสินใจง่ายๆ การโต้ตอบบ่อยครั้ง ฯลฯ",
+    "max_concurrent_requests": "จำนวนคำขอพร้อมกันที่ส่งไปยัง AI ค่าที่สูงขึ้นจะเร็วขึ้นแต่อาจเกิดขีดจำกัดอัตราของ API แนะนำ: 5-20"
   },
   "placeholders": {
-    "api_key": "Enter your API Key here (usually starts with sk-)",
-    "api_key_saved": "Enter a new API Key to replace the saved key",
+    "api_key": "กรอก API Key ของคุณที่นี่ (มักขึ้นต้นด้วย sk-)",
+    "api_key_saved": "กรอก API Key ใหม่เพื่อแทนที่คีย์ที่บันทึกไว้",
     "base_url": "https://api.example.com/v1",
-    "normal_model": "e.g., gpt-4, claude-3-opus, qwen-plus",
-    "fast_model": "e.g., gpt-3.5-turbo, qwen3.5-flash",
-    "max_concurrent_requests": "Default: 10"
+    "normal_model": "เช่น gpt-4, claude-3-opus, qwen-plus",
+    "fast_model": "เช่น gpt-3.5-turbo, qwen3.5-flash",
+    "max_concurrent_requests": "ค่าเริ่มต้น: 10"
   },
   "modes": {
-    "default": "Balanced (Default)",
-    "default_desc": "Auto-select models (Recommended)",
-    "normal": "Intelligent (Normal)",
-    "normal_desc": "Use intelligent model for all tasks",
-    "fast": "Fast (Fast)",
-    "fast_desc": "Use fast model for all tasks"
+    "default": "สมดุล (ค่าเริ่มต้น)",
+    "default_desc": "เลือกโมเดลอัตโนมัติ (แนะนำ)",
+    "normal": "อัจฉริยะ (Normal)",
+    "normal_desc": "ใช้โมเดลอัจฉริยะกับทุกงาน",
+    "fast": "เร็ว (Fast)",
+    "fast_desc": "ใช้โมเดลเร็วกับทุกงาน"
   },
   "formats": {
-    "openai": "OpenAI Compatible",
-    "openai_desc": "Supported by most providers",
-    "anthropic": "Anthropic Native",
-    "anthropic_desc": "Direct Anthropic Claude API"
+    "openai": "รองรับมาตรฐาน OpenAI",
+    "openai_desc": "รองรับโดยผู้ให้บริการส่วนใหญ่",
+    "anthropic": "Anthropic แบบเนทีฟ",
+    "anthropic_desc": "เชื่อมต่อ Anthropic Claude API โดยตรง"
   },
   "actions": {
-    "testing": "Testing connection...",
-    "test_and_save": "Test Connectivity and Save",
-    "clear_saved_key": "Clear Saved Key"
+    "testing": "กำลังทดสอบการเชื่อมต่อ...",
+    "test_and_save": "ทดสอบการเชื่อมต่อและบันทึก",
+    "clear_saved_key": "ล้างคีย์ที่บันทึกไว้"
   },
   "help": {
-    "title": "What is API? Configuration Guide",
-    "q1_title": "🌐 1. What is API?",
-    "q1_content": "API (Application Programming Interface) is like a 'phone line'. This game itself doesn't have thinking capabilities; it connects to a remote AI 'brain' (like Qwen or DeepSeek servers) through this line. When the game settles monthly and decides NPC actions, it sends relevant information through the API to the AI, which thinks and returns the result.",
-    "q2_title": "⚡ 2. Recommended Models (2025)",
-    "q2_qwen": "Major domestic player (Alibaba), stable with large free quotas, good for beginners.",
-    "q2_deepseek": "Extremely high cost-performance, logic fits Chinese context well.",
-    "q2_gemini": "Produced by Google, top-tier comprehensive performance.",
-    "q3_title": "📝 3. How to fill configuration?",
-    "q3_content": "Once you have an API, you need to fill in these three core parameters. Usually, you can find them in the provider's documentation:",
-    "q3_format_note": "⚠️ Note: This game supports both OpenAI-compatible and Anthropic native API formats. Most providers use the OpenAI-compatible format; if connecting directly to Anthropic API, select 'Anthropic Native' in the API Format option. We recommend using the presets.",
-    "q3_base_url": "API Base URL: The entry point to AI, usually provided by the vendor (e.g., https://api.deepseek.com).",
-    "q3_api_key": "API Key: Your identity credential, like an account password.",
-    "q3_model_name": "Model Name: Tell the server which 'brain' to use, e.g., deepseek-chat or gemini-3-flash-preview.",
-    "q4_title": "🔗 4. Where to get Key?",
-    "q5_title": "🛡️ 5. Security Note",
-    "q5_p1": "Your API Key is only saved in `secrets.json` under the local user data directory, and the locally running game backend communicates directly with the model vendor. This game (Cultivation World Simulator) is completely open-source and will never upload your Key to any third-party server. Also, please do not share the user data directory that contains settings/secrets.",
-    "q5_p2": "Token usage incurs costs; please evaluate the cost of use yourself.",
-    "confirm": "I understand"
+    "title": "API คืออะไร? คู่มือการตั้งค่า",
+    "q1_title": "🌐 1. API คืออะไร?",
+    "q1_content": "API (Application Programming Interface) เปรียบเสมือน 'สายโทรศัพท์' ตัวเกมนี้ไม่มีความสามารถในการคิดในตัว มันเชื่อมต่อกับ 'สมอง' AI ระยะไกล (เช่น เซิร์ฟเวอร์ Qwen หรือ DeepSeek) ผ่านสายนี้ เมื่อเกมสรุปรายเดือนและตัดสินใจการกระทำของ NPC เกมจะส่งข้อมูลที่เกี่ยวข้องผ่าน API ไปยัง AI ซึ่งจะคิดและส่งผลลัพธ์กลับมา",
+    "q2_title": "⚡ 2. โมเดลแนะนำ (2025)",
+    "q2_qwen": "ผู้เล่นรายใหญ่ในประเทศ (Alibaba) เสถียร มีโควตาฟรีจำนวนมาก เหมาะสำหรับผู้เริ่มต้น",
+    "q2_deepseek": "คุ้มค่าที่สุด ตรรกะเข้ากับบริบทแบบจีนได้ดี",
+    "q2_gemini": "ผลิตโดย Google ประสิทธิภาพรอบด้านระดับแนวหน้า",
+    "q3_title": "📝 3. กรอกการตั้งค่าอย่างไร?",
+    "q3_content": "เมื่อได้ API แล้ว คุณต้องกรอกพารามิเตอร์หลักสามอย่างนี้ ปกติจะพบได้ในเอกสารของผู้ให้บริการ:",
+    "q3_format_note": "⚠️ หมายเหตุ: เกมนี้รองรับทั้งรูปแบบ API แบบรองรับมาตรฐาน OpenAI และแบบ Anthropic เนทีฟ ผู้ให้บริการส่วนใหญ่ใช้รูปแบบรองรับมาตรฐาน OpenAI; หากเชื่อมต่อ Anthropic API โดยตรง ให้เลือกรูปแบบ 'Anthropic แบบเนทีฟ' ในตัวเลือกรูปแบบ API แนะนำให้ใช้พรีเซ็ต",
+    "q3_base_url": "API Base URL: จุดเชื่อมต่อกับ AI ปกติผู้ให้บริการจัดหาให้ (เช่น https://api.deepseek.com)",
+    "q3_api_key": "API Key: ข้อมูลยืนยันตัวตนของคุณ เหมือนรหัสผ่านบัญชี",
+    "q3_model_name": "ชื่อโมเดล: บอกเซิร์ฟเวอร์ว่าจะใช้ 'สมอง' ไหน เช่น deepseek-chat หรือ gemini-3-flash-preview",
+    "q4_title": "🔗 4. รับคีย์ได้ที่ไหน?",
+    "q5_title": "🛡️ 5. หมายเหตุด้านความปลอดภัย",
+    "q5_p1": "API Key ของคุณจะถูกบันทึกไว้ใน `secrets.json` ภายในไดเรกทอรีข้อมูลผู้ใช้ในเครื่องเท่านั้น และแบ็กเอนด์เกมที่ทำงานในเครื่องจะสื่อสารกับผู้ให้บริการโมเดลโดยตรง เกมนี้ (เครื่องจำลองโลกบำเพ็ญ) เป็นโอเพนซอร์สโดยสมบูรณ์ และจะไม่ส่งคีย์ของคุณไปยังเซิร์ฟเวอร์ภายนอกใดๆ ทั้งสิ้น โปรดอย่าแชร์ไดเรกทอรีข้อมูลผู้ใช้ที่มีการตั้งค่าหรือความลับให้ผู้อื่น",
+    "q5_p2": "การใช้โทเค็นมีค่าใช้จ่าย โปรดประเมินค่าใช้จ่ายในการใช้งานด้วยตนเอง",
+    "confirm": "เข้าใจแล้ว"
   },
   "presets": {
     "openai": "OpenAI",
@@ -106,18 +106,18 @@
     "anthropic": "Anthropic"
   },
   "badges": {
-    "recommended": "Rec",
-    "free": "Cheap",
-    "local": "Local"
+    "recommended": "แนะนำ",
+    "free": "ประหยัด",
+    "local": "ในเครื่อง"
   },
   "help_links": {
-    "openai": "OpenAI Platform",
-    "qwen": "Aliyun Bailian (Qwen / Recommended)",
-    "deepseek": "DeepSeek Platform (Fast & Cheap)",
-    "minimax": "MiniMax Platform (1M Context, Fast)",
-    "longcat": "LongCat API Platform (Meituan, generous free quota)",
-    "openrouter": "OpenRouter (All-in-one, Recommended)",
-    "siliconflow": "SiliconFlow (Domestic Aggregation)",
-    "gemini": "Google AI Studio (Gemini)"
+    "openai": "แพลตฟอร์ม OpenAI",
+    "qwen": "Aliyun Bailian (Qwen / แนะนำ)",
+    "deepseek": "แพลตฟอร์ม DeepSeek (เร็วและถูก)",
+    "minimax": "แพลตฟอร์ม MiniMax (บริบท 1M เร็ว)",
+    "longcat": "แพลตฟอร์ม LongCat API (เหม่ยถวน โควตาฟรีมาก)",
+    "openrouter": "OpenRouter (รวมทุกอย่างในที่เดียว แนะนำ)",
+    "siliconflow": "SiliconFlow (รวบรวมบริการในประเทศ)",
+    "gemini": "สตูดิโอ AI ของ Google (Gemini)"
   }
 }

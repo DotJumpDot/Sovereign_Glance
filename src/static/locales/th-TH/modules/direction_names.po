@@ -13,20 +13,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Auxiliary [{name}]"
-msgstr "Auxiliary [{name}]"
+msgstr "อุปกรณ์เสริม [{name}]"
 
 msgid "Elixir [{name}]"
-msgstr "Elixir [{name}]"
+msgstr "โอสถ [{name}]"
 
 msgid "Heaven and Earth Phenomenon"
-msgstr "Heaven and Earth Phenomenon"
+msgstr "ปรากฏการณ์ฟ้าดิน"
 
 # Direction names
 msgid "north"
-msgstr "North"
+msgstr "เหนือ"
 
 msgid "south"
-msgstr "South"
+msgstr "ใต้"
 
 msgid "west"
-msgstr "West"
+msgstr "ตะวันตก"

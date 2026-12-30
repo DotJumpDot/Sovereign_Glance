@@ -1,31 +1,46 @@
+#
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
 "Language: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "Race"
-msgstr "Race"
+msgstr "เผ่าพันธุ์"
 
 msgid "Race [{name}]"
-msgstr "Race [{name}]"
+msgstr "เผ่าพันธุ์ [{name}]"
 
 msgid "Race: {race}"
-msgstr "Race: {race}"
+msgstr "เผ่าพันธุ์: {race}"
 
 msgid "Race Behavior Priority"
-msgstr "Race Behavior Priority"
+msgstr "ลำดับความสำคัญของพฤติกรรมตามเผ่าพันธุ์"
 
 msgid "Race Behavior Priority: {behavior}"
-msgstr "Race Behavior Priority: {behavior}"
+msgstr "ลำดับความสำคัญของพฤติกรรมตามเผ่าพันธุ์: {behavior}"
 
 msgid "Yao cultivators cannot cultivate Confucian education."
-msgstr "Yao cultivators cannot cultivate Confucian education."
+msgstr "ผู้บำเพ็ญเผ่าอสูรไม่สามารถฝึกฝนการอบรมสั่งสอนของขงจื่อได้"
 
 msgid "Yao cultivators cannot serve as mortal officials."
-msgstr "Yao cultivators cannot serve as mortal officials."
+msgstr "ผู้บำเพ็ญเผ่าอสูรไม่สามารถรับราชการเป็นขุนนางของปุถุชนได้"
 
 msgid "yao_backstory_constraint"
-msgstr "Yao backstory constraint: this character is {race}. Their origin should come from wild environments such as forests, mountains, wilderness, swamps, caves, or islands. They may have grown naturally, been raised by elders of their own kind, escaped after being hunted by human cultivators, or encountered spiritual opportunity in the wild. Do not write them as having an ordinary human city family, mortal academy, or human clan childhood."
+msgstr ""
+"ข้อจำกัดภูมิหลังของเผ่าอสูร: ตัวละครนี้คือ{race} "
+"ต้นกำเนิดควรมาจากสภาพแวดล้อมในป่า เช่น ป่าเขา ถิ่นทุรกันดาร หนองน้ำ ถ้ำ "
+"หรือเกาะ อาจเติบโตตามธรรมชาติ ถูกผู้อาวุโสในเผ่าเดียวกันเลี้ยงดู "
+"หลบหนีหลังถูกผู้บำเพ็ญมนุษย์ล่า หรือบังเอิญพบวาสนาวิญญาณในป่า "
+"ห้ามเขียนให้เติบโตในครอบครัวเมืองของมนุษย์ สำนักศึกษาปุถุชน "
+"หรือวัยเด็กในตระกูลมนุษย์"
 
-msgid "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
-msgstr "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
+msgid ""
+"{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: "
+"{relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, "
+"Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, "
+"Auxiliary: {aux}, HP: {hp}"
+msgstr ""
+"{name}, ชื่อเล่น: {nickname}, เผ่าพันธุ์: {race}, ขอบเขต: {realm}, "
+"ความสัมพันธ์: {relation}, สำนัก: {sect}, ฝ่าย: {alignment}, รูปลักษณ์: "
+"{appearance}, พรสวรรค์พิเศษ: {goldfinger}, เคล็ดวิชา: {technique}, อาวุธ: "
+"{weapon}, อุปกรณ์เสริม: {aux}, HP: {hp}"

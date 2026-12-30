@@ -1,76 +1,90 @@
+#
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
 "Language: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "rest_action_name"
-msgstr "Rest"
+msgstr "พักผ่อน"
 
 msgid "rest_description"
-msgstr "Stop to regulate breath and recover HP over 3 months. Turtle yao gain extra cultivation experience while resting."
+msgstr ""
+"หยุดพักปรับลมหายใจและฟื้นฟู HP เป็นเวลา 3 เดือน "
+"ผู้บำเพ็ญเผ่าเต่าจะได้รับประสบการณ์บำเพ็ญเพิ่มเติมขณะพักผ่อน"
 
 msgid "rest_requirements"
-msgstr "No special requirements."
+msgstr "ไม่มีข้อกำหนดพิเศษ"
 
 msgid "eat_mortals_action_name"
-msgstr "Eat Mortals"
+msgstr "กินปุถุชน"
 
 msgid "eat_mortals_description"
-msgstr "Yao cultivators slip into mortal settlements to devour mortals, refining flesh and fear into cultivation."
+msgstr ""
+"ผู้บำเพ็ญเผ่าอสูรแอบเข้าไปในถิ่นที่อยู่ของปุถุชนเพื่อกลืนกินปุถุชน "
+"กลั่นเนื้อและความหวาดกลัวเป็นประสบการณ์บำเพ็ญ"
 
 msgid "eat_mortals_requirements"
-msgstr "Requires a yao cultivator in a city region; righteous cultivators usually will not do this."
+msgstr ""
+"ต้องเป็นผู้บำเพ็ญเผ่าอสูรและอยู่ในเขตเมือง; "
+"ผู้บำเพ็ญฝ่ายธรรมะมักไม่ทำเช่นนี้"
 
 msgid "Dead avatars cannot rest."
-msgstr "Dead avatars cannot rest."
+msgstr "ตัวละครที่ตายแล้วไม่สามารถพักผ่อนได้"
 
 msgid "{avatar} begins resting."
-msgstr "{avatar} begins resting."
+msgstr "{avatar} เริ่มพักผ่อน"
 
-msgid "{avatar} finished resting, recovered {hp} HP and gained {exp} cultivation experience."
-msgstr "{avatar} finished resting, recovered {hp} HP and gained {exp} cultivation experience."
+msgid ""
+"{avatar} finished resting, recovered {hp} HP and gained {exp} cultivation "
+"experience."
+msgstr ""
+"{avatar} พักผ่อนเสร็จสิ้น ฟื้นฟู {hp} HP และได้รับประสบการณ์บำเพ็ญ {exp}"
 
 msgid "{avatar} finished resting and recovered {hp} HP."
-msgstr "{avatar} finished resting and recovered {hp} HP."
+msgstr "{avatar} พักผ่อนเสร็จสิ้น ฟื้นฟู {hp} HP"
 
 msgid "Only yao cultivators can eat mortals."
-msgstr "Only yao cultivators can eat mortals."
+msgstr "เฉพาะผู้บำเพ็ญเผ่าอสูรเท่านั้นที่กินปุถุชนได้"
 
 msgid "Righteous cultivators will not eat mortals."
-msgstr "Righteous cultivators will not eat mortals."
+msgstr "ผู้บำเพ็ญฝ่ายธรรมะจะไม่กินปุถุชน"
 
 msgid "Can only eat mortals in city areas."
-msgstr "Can only eat mortals in city areas."
+msgstr "กินปุถุชนได้เฉพาะในเขตเมืองเท่านั้น"
 
 msgid "There are no mortals here to eat."
-msgstr "There are no mortals here to eat."
+msgstr "ที่นี่ไม่มีปุถุชนให้กิน"
 
 msgid "{avatar} stalks the mortal crowds of {city}."
-msgstr "{avatar} stalks the mortal crowds of {city}."
+msgstr "{avatar} แอบสอดแนมฝูงชนปุถุชนของ{city}"
 
-msgid "{avatar} ate {count} mortals in {city}, refining flesh and fear into {exp} cultivation experience."
-msgstr "{avatar} ate {count} mortals in {city}, refining flesh and fear into {exp} cultivation experience."
+msgid ""
+"{avatar} ate {count} mortals in {city}, refining flesh and fear into {exp} "
+"cultivation experience."
+msgstr ""
+"{avatar} กินปุถุชน {count} คนใน{city} "
+"กลั่นเนื้อและความหวาดกลัวเป็นประสบการณ์บำเพ็ญ {exp}"
 
 msgid "{avatar} follows wild instincts to seek spiritual herbs at {location}"
-msgstr "{avatar} follows wild instincts to seek spiritual herbs at {location}"
+msgstr "{avatar} เดินตามสัญชาตญาณป่าเพื่อค้นหาสมุนไพรวิญญาณที่ {location}"
 
 msgid "{avatar} finished foraging through the wilds, obtained: {materials}"
-msgstr "{avatar} finished foraging through the wilds, obtained: {materials}"
+msgstr "{avatar} หาอาหารในป่าทุ่งเสร็จสิ้น ได้รับ: {materials}"
 
 msgid "{avatar} begins tracking prey by scent and instinct at {location}"
-msgstr "{avatar} begins tracking prey by scent and instinct at {location}"
+msgstr "{avatar} เริ่มติดตามกลิ่นและสัญชาตญาณเพื่อล่าเหยื่อที่ {location}"
 
 msgid "{avatar} finished a primal hunt, obtained: {materials}"
-msgstr "{avatar} finished a primal hunt, obtained: {materials}"
+msgstr "{avatar} ล่าสัตว์แบบดึกดำบรรพ์เสร็จสิ้น ได้รับ: {materials}"
 
 msgid "effect_extra_rest_exp"
-msgstr "Rest Cultivation Experience"
+msgstr "ประสบการณ์บำเพ็ญจากการพักผ่อนเพิ่มเติม"
 
 msgid "effect_extra_rest_hp_recovery_rate"
-msgstr "Rest HP Recovery Rate"
+msgstr "อัตราฟื้นฟู HP จากการพักผ่อน"
 
 msgid "effect_extra_eat_mortals_exp_multiplier"
-msgstr "Eat Mortals Cultivation Experience Multiplier"
+msgstr "ตัวคูณประสบการณ์บำเพ็ญจากการกินปุถุชน"
 
 msgid "effect_extra_cross_race_friendliness"
-msgstr "Cross-race Initial Friendliness Modifier"
+msgstr "ค่าปรับความเป็นมิตรเริ่มต้นข้ามเผ่า"

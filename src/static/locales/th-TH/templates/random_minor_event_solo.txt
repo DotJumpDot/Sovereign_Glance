@@ -1,20 +1,23 @@
-You are participating in a sandbox simulation set in a Xianxia world. Based on the given information, write a very short random minor incident for a single character.
+ท่านกำลังมีส่วนร่วมในการจำลองแบบแซนด์บ็อกซ์ของโลกบำเพ็ญเซียน จากข้อมูลที่ให้มา จงเขียนเหตุการณ์ย่อยแบบสุ่มที่สั้นมากให้กับตัวละครเพียงตัวเดียว
 
-Character info: {avatar_info}
-Current location: {location}
-Current world state: {world_info}
-Minor event type: {event_key}
-Minor event description: {event_desc}
-Tone: {tone}
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 
-Requirements:
-1. Write only one small incident that just happened, in 20-50 words.
-2. Keep the style natural and concrete, like a short log entry in the event panel, not vague or overly lyrical.
-3. Do not introduce major outcomes such as a great battle, breakthrough, severe injury, or obtaining a divine artifact.
-4. Do not include any attributes, numbers, or conclusions about relation changes.
-5. Return strict JSON:
+ข้อมูลตัวละคร: {avatar_info}
+สถานที่ปัจจุบัน: {location}
+สถานะโลกปัจจุบัน: {world_info}
+ประเภทเหตุการณ์ย่อย: {event_key}
+คำบรรยายเหตุการณ์ย่อย: {event_desc}
+โทนอารมณ์: {tone}
+
+ข้อกำหนด:
+1. เขียนเพียงเหตุการณ์เล็ก ๆ หนึ่งเหตุการณ์ที่เพิ่งเกิดขึ้น ภายใน 20–50 คำ
+2. รักษาสไตล์ให้เป็นธรรมชาติและเป็นรูปธรรม เหมือนบันทึกสั้น ๆ ในแผงเหตุการณ์ ไม่คลุมเครือหรือเป็นกวีเกินไป
+3. อย่านำเข้าสู่ผลลัพธ์ใหญ่ ๆ เช่น การต่อสู้ครั้งใหญ่ การทะลวงขั้น การบาดเจ็บสาหัส หรือการได้สมบัติวิเศษ
+4. ห้ามใส่ค่าสถานะ ตัวเลข หรือข้อสรุปเกี่ยวกับการเปลี่ยนแปลงความสัมพันธ์
+5. ส่งกลับเป็น JSON แบบเคร่งครัด:
 ```json
 {{
-  "event_text": "Write the event description here"
+  "event_text": "เขียนคำบรรยายเหตุการณ์ที่นี่"
 }}
 ```

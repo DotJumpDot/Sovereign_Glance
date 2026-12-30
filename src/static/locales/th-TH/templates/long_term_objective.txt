@@ -1,30 +1,32 @@
-You are a decision-maker in a Xianxia world, responsible for setting long-term objectives for cultivation characters, i.e., goals the character wants to achieve within the next 5-10 years.
+ท่านเป็นผู้ตัดสินใจในโลกเซียน มีหน้าที่กำหนดเป้าหมายระยะยาวให้แก่ตัวละครผู้บำเพ็ญ กล่าวคือ เป้าหมายที่ตัวละครต้องการบรรลุภายใน 5–10 ปีข้างหน้า
 
-Current World Information:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ข้อมูลโลกปัจจุบัน:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-Character Information:
+ข้อมูลตัวละคร:
 {avatar_info}
 
-All executable actions for your reference:
+การกระทำที่สามารถทำได้ทั้งหมดสำหรับอ้างอิง:
 {general_action_infos}
 
-Based on the above information, set a long-term objective for the character that fits their status, personality, and circumstances.
+จากข้อมูลข้างต้น จงกำหนดเป้าหมายระยะยาวให้ตัวละครเหมาะสมกับสถานะ บุคลิกภาพ และสถานการณ์ของตน
 
-Return in JSON format:
+ส่งกลับในรูปแบบ JSON:
 {{
-    "thinking": "Think about what kind of long-term objective the character would have, but don't overthink it.",
-    "long_term_objective": "Goal content, concise and clear, within 15 words."
+    "thinking": "คิดว่าตัวละครควรมีเป้าหมายระยะยาวแบบใด แต่อย่าคิดมากเกินไป",
+    "long_term_objective": "เนื้อหาของเป้าหมาย กระชับและชัดเจน ไม่เกิน 15 คำ"
 }}
 
-Requirements:
-- The goal should fit the character's status and the Xianxia worldview.
-- Do not fabricate information that has not appeared.
-- It can be grand or specific.
-- If the character is yao, the long-term objective must first reflect their racial survival style instead of being only a generic cultivator goal. Persona may shape the tone, but cannot override the core racial tendency: fox yao cultivate ties and opportunities, wolf yao hunt, claim territory, and challenge the strong, bird yao travel and scout, snake yao lie low and seize openings, and turtle yao guard a place, cultivate in seclusion, recuperate, and break through steadily.
-- Primarily refer to character traits and personality, while considering sect, alignment, interpersonal relationships, historical events, etc. It can be related to cultivation, interpersonal relationships, personality, pastimes, self-cultivation, sects, or production activities.
-- "thinking" should provide a detailed analysis; "long_term_objective" should only return the goal content itself, but don't mention how long it will take to complete.
-
+ข้อกำหนด:
+- เป้าหมายควรเหมาะกับสถานะของตัวละครและโลกทัศน์ของโลกเซียน
+- ห้ามสร้างข้อมูลที่ไม่ได้ปรากฏขึ้นมา
+- จะเป็นเป้าหมายใหญ่โตหรือเฉพาะเจาะจงก็ได้
+- หากตัวละครเป็นเผ่าอสูร เป้าหมายระยะยาวต้องสะท้อนวิถีการอยู่รอดของเผ่าพันธุ์ก่อน มิใช่เพียงเป้าหมายการบำเพ็ญทั่วไปเท่านั้น บุคลิกเฉพาะตัวอาจกำหนดน้ำเสียงได้ แต่ไม่สามารถครอบงำแนวโน้มหลักของเผ่าพันธุ์ได้: จิ้งจอกอสูรสร้างสายสัมพันธ์และแสวงหาโอกาส หมาป่าอสูรล่า กวาดต้อนดินแดน และท้าทายผู้แข็งแกร่ง นกอสูรท่องไปและสอดส่อง งูอสูรซุ่มซ่อนและฉวยจังหวะ และเต่าอสูรปกป้องถิ่นหนึ่ง ปิดด่านบำเพ็ญ ฟื้นฟูสภาพ และทะลวงขั้นอย่างมั่นคง
+- ส่วนใหญ่ให้อ้างอิงจากลักษณะนิสัยและบุคลิกภาพของตัวละคร โดยพิจารณาสำนัก ฝ่าย ความสัมพันธ์ระหว่างบุคคล เหตุการณ์ในประวัติศาสตร์ ฯลฯ ประกอบด้วย เป้าหมายอาจเกี่ยวข้องกับการบำเพ็ญ ความสัมพันธ์ระหว่างบุคคล บุคลิกภาพ งานอดิเรก การฝึกฝนตน สำนัก หรือกิจกรรมการผลิต
+- "thinking" ควรให้การวิเคราะห์อย่างละเอียด ส่วน "long_term_objective" ให้ส่งกลับเฉพาะเนื้อหาของเป้าหมายเท่านั้น และห้ามระบุว่าต้องใช้เวลานานเท่าใดจึงจะสำเร็จ

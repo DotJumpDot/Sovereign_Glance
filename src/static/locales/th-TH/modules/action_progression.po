@@ -13,219 +13,198 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "breakthrough probability increased by {val:.1%}"
-msgstr "Breakthrough probability increased by {val:.1%}."
+msgstr "อัตราความสำเร็จทะลวงขั้นเพิ่มขึ้น {val:.1%}"
 
 # Action: Breakthrough
 msgid "breakthrough_action_name"
-msgstr "Breakthrough"
+msgstr "ทะลวงขั้น"
 
 msgid "breakthrough_description"
-msgstr ""
-"Attempt to breakthrough realm (success increases max lifespan, failure "
-"reduces it; higher realm, lower success rate)"
+msgstr "พยายามทะลวงขอบเขต (สำเร็จจะเพิ่มขีดจำกัดอายุขัย ล้มเหลวจะลดขีดจำกัดอายุขัย; ขอบเขตยิ่งสูง อัตราความสำเร็จยิ่งต่ำ)"
 
 msgid "breakthrough_requirements"
-msgstr "Character must be at bottleneck; cannot execute consecutively"
+msgstr "ตัวละครต้องอยู่ที่คอขวด; ไม่สามารถทำต่อเนื่องได้"
 
 # Action: Cast
 msgid "cast_action_name"
-msgstr "Cast Treasure"
+msgstr "หล่อสมบัติวิเศษ"
 
 msgid "cast_description"
-msgstr ""
-"Consume materials to attempt casting treasures (target_realm: QI_REFINEMENT,"
-" FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+msgstr "ใช้วัสดุเพื่อพยายามหล่อสมบัติวิเศษ (target_realm: QI_REFINEMENT, FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
 
 msgid "cast_requirements"
-msgstr "Possess 5 materials of the same realm"
+msgstr "มีวัสดุขอบเขตเดียวกัน 5 ชิ้น"
 
 # Action: DualCultivation
 msgid "dual_cultivation_action_name"
-msgstr "Dual Cultivation"
+msgstr "บำเพ็ญคู่"
 
 msgid "dual_cultivation_description"
-msgstr "Cultivation through intimacy, target can accept or reject"
+msgstr "วิชาบำเพ็ญคู่ที่เข้าสู่มรรคาด้วยความเสน่หา เป้าหมายสามารถตอบรับหรือปฏิเสธได้"
 
 msgid "dual_cultivation_requirements"
-msgstr "Target within interaction range; cannot execute consecutively"
+msgstr "เป้าหมายอยู่ในระยะโต้ตอบ; ไม่สามารถทำต่อเนื่องได้"
 
 msgid "dual_cultivation_story_prompt"
-msgstr ""
-"Two cultivators develop feelings during dual cultivation. Describe an "
-"elegant and subtle dual cultivation experience with implied romance, "
-"reflecting their personalities, realm differences, and sweet romantic "
-"moments. Do not mention numerical experience values."
+msgstr "ผู้บำเพ็ญสองคนเกิดความรู้สึกระหว่างการบำเพ็ญคู่ พรรณนาประสบการณ์บำเพ็ญคู่ที่แยบยลและงดงามอย่างมีรสนิยมด้วยความโรแมนติกแฝงนัย สะท้อนบุคลิกภาพ ความต่างของขอบเขต และช่วงเวลาความรักอันหวานชื่นของทั้งสอง ห้ามระบุค่าประสบการณ์เป็นตัวเลข"
 
 # Action: Educate
 msgid "educate_action_name"
-msgstr "Educate"
+msgstr "สั่งสอน"
 
 msgid "educate_description"
-msgstr ""
-"Confucian cultivation. Educate people in the city to accumulate merit and "
-"luck."
+msgstr "การบำเพ็ญสายขงจื่อ สั่งสอนผู้คนในเมืองเพื่อสะสมบุญกุศลและโชควาสนา"
 
 msgid "educate_requirements"
-msgstr "Requires Confucian orthodoxy and being in a City"
+msgstr "ต้องมีสายธรรมขงจื่อและอยู่ในเมือง"
 
 msgid "govern_action_name"
-msgstr "Govern"
+msgstr "ว่าการเมือง"
 
 msgid "govern_description"
-msgstr "Handle administrative affairs for the court in a city to gain court reputation and salary."
+msgstr "จัดการกิจการปกครองให้ราชสำนักในเมือง เพื่อรับชื่อเสียงในราชสำนักและเงินเดือน"
 
 msgid "govern_requirements"
-msgstr "Must be in a City; lasts three months."
+msgstr "ต้องอยู่ในเมือง; ใช้เวลาสามเดือน"
 
 msgid "excellent progress"
-msgstr "excellent progress"
+msgstr "รุดหน้าดีเยี่ยม"
 
 msgid "gained {val} cultivation"
-msgstr "Gained {val} cultivation."
+msgstr "ได้รับพลังบำเพ็ญ {val}"
 
 # Action: Harvest
 msgid "harvest_action_name"
-msgstr "Harvest"
+msgstr "เก็บเกี่ยว"
 
 msgid "harvest_description"
-msgstr "Harvest plants in current area to obtain plant materials"
+msgstr "เก็บเกี่ยวพืชในบริเวณปัจจุบันเพื่อให้ได้วัสดุจากพืช"
 
 msgid "harvest_requirements"
-msgstr ""
-"In normal area with plants, and avatar's realm must be greater than or equal"
-" to plant's realm"
+msgstr "อยู่ในบริเวณปกติที่มีพืช และขอบเขตของตัวละครต้องมากกว่าหรือเท่ากับขอบเขตของพืช"
 
 # Action: Meditate
 msgid "meditate_action_name"
-msgstr "Meditate"
+msgstr "นั่งสมาธิ"
 
 msgid "meditate_description"
-msgstr ""
-"Buddhist cultivation. Calm the mind through Zen meditation, with a chance of"
-" epiphany for massive cultivation gain."
+msgstr "การบำเพ็ญสายพุทธ ทำจิตใจให้สงบด้วยการนั่งสมาธิ มีโอกาสตรัสรู้เพื่อรับพลังบำเพ็ญจำนวนมาก"
 
 msgid "meditate_requirements"
-msgstr "Requires Buddhist orthodoxy"
+msgstr "ต้องมีสายธรรมพุทธ"
 
 # Action: NurtureWeapon
 msgid "nurture_weapon_action_name"
-msgstr "Nurture Weapon"
+msgstr "บำรุงอาวุธ"
 
 msgid "nurture_weapon_description"
-msgstr "Nurture weapon to increase weapon proficiency"
+msgstr "บำรุงอาวุธเพื่อเพิ่มความชำนาญในการใช้อาวุธ"
 
 msgid "nurture_weapon_requirements"
-msgstr "No restrictions"
+msgstr "ไม่มีข้อจำกัด"
 
 # Action: Refine
 msgid "refine_action_name"
-msgstr "Refine Elixir"
+msgstr "ปรุงโอสถ"
 
 msgid "refine_description"
-msgstr ""
-"Consume materials to attempt refining elixirs (target_realm: QI_REFINEMENT, "
-"FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+msgstr "ใช้วัสดุเพื่อพยายามปรุงโอสถ (target_realm: QI_REFINEMENT, FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
 
 msgid "refine_requirements"
-msgstr "Possess 3 materials of the same realm"
+msgstr "มีวัสดุขอบเขตเดียวกัน 3 ชิ้น"
 
 # Action: Respire
 msgid "respire_action_name"
-msgstr "Respire"
+msgstr "ฝึกลมหายใจ"
 
 msgid "respire_description"
-msgstr ""
-"Conform to the Heavenly Dao and respire Qi. The higher the spiritual energy "
-"density, the better the effect."
+msgstr "คล้อยตามเต๋าสวรรค์เพื่อฝึกลมหายใจกลั่นปราณวิญญาณ ปราณวิญญาณยิ่งหนาแน่น ผลลัพธ์ยิ่งดี"
 
 msgid "respire_requirements"
-msgstr "Requires Daoist orthodoxy or Rogue cultivator status"
+msgstr "ต้องมีสายธรรมเต๋าหรือสถานะผู้บำเพ็ญอิสระ"
 
 msgid "respire_sect_hq_members_only"
-msgstr "Only disciples of this sect can respire at its headquarters."
+msgstr "เฉพาะศิษย์ของสำนักนี้เท่านั้นที่ฝึกลมหายใจที่ที่มั่นสำนักได้"
 
 msgid "respire_efficiency_sect_hq"
-msgstr "steady progress (sect headquarters)"
+msgstr "รุดหน้าสม่ำเสมอ (ที่มั่นสำนัก)"
 
 # Action: SelfHeal
 msgid "self_heal_action_name"
-msgstr "Self Heal"
+msgstr "รักษาบาดแผล"
 
 msgid "self_heal_description"
-msgstr ""
-"Heal injuries through meditation; can fully recover at sect headquarters"
+msgstr "รักษาบาดแผลด้วยการเคลื่อนพลังวิญญาณ; ที่ที่มั่นสำนักสามารถฟื้นฟูจนหายดีได้"
 
 msgid "self_heal_requirements"
-msgstr "Current HP not full"
+msgstr "HP ปัจจุบันยังไม่เต็ม"
 
 msgid "slow progress (essence mismatch)"
-msgstr "slow progress (essence mismatch)"
+msgstr "รุดหน้าช้า (ปราณวิญญาณไม่เข้ากัน)"
 
 msgid "slow progress (sparse essence)"
-msgstr "slow progress (sparse essence)"
+msgstr "รุดหน้าช้า (ปราณวิญญาณเบาบาง)"
 
 # Action: Temper
 msgid "temper_action_name"
-msgstr "Body Tempering"
+msgstr "หลอมกายา"
 
 msgid "temper_description"
-msgstr ""
-"Tempers the body through extreme training, relying on neither outside aid "
-"nor spiritual qi."
+msgstr "หล่อหลอมกายาด้วยการฝึกฝนสุดขีด ไม่พึ่งพาสิ่งภายนอกและไม่ใช้ปราณวิญญาณ"
 
 msgid "temper_requirements"
-msgstr "Requires Martial Orthodoxy"
+msgstr "ต้องมีสายธรรมบู๊"
 
 msgid "{avatar} begins Zen Meditation."
-msgstr "{avatar} begins Zen Meditation."
+msgstr "{avatar} เริ่มนั่งสมาธิเข้าฌาน"
 
 msgid "{avatar} begins attempting breakthrough"
-msgstr "{avatar} begins attempting breakthrough"
+msgstr "{avatar} เริ่มพยายามทะลวงขอบเขต"
 
 msgid "{avatar} begins attempting to cast {realm}-tier treasure"
-msgstr "{avatar} begins attempting to cast {realm}-tier treasure"
+msgstr "{avatar} เริ่มพยายามหล่อสมบัติวิเศษระดับ {realm}"
 
 msgid "{avatar} begins attempting to refine {realm}-tier elixir"
-msgstr "{avatar} begins attempting to refine {realm}-tier elixir"
+msgstr "{avatar} เริ่มพยายามปรุงโอสถระดับ {realm}"
 
 msgid "{avatar} begins educating people in {city}."
-msgstr "{avatar} begins educating people in {city}."
+msgstr "{avatar} เริ่มสั่งสอนผู้คนใน {city}"
 
 msgid "{avatar} begins governing in {city}."
-msgstr "{avatar} begins governing in {city}."
+msgstr "{avatar} เริ่มว่าการเมืองใน {city}"
 
 msgid "{avatar} begins tempering body strength"
-msgstr "{avatar} begins Body Tempering"
+msgstr "{avatar} เริ่มหลอมกายา"
 
 msgid "{avatar} completed meditation with a peaceful mind."
-msgstr "{avatar} completed meditation with a peaceful mind."
+msgstr "{avatar} นั่งสมาธิเสร็จสิ้น จิตใจสงบ"
 
 msgid "{avatar} finished educating people. Merit accumulated (+{exp})."
-msgstr "{avatar} finished educating people. Merit accumulated (+{exp})."
+msgstr "{avatar} สั่งสอนผู้คนเสร็จสิ้น บุญกุศลสะสม (+{exp})"
 
 msgid "{avatar} governed effectively in {city}. Court reputation +{reputation}, salary +{salary} spirit stones."
-msgstr "{avatar} governed effectively in {city}. Court reputation +{reputation}, salary +{salary} spirit stones."
+msgstr "{avatar} ว่าการเมืองใน {city} ได้ผลดียิ่ง ชื่อเสียงในราชสำนัก +{reputation} เงินเดือน +{salary} หินวิญญาณ"
 
 msgid "{avatar} was promoted from {old_rank} to {new_rank} for distinguished governance."
-msgstr "{avatar} was promoted from {old_rank} to {new_rank} for distinguished governance."
+msgstr "{avatar} ได้รับการเลื่อนจาก {old_rank} เป็น {new_rank} เพราะผลงานการปกครองโดดเด่น"
 
 msgid "{avatar} was governing in {city}."
-msgstr "{avatar} was governing in {city}."
+msgstr "{avatar} กำลังว่าการเมืองใน {city}"
 
 msgid "{avatar} completed a round of governance, and new ripples spread through court and countryside."
-msgstr "{avatar} completed a round of governance, and new ripples spread through court and countryside."
+msgstr "{avatar} ว่าการเมืองครบหนึ่งรอบ คลื่นใหม่แผ่ไปทั่วราชสำนักและหัวเมือง"
 
 msgid "{avatar} healing completed (recovered {amount} HP, current HP {hp})"
-msgstr "{avatar} healing completed (recovered {amount} HP, current HP {hp})"
+msgstr "{avatar} รักษาบาดแผลเสร็จสิ้น (ฟื้นฟู {amount} HP, HP ปัจจุบัน {hp})"
 
 msgid "{avatar} successfully cast {realm}-tier {label} '{item}'"
-msgstr "{avatar} successfully cast {realm}-tier {label} '{item}'"
+msgstr "{avatar} หล่อ {label} ระดับ {realm} '{item}' สำเร็จ"
 
 msgid "{avatar} successfully refined {realm}-tier elixir '{item}'"
-msgstr "{avatar} successfully refined {realm}-tier elixir '{item}'"
+msgstr "{avatar} ปรุงโอสถระดับ {realm} '{item}' สำเร็จ"
 
 msgid "{initiator} invites {target} for dual cultivation"
-msgstr "{initiator} invites {target} for dual cultivation"
+msgstr "{initiator} ชวน {target} บำเพ็ญคู่"
 
 msgid "Must be in a City to govern."
-msgstr "Must be in a City to govern."
+msgstr "ต้องอยู่ในเมืองจึงจะว่าการเมืองได้"

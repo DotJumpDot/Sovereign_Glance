@@ -13,17 +13,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Mortal"
-msgstr "Mortal"
+msgstr "ปุถุชน"
 
 # Option B
 msgid "Sell new {label}『{new_name}』for spirit stones, keep current status"
-msgstr "Sell new {label}『{new_name}』for spirit stones, keep current status"
+msgstr "ขาย{label}ใหม่『{new_name}』แลกหินวิญญาณ คงสถานะเดิมไว้"
 
 msgid "core_formation"
-msgstr "Core Formation"
+msgstr "ก่อแก่นทอง"
 
 msgid "foundation_establishment"
-msgstr "Foundation Establishment"
+msgstr "สร้างฐานราก"
 
 msgid "nascent_soul"
-msgstr "Nascent Soul"
+msgstr "กำเนิดทารกวิญญาณ"

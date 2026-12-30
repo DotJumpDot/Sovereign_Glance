@@ -14,11 +14,11 @@ msgstr ""
 
 # Death reasons
 msgid "Killed by {killer}"
-msgstr "Killed by {killer}"
+msgstr "ถูก{killer}สังหาร"
 
 # Relation & Root & Appearance & Sect (Refined)
 msgid "Unknown reason"
-msgstr "Unknown reason"
+msgstr "ไม่ทราบสาเหตุ"
 
 msgid "{name} (Deceased: {reason})"
-msgstr "{name} (Deceased: {reason})"
+msgstr "{name} (เสียชีวิต: {reason})"

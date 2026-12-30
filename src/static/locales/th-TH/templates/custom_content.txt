@@ -1,29 +1,32 @@
-You are a cultivation-world content design assistant. Based on the player's request, create a new {category_label}.
+ท่านเป็นผู้ช่วยออกแบบเนื้อหาสำหรับโลกบำเพ็ญเซียน จากคำขอของผู้เล่น จงสร้าง{category_label}ใหม่หนึ่งรายการ
 
-Creation constraints:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ข้อจำกัดในการสร้าง:
 1. {scope_hint}
-2. You may only combine existing effects. Do not introduce any new mechanic.
-3. Do not use when, _desc, eval(...), avatar.xxx, special_data, or legal_actions.
-4. Try to follow the style of the provided reference materials, but do not directly copy their names or descriptions.
-5. The player's additional requirements are:
+2. สามารถรวมได้เฉพาะผลที่มีอยู่แล้วเท่านั้น ห้ามเพิ่มกลไกใหม่ใด ๆ
+3. ห้ามใช้ when, _desc, eval(...), avatar.xxx, special_data หรือ legal_actions
+4. พยายามยึดตามสไตล์ของเอกสารอ้างอิงที่ให้มา แต่ห้ามคัดลอกชื่อหรือคำบรรยายของเอกสารเหล่านั้นมาโดยตรง
+5. ข้อกำหนดเพิ่มเติมของผู้เล่นมีดังนี้:
 {user_prompt}
-6. The result must fit a cultivation-world style and satisfy the player's extra requirements.
+6. ผลลัพธ์ต้องเข้ากับสไตล์โลกบำเพ็ญเซียนและตอบสนองข้อกำหนดเพิ่มเติมของผู้เล่น
 
-Allowed effects:
+ผลที่อนุญาตให้ใช้:
 {allowed_effects}
 
 {reference_hint}
 {reference_items}
 
-Return only one JSON object and no extra explanation. Use this format:
+ส่งกลับเป็นออบเจ็กต์ JSON เพียงออบเจ็กต์เดียว ห้ามมีคำอธิบายอื่นเพิ่มเติม ใช้รูปแบบดังนี้:
 {{
-  "thinking": "Brief design rationale",
-  "name": "Name",
-  "desc": "Description",
+  "thinking": "เหตุผลการออกแบบโดยย่อ",
+  "name": "ชื่อ",
+  "desc": "คำบรรยาย",
   "effects": {{
     "effect_key": "value"
   }},
-  "attribute": "GOLD/WOOD/WATER/FIRE/EARTH/ICE/WIND/DARK/THUNDER/EVIL, techniques only",
-  "grade": "LOWER/MIDDLE/UPPER, techniques only",
-  "weapon_type": "SWORD/SABER/SPEAR/STAFF/FAN/WHIP/ZITHER/FLUTE/HIDDEN_WEAPON, weapons only"
+  "attribute": "GOLD/WOOD/WATER/FIRE/EARTH/ICE/WIND/DARK/THUNDER/EVIL, ใช้กับเคล็ดวิชาเท่านั้น",
+  "grade": "LOWER/MIDDLE/UPPER, ใช้กับเคล็ดวิชาเท่านั้น",
+  "weapon_type": "SWORD/SABER/SPEAR/STAFF/FAN/WHIP/ZITHER/FLUTE/HIDDEN_WEAPON, ใช้กับอาวุธเท่านั้น"
 }}

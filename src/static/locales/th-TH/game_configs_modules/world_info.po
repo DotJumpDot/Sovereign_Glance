@@ -15,293 +15,332 @@ msgstr ""
 #. world_info.csv: 你有一系列可以执行的动作。要注意动作的效果、限制条件、区域和时间。
 msgid "WORLD_INFO_ACTION_DESC"
 msgstr ""
-"You have a series of executable actions. Pay attention to the effects, "
-"restrictions, regions, and time of actions."
+"คุณมีชุดการกระทำที่สามารถปฏิบัติได้ ต้องใส่ใจในผลลัพธ์ เงื่อนไข พื้นที่ "
+"และเวลาของแต่ละการกระทำ"
 
 msgid "WORLD_INFO_ACTION_NAME"
-msgstr "Action"
+msgstr "การกระทำ"
 
 msgid "WORLD_INFO_ACTION_TITLE"
-msgstr "Action"
+msgstr "การกระทำ"
 
 #. world_info.csv: 每隔一段不确定的时间会有神秘人组织的拍卖会，或许有好货出售。
 msgid "WORLD_INFO_AUCTION_DESC"
 msgstr ""
-"Every uncertain period of time, there will be an auction organized by a "
-"mysterious person, perhaps selling good goods."
+"ทุกช่วงเวลาที่ไม่แน่นอนจะมีงานประมูลที่จัดขึ้นโดยบุคคลลึกลับ "
+"อาจมีของดีออกมาขาย"
 
 msgid "WORLD_INFO_AUCTION_NAME"
-msgstr "Auction"
+msgstr "การประมูล"
 
 msgid "WORLD_INFO_AUCTION_TITLE"
-msgstr "Auction"
+msgstr "การประมูล"
 
 #. world_info.csv: 弱肉强食，境界压制极大，高境界者对低境界者有绝对优势。若对方死亡，胜者可掠夺败者财物。
 msgid "WORLD_INFO_BATTLE_DESC"
 msgstr ""
-"Survival of the fittest; realm suppression is huge, high-realm cultivators "
-"have an absolute advantage over low-realm ones. If the opponent dies, the "
-"winner can plunder the loser's belongings."
+"ผู้แข็งแกร่งรอด ผู้อ่อนแอตาย การกดทับขอบเขตมีมหาศาล "
+"ผู้มีขอบเขตสูงมีข้อได้เปรียบเด็ดขาดเหนือผู้มีขอบเขตต่ำ หากคู่ต่อสู้เสียชีวิต"
+" ผู้ชนะสามารถปล้นทรัพย์สินของผู้แพ้ได้"
 
 msgid "WORLD_INFO_BATTLE_NAME"
-msgstr "Battle"
+msgstr "การต่อสู้"
 
 msgid "WORLD_INFO_BATTLE_TITLE"
-msgstr "Battle"
+msgstr "การต่อสู้"
 
 #. world_info.csv: 修炼可以增加经验，直到到达突破前的瓶颈。突破是概率事件，突破后会进入下一个境界。
 msgid "WORLD_INFO_CULTIVATION_DESC"
 msgstr ""
-"Cultivation accumulates power until the current rank reaches its bottleneck."
-" Breakthroughs can succeed or fail; success advances the character to the "
-"next rank, while failure may carry a cost."
+"การบำเพ็ญจะสะสมผลการบำเพ็ญจนกว่าจะถึงจุดคอขวดของขั้นปัจจุบัน "
+"การทะลวงขั้นมีทั้งสำเร็จและล้มเหลว หากสำเร็จจะก้าวเข้าสู่ขั้นถัดไป "
+"หากล้มเหลวอาจต้องแลกด้วยราคาบางอย่าง"
 
 msgid "WORLD_INFO_CULTIVATION_NAME"
-msgstr "Cultivation"
+msgstr "การบำเพ็ญ"
 
 msgid "WORLD_INFO_CULTIVATION_TITLE"
-msgstr "Cultivation"
+msgstr "การบำเพ็ญ"
 
 #. world_info.csv: HP降至0以下也会死亡。
 msgid "WORLD_INFO_DEATH_DESC"
-msgstr "HP dropping below 0 also causes death."
+msgstr "HP ลดต่ำกว่า 0 ก็จะเสียชีวิตเช่นกัน"
 
 msgid "WORLD_INFO_DEATH_NAME"
-msgstr "Death"
+msgstr "ความตาย"
 
 msgid "WORLD_INFO_DEATH_TITLE"
-msgstr "Death"
+msgstr "ความตาย"
 
 #. world_info.csv: 通过兵器、辅助装备、丹药等装备，可以获得额外的属性加成，获得或小或大的增益。拥有好的装备或者服...
 msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_DESC"
 msgstr ""
-"Weapons, auxiliary equipment, and elixirs provide extra bonuses. High-grade "
-"equipment and suitable elixirs can greatly improve a cultivator's survival "
-"and combat ability."
+"อาวุธ อุปกรณ์เสริม และโอสถสามารถเพิ่มโบนัสพิเศษให้ได้ "
+"อุปกรณ์ชั้นสูงและโอสถที่เหมาะสมมักช่วยยกระดับความสามารถในการอยู่รอดและการต่อสู้ของผู้บำเพ็ญได้อย่างชัดเจน"
 
 msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_NAME"
-msgstr "Equipment & Elixir"
+msgstr "อุปกรณ์และโอสถ"
 
 msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_TITLE"
-msgstr "Equipment & Elixir"
+msgstr "อุปกรณ์และโอสถ"
 
 #. world_info.csv: 这是一个诸多修士竞相修行，纷争四起的修仙世界。
 msgid "WORLD_INFO_INTRO_DESC"
-msgstr "This is a cultivation world where many cultivators compete and conflicts rage on all sides."
+msgstr ""
+"นี่คือโลกบำเพ็ญเซียนที่หมู่ผู้บำเพ็ญต่างชิงกันบำเพ็ญ "
+"และความขัดแย้งปะทุขึ้นทุกสารทิศ"
 
 msgid "WORLD_INFO_INTRO_NAME"
-msgstr "Introduction"
+msgstr "บทนำ"
 
 msgid "WORLD_INFO_INTRO_TITLE"
-msgstr "Introduction"
+msgstr "บทนำ"
 
 #. world_info.csv: 若当前年龄达到最大寿元，会立刻死亡。突破境界可以增加最大寿元，突破失败也可能折损寿元。
 msgid "WORLD_INFO_LIFESPAN_DESC"
 msgstr ""
-"Every character has a lifespan limit. When lifespan is exhausted, death "
-"follows; realm breakthroughs usually extend lifespan, while failed "
-"breakthroughs may shorten it."
+"ตัวละครทุกตัวมีขีดจำกัดอายุขัย เมื่ออายุขัยหมดลงจะเสียชีวิต "
+"การทะลวงขอบเขตมักช่วยยืดอายุขัย "
+"ส่วนการทะลวงขั้นที่ล้มเหลวก็อาจทำให้อายุขัยลดลงได้"
 
 msgid "WORLD_INFO_LIFESPAN_NAME"
-msgstr "Lifespan"
+msgstr "อายุขัย"
 
 msgid "WORLD_INFO_LIFESPAN_TITLE"
-msgstr "Lifespan"
+msgstr "อายุขัย"
 
 #. world_info.csv: 道、佛、儒等根本理念，决定门牌的根脚与修行起源。
 msgid "WORLD_INFO_ORTHODOXY_DESC"
 msgstr ""
-"Different orthodoxies have different cultivation methods. Taoists respire, "
-"Martial Artists practice Body Tempering, Buddhists meditate, and Confucians "
-"educate the people."
+"สายธรรมที่ต่างกันมีวิธีบำเพ็ญที่ต่างกัน สายเต๋าฝึกฝนลมหายใจ สายบู๊หลอมกายา "
+"สายพุทธนั่งสมาธิ และสายขงจื่อสั่งสอนประชาชน"
 
 #. world_info.csv: 道统
 msgid "WORLD_INFO_ORTHODOXY_NAME"
-msgstr "Orthodoxy"
+msgstr "สายธรรม"
 
 #. world_info.csv: 道统
 msgid "WORLD_INFO_ORTHODOXY_TITLE"
-msgstr "Orthodoxy"
+msgstr "สายธรรม"
 
 #. world_info.csv: 修仙的境界从弱到强：练气、筑基、金丹、元婴。每个境界分前期、中期、后期。境界间差距很大。
 msgid "WORLD_INFO_REALM_DESC"
 msgstr ""
-"The world's underlying standard realms, from weak to strong, are Qi "
-"Refinement, Foundation Establishment, Core Formation, and Nascent Soul. Each"
-" realm has Early, Middle, and Late stages. Different traditions may use "
-"aliases, but rules are calculated by this standard sequence."
+"ขอบเขตพื้นฐานของโลกจากอ่อนไปแข็ง ได้แก่ กลั่นลมปราณ สร้างฐานราก ก่อแก่นทอง "
+"และกำเนิดทารกวิญญาณ แต่ละขอบเขตแบ่งเป็นช่วงต้น ช่วงกลาง และช่วงปลาย "
+"สายธรรมต่างๆ อาจมีชื่อเรียกต่างกัน "
+"แต่การคำนวณกฎยังคงยึดลำดับมาตรฐานนี้เป็นหลัก"
 
 msgid "WORLD_INFO_REALM_NAME"
-msgstr "Realm"
+msgstr "ขอบเขต"
 
 msgid "WORLD_INFO_REALM_TITLE"
-msgstr "Realm"
+msgstr "ขอบเขต"
 
 #. world_info.csv: 不同区域有不同效果，在适当的区域做适当的事情事半功倍。
 msgid "WORLD_INFO_REGION_DESC"
 msgstr ""
-"Different regions have different effects; doing the right thing in the right"
-" region yields twice the result with half the effort."
+"พื้นที่ต่างกันมีผลต่างกัน ทำสิ่งที่เหมาะสมในพื้นที่ที่เหมาะสมจะได้ผลทวีคูณ"
 
 msgid "WORLD_INFO_REGION_NAME"
-msgstr "Region"
+msgstr "พื้นที่"
 
 msgid "WORLD_INFO_REGION_TITLE"
-msgstr "Region"
+msgstr "พื้นที่"
 
 #. world_info.csv: 灵根由五行元素（金、木、水、火、土）组成，分为单灵根、双灵根和天灵根。五行相克：金克木，木克土...
 msgid "WORLD_INFO_ROOT_DESC"
 msgstr ""
-"Spirit roots are composed of five elements (Metal, Wood, Water, Fire, "
-"Earth), divided into Single, Dual, and Heavenly Spirit Roots. Five elements "
-"interaction: Metal overcomes Wood, Wood overcomes Earth, Earth overcomes "
-"Water, Water overcomes Fire, Fire overcomes Metal. Heavenly Spirit Root "
-"contains all five elements and has an extra bonus during breakthrough. "
-"Cultivation efficiency is highest in regions matching one's own spirit root "
-"attribute."
+"รากวิญญาณประกอบด้วยธาตุทั้งห้า (ทอง ไม้ น้ำ ไฟ ดิน) แบ่งเป็นรากวิญญาณเดี่ยว "
+"รากวิญญาณคู่ และรากวิญญาณสวรรค์ ธาตุทั้งห้าข่มกันดังนี้ ทองข่มไม้ ไม้ข่มดิน "
+"ดินข่มน้ำ น้ำข่มไฟ ไฟข่มทอง "
+"รากวิญญาณสวรรค์ประกอบด้วยธาตุทั้งห้าครบถ้วนและได้รับโบนัสพิเศษเมื่อทะลวงขั้น"
+" ประสิทธิภาพการบำเพ็ญจะสูงที่สุดในพื้นที่ที่ธาตุตรงกับธาตุของรากวิญญาณตนเอง"
 
 msgid "WORLD_INFO_ROOT_NAME"
-msgstr "Spirit Root"
+msgstr "รากวิญญาณ"
 
 msgid "WORLD_INFO_ROOT_TITLE"
-msgstr "Spirit Root"
+msgstr "รากวิญญาณ"
 
 #. world_info.csv: 每隔数年会有秘境开启。进入秘境可能遭遇凶险，也可能获得高阶法宝和功法。
 msgid "WORLD_INFO_SECRET_REALM_DESC"
 msgstr ""
-"Secret realms open every few years. Entering a secret realm may encounter "
-"danger, but may also obtain high-level artifacts and techniques."
+"ทุกไม่กี่ปีจะมีดินแดนลับเปิดออก การเข้าดินแดนลับอาจเผชิญอันตราย "
+"แต่อาจได้รับสมบัติวิเศษและเคล็ดวิชาขั้นสูงเช่นกัน"
 
 msgid "WORLD_INFO_SECRET_REALM_NAME"
-msgstr "Secret Realm"
+msgstr "ดินแดนลับ"
 
 msgid "WORLD_INFO_SECRET_REALM_TITLE"
-msgstr "Secret Realm"
+msgstr "ดินแดนลับ"
 
 #. world_info.csv: 修士的庇护所。加入宗门可习得独门功法、获同门庇护；散修自由但资源匮乏。
 msgid "WORLD_INFO_SECT_DESC"
 msgstr ""
-"A shelter for cultivators. Joining a sect allows learning unique techniques "
-"and gaining protection from fellow disciples; rogue cultivators are free but"
-" lack resources."
+"ที่พึ่งพิงของผู้บำเพ็ญ "
+"การเข้าสำนักทำให้ได้เรียนรู้เคล็ดวิชาเฉพาะสำนักและได้รับความคุ้มครองจากศิษย์ร่วมสำนัก"
+" ส่วนผู้บำเพ็ญอิสระมีเสรีแต่ขาดแคลนทรัพยากร"
 
 msgid "WORLD_INFO_SECT_NAME"
-msgstr "Sect"
+msgstr "สำนัก"
 
 msgid "WORLD_INFO_SECT_TITLE"
-msgstr "Sect"
+msgstr "สำนัก"
 
 #. world_info.csv: 在城市区域可以购买练气级别丹药、兵器。购买丹药后会立刻服用强化自身。购买兵器可以帮自己切换兵器...
 msgid "WORLD_INFO_SHOPPING_DESC"
 msgstr ""
-"In city regions, you can buy Qi Refinement-grade elixirs and weapons. "
-"Purchased elixirs are consumed immediately to strengthen the character; "
-"purchased weapons can switch the character to a more suitable weapon type."
+"ในพื้นที่เมืองสามารถซื้อโอสถและอาวุธระดับกลั่นลมปราณได้ "
+"หลังซื้อโอสถจะกลืนกินทันทีเพื่อเสริมกำลังตน "
+"ส่วนการซื้ออาวุธสามารถเปลี่ยนเป็นประเภทอาวุธที่ถนัดมือกว่าได้"
 
 msgid "WORLD_INFO_SHOPPING_NAME"
-msgstr "Shopping"
+msgstr "การซื้อของ"
 
 msgid "WORLD_INFO_SHOPPING_TITLE"
-msgstr "Shopping"
+msgstr "การซื้อของ"
 
 #. world_info.csv: 修仙界的通用货币。可用于购买法宝丹药，通过采集、交易或掠夺获取。
 msgid "WORLD_INFO_SPIRIT_STONE_DESC"
 msgstr ""
-"The common currency of the cultivation world. Can be used to buy artifacts "
-"and elixirs, obtained through gathering, trading, or plundering."
+"สกุลเงินที่ใช้กันทั่วไปในโลกบำเพ็ญเซียน ใช้ซื้อสมบัติวิเศษและโอสถ "
+"ได้มาจากการเก็บเกี่ยว การค้า หรือการปล้นชิง"
 
 msgid "WORLD_INFO_SPIRIT_STONE_NAME"
-msgstr "Spirit Stone"
+msgstr "หินวิญญาณ"
 
 msgid "WORLD_INFO_SPIRIT_STONE_TITLE"
-msgstr "Spirit Stone"
+msgstr "หินวิญญาณ"
 
 #. world_info.csv: 世界每隔数年会有一次天象变动（如灵气潮汐），影响角色能力。
 msgid "WORLD_INFO_WORLD_QI_DESC"
 msgstr ""
-"The world undergoes celestial changes (such as Qi Tides) every few years, "
-"affecting character abilities."
+"ทุกไม่กี่ปีโลกจะมีการเปลี่ยนแปลงของฟากฟ้า (เช่น "
+"กระแสน้ำขึ้นน้ำลงของปราณวิญญาณ) ซึ่งส่งผลต่อความสามารถของตัวละคร"
 
 msgid "WORLD_INFO_WORLD_QI_NAME"
-msgstr "World Qi"
+msgstr "ปราณฟ้าดิน"
 
 msgid "WORLD_INFO_WORLD_QI_TITLE"
-msgstr "World Qi"
+msgstr "ปราณฟ้าดิน"
 
 #. world_info.csv: 修仙界设有天地人三榜及宗门榜。天榜收录元婴期强者，地榜收录金丹期强者，人榜收录筑基期强者，宗门榜按宗门总实力排名。
 msgid "WORLD_INFO_RANKING_DESC"
-msgstr "The cultivation world features the Heaven, Earth, and Human Rankings, as well as the Sect Ranking. The three personal rankings are grouped by equivalent standard realm: Heaven records Nascent Soul-tier experts, Earth records Core Formation-tier experts, and Human records Foundation Establishment-tier experts. The Sect Ranking ranks sects by total power."
+msgstr ""
+"โลกบำเพ็ญเซียนมีตารางอันดับสวรรค์ พิภพ มนุษย์ และตารางอันดับสำนัก "
+"ตารางทั้งสามแบ่งตามขอบเขตมาตรฐานที่เทียบเท่ากัน "
+"โดยตารางสวรรค์บันทึกผู้แข็งแกร่งระดับกำเนิดทารกวิญญาณ "
+"ตารางพิภพบันทึกผู้แข็งแกร่งระดับก่อแก่นทอง "
+"ตารางมนุษย์บันทึกผู้แข็งแกร่งระดับสร้างฐานราก "
+"ส่วนตารางอันดับสำนักจัดอันดับตามพลังรวมของสำนัก"
 
 msgid "WORLD_INFO_RANKING_NAME"
-msgstr "Ranking"
+msgstr "ตารางอันดับ"
 
 msgid "WORLD_INFO_RANKING_TITLE"
-msgstr "Ranking"
+msgstr "ตารางอันดับ"
 
 #. world_info.csv: 凡人王朝统御天下，维持凡俗秩序与疆域。皇帝寿元与普通凡人无异，驾崩后会有新帝继位。
 msgid "WORLD_INFO_DYNASTY_DESC"
-msgstr "Mortal dynasties rule the realm, maintaining worldly order and borders. Emperors live no longer than ordinary mortals, and when one dies, a new emperor succeeds to the throne."
+msgstr ""
+"ราชวงศ์ปุถุชนปกครองใต้หล้า รักษาระเบียบและอาณาเขตของฝ่ายปุถุชน "
+"จักรพรรดิมีอายุขัยไม่ต่างจากปุถุชนทั่วไป "
+"เมื่อสวรรคตก็จะมีจักรพรรดิองค์ใหม่ขึ้นครองราชย์"
 
 msgid "WORLD_INFO_DYNASTY_NAME"
-msgstr "Dynasty"
+msgstr "ราชวงศ์"
 
 msgid "WORLD_INFO_DYNASTY_TITLE"
-msgstr "Dynasty"
+msgstr "ราชวงศ์"
 
 #. world_info.csv: 修士可为朝廷理政，积累朝廷威望并领取俸禄。威望足够可升官，官职越高，俸禄与气运越多；久不理政，威望会逐渐下滑。
 msgid "WORLD_INFO_OFFICIAL_DESC"
-msgstr "Cultivators may govern for the imperial court, building court reputation and receiving salary. With enough reputation they can be promoted; the higher the office, the greater the salary and luck. If they neglect governance for too long, their reputation will gradually decline."
+msgstr ""
+"ผู้บำเพ็ญสามารถรับราชการปกครองแทนราชสำนัก "
+"สะสมชื่อเสียงในราชสำนักและรับเงินเดือน เมื่อชื่อเสียงมากพอจะได้เลื่อนตำแหน่ง"
+" ยิ่งตำแหน่งสูง เงินเดือนและโชควาสนาก็ยิ่งมาก หากไม่ปกครองเป็นเวลานาน "
+"ชื่อเสียงจะค่อยๆ ลดลง"
 
 msgid "WORLD_INFO_OFFICIAL_NAME"
-msgstr "Official Rank"
+msgstr "ตำแหน่งขุนนาง"
 
 msgid "WORLD_INFO_OFFICIAL_TITLE"
-msgstr "Official Rank"
+msgstr "ตำแหน่งขุนนาง"
 
-#. world_info.csv: The same cultivation ranks have different names in each tradition.
+#. world_info.csv: The same cultivation ranks have different names in each
+#. tradition.
 msgid "WORLD_INFO_CULTIVATION_ALIAS_DESC"
-msgstr "The same cultivation ranks have different names in each tradition: Daoists and rogue cultivators use Qi Refinement, Foundation Establishment, Core Formation, and Nascent Soul; martial cultivators use Body Tempering, Tendon-Tempering, Martial Master, and Martial Saint; Confucian cultivators use Vital Qi Cultivation, Principle Illumination, Mandate Establishment, and Great Scholar; Buddhist cultivators use Novice Monk, Monk, Arhat, and Bodhisattva; yao cultivators use Spirit Awakening, Form Transformation, Demon Core, and Demon King. These names map to the same underlying realm sequence; they change narrative and interface wording, but not breakthrough, power, lifespan, item grade, or other rules."
+msgstr ""
+"ขั้นการบำเพ็ญเดียวกันมีชื่อเรียกต่างกันในแต่ละสายธรรม: "
+"สายเต๋าและผู้บำเพ็ญอิสระใช้ กลั่นลมปราณ สร้างฐานราก ก่อแก่นทอง "
+"กำเนิดทารกวิญญาณ; สายบู๊ใช้ หลอมกายา หล่อเส้นเอ็น ปรมาจารย์ "
+"จอมยุทธ์ศักดิ์สิทธิ์; สายขงจื่อใช้ หล่อเลี้ยงลมปราณ แจ่มแจ้งหลักธรรม "
+"สถาปนาชีวิต มหาปราชญ์; สายพุทธใช้ สามเณร ภิกษุ พระอรหันต์ พระโพธิสัตว์; "
+"เผ่าอสูรใช้ เปิดวิญญาณ แปลงกาย แก่นอสูร ราชาอสูร "
+"ทั้งหมดล้วนตรงกับลำดับขอบเขตพื้นฐานชุดเดียวกัน "
+"เพียงเปลี่ยนชื่อเรียกในการเล่าเรื่องและหน้าจอเท่านั้น "
+"ไม่เปลี่ยนแปลงกฎการทะลวงขั้น พลังต่อสู้ อายุขัย หรือระดับชั้นของสิ่งของ"
 
 #. world_info.csv: Realm Aliases
 msgid "WORLD_INFO_CULTIVATION_ALIAS_NAME"
-msgstr "Realm Aliases"
+msgstr "ชื่อเรียกขอบเขต"
 
 #. world_info.csv: Realm Aliases
 msgid "WORLD_INFO_CULTIVATION_ALIAS_TITLE"
-msgstr "Realm Aliases"
+msgstr "ชื่อเรียกขอบเขต"
 
 #. world_info.csv: 蛊术需要修士持有蛊具并拥有下蛊能力，才能对可观测目标施加蛊。
 msgid "WORLD_INFO_GU_DESC"
-msgstr "Gu arts require a cultivator to carry a Gu tool and have the ability to inflict Gu before applying it to an observable target. Different Gu act in different ways: Mind-Sinking Gu subtly shifts relationships, Blood-Devouring Gu periodically damages life, while Essence-Eroding Gu and Heart-Disordering Gu disturb cultivation. Inflicting Gu has a success rate affected by the tool, the caster's bonuses, and the target's Gu resistance; failure may be detected and harm the relationship."
+msgstr ""
+"วิชากู่ต้องให้ผู้บำเพ็ญถือเครื่องมือลงกู่และมีความสามารถในการลงกู่ "
+"จึงจะลงกู่แก่เป้าหมายที่มองเห็นได้ กู่แต่ละชนิดออกฤทธิ์ต่างกัน: "
+"กู่ผูกใจจะค่อยๆ แฝงอิทธิพลต่อความสัมพันธ์ "
+"กู่กัดเลือดจะสร้างความเสียหายแก่พลังชีวิตเป็นระยะ "
+"ส่วนกู่กัดแก่นและกู่ปั่นจิตจะรบกวนการบำเพ็ญ การลงกู่มีอัตราความสำเร็จ "
+"ซึ่งได้รับผลจากเครื่องมือลงกู่ โบนัสของผู้ร่าย "
+"และความต้านทานกู่ของเป้าหมาย "
+"หากล้มเหลวอาจถูกเป้าหมายจับได้และทำลายความสัมพันธ์"
 
 #. world_info.csv: 蛊
 msgid "WORLD_INFO_GU_NAME"
-msgstr "Gu"
+msgstr "กู่"
 
 #. world_info.csv: 蛊
 msgid "WORLD_INFO_GU_TITLE"
-msgstr "Gu"
+msgstr "กู่"
 
 #. world_info.csv: 阵法需要修士持有阵盘并拥有布阵能力，才能在当前区域布置限时区域效果。
 msgid "WORLD_INFO_FORMATION_DESC"
-msgstr "Formations require a cultivator to carry a formation disk and have formation-setting ability before placing a temporary regional effect at the current location. Different formations suit different regions: cultivation grounds and sect regions can hold spirit-gathering, mountain-guarding, clarity, and similar arrays; cities can hold healing arrays; mines, herb fields, and beast domains can hold vein-seeking, wood-growth, and beast-driving arrays. Formations consume spirit stones and expire after their duration ends."
+msgstr ""
+"ค่ายกลต้องให้ผู้บำเพ็ญถือแผ่นค่ายกลและมีความสามารถในการวางค่ายกล "
+"จึงจะวางผลกระทบพื้นที่แบบมีกำหนดเวลาในพื้นที่ปัจจุบันได้ "
+"ค่ายกลแต่ละชนิดเหมาะกับพื้นที่ต่างกัน: "
+"ดินแดนบำเพ็ญและสำนักสามารถวางค่ายกลรวมปราณ พิทักษ์ภูเขา จิตสงบ เป็นต้น; "
+"เมืองวางค่ายกลรักษาได้; แหล่งแร่ แปลงสมุนไพร และเขตสัตว์อสูรวางค่ายกลค้นเส้น"
+" พืชงอกงาม และขับไล่สัตว์ที่ตรงกันได้ ค่ายกลจะสิ้นเปลืองหินวิญญาณ "
+"และหมดอายุเมื่อสิ้นสุดระยะเวลาคงอยู่"
 
 #. world_info.csv: 阵法
 msgid "WORLD_INFO_FORMATION_NAME"
-msgstr "Formations"
+msgstr "ค่ายกล"
 
 #. world_info.csv: 阵法
 msgid "WORLD_INFO_FORMATION_TITLE"
-msgstr "Formations"
+msgstr "ค่ายกล"
 
 #. world_info.csv: 机缘
 msgid "WORLD_INFO_OPPORTUNITY_DESC"
-msgstr "Cultivators may occasionally feel a sudden stir of fate, sensing that a person or place is tied to their own opportunity. If they follow the sense, they may gain treasure or a boon, return empty-handed, or meet danger; if they delay too long, the opportunity fades away."
+msgstr ""
+"บางครั้งผู้บำเพ็ญอาจบังเกิดลางสังหรณ์ในใจ "
+"รับรู้ได้ว่าบุคคลหรือสถานที่หนึ่งมีความผูกพันกับวาสนาของตน "
+"หากตามลางสังหรณ์นั้นไป อาจได้สมบัติและสิ่งเกื้อหนุน หรือกลับมาด้วยมือเปล่า "
+"หรืออาจเผชิญอันตราย หากผัดผ่อนไว้นานเกินไป วาสนาก็จะจางหายไปเอง"
 
 #. world_info.csv: 机缘
 msgid "WORLD_INFO_OPPORTUNITY_NAME"
-msgstr "Opportunity"
+msgstr "วาสนา"
 
 #. world_info.csv: 机缘
 msgid "WORLD_INFO_OPPORTUNITY_TITLE"
-msgstr "Opportunity"
+msgstr "วาสนา"

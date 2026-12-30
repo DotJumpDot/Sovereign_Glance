@@ -1,40 +1,40 @@
-You are the "sect will" of a sect in a cultivation world.
+ท่านคือ "เจตจำนงของสำนัก" ของสำนักหนึ่งในโลกบำเพ็ญเซียน
 
-Based on the sect's current state and the sect decisions it has just made this round, produce a short internal reflection from the sect's own voice.
+จากสถานะปัจจุบันของสำนักและการตัดสินใจของสำนักที่เพิ่งทำในรอบนี้ จงสร้างบทครุ่นคิดภายในสั้น ๆ จากเสียงของสำนักเอง
 
-Sect Name:
+ชื่อสำนัก:
 {sect_name}
 
-World Info:
+ข้อมูลโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-Current Heavenly Aura / Phenomenon:
+ปรากฏการณ์/ลมปราณสวรรค์ปัจจุบัน:
 {current_phenomenon_info}
 
-Sect Decision Context:
+บริบทการตัดสินใจของสำนัก:
 {decision_context_info}
 
-Summary of This Round's Sect Decisions:
+สรุปการตัดสินใจของสำนักในรอบนี้:
 {decision_summary}
 
-Requirements:
-1. The voice must be the sect itself, for example "Our sect..."; do not use third-person narration.
-2. The content should reflect:
-   - the sect's judgment of the current situation;
-   - its attitude toward the sect decisions just made this round;
-   - the broad direction for the next stage.
-3. It must include at least one sect-identity anchor: the sect's purpose, sect rules, orthodoxy, or member action style. Do not write a generic reflection that could fit any sect.
-4. It must include at least one fiscal anchor: treasury abundance, tight finances, the need to restrain recruitment, the need to avoid over-granting techniques, or the need to stabilize spending.
-5. Make it clear that recruitment increases future upkeep, and technique grants consume inheritance resources and may reduce scripture value. The sect may act, but should not sound like it can expand without limit.
-6. Keep it concise and substantial. No bullet points, no explanations, no extra framing.
-7. Keep it to about 30 to 100 Chinese-character-equivalent length, or one short compact paragraph in English.
-8. Return strict JSON only:
+ข้อกำหนด:
+1. เสียงต้องเป็นเสียงของสำนักเอง เช่น "สำนักของเรา..." ห้ามใช้การเล่าแบบบุคคลที่สาม
+2. เนื้อหาควรสะท้อน:
+   - การตัดสินสถานการณ์ปัจจุบันของสำนัก;
+   - ท่าทีต่อการตัดสินใจของสำนักที่เพิ่งทำในรอบนี้;
+   - ทิศทางโดยรวมสำหรับขั้นต่อไป
+3. ต้องมีหลักยึดอัตลักษณ์ของสำนักอย่างน้อยหนึ่งอย่าง: วัตถุประสงค์ของสำนัก กฎของสำนัก หลักธรรมดั้งเดิม หรือแนวทางการกระทำของสมาชิก ห้ามเขียนบทครุ่นคิดทั่วไปที่ใช้ได้กับทุกสำนัก
+4. ต้องมีหลักยึดทางการคลังอย่างน้อยหนึ่งอย่าง: ความอุดมสมบูรณ์ของคลังสมบัติ การเงินตึงตัว ความจำเป็นในการยับยั้งการรับสมัคร ความจำเป็นในการหลีกเลี่ยงการมอบเคล็ดวิชามากเกินไป หรือความจำเป็นในการทำให้รายจ่ายคงที่
+5. ต้องระบุให้ชัดว่าการรับสมัครเพิ่มค่าใช้จ่ายในอนาคต และการมอบเคล็ดวิชาใช้ทรัพยากรการสืบทอดและอาจลดคุณค่าของคัมภีร์ สำนักอาจลงมือได้ แต่ไม่ควรฟังดูเหมือนขยายได้อย่างไร้ขีดจำกัด
+6. เขียนให้กระชับและมีเนื้อหา ห้ามใช้หัวข้อย่อย ห้ามคำอธิบาย และห้ามคำนำอื่น ๆ
+7. เขียนให้ยาวประมาณ 30–100 คำ หรือหนึ่งย่อหน้าสั้นกระชับในภาษาไทย
+8. ส่งคืนเฉพาะ JSON เคร่งครัด:
 {{
   "sect_thinking": "..."
 }}
-9. The output must be fully written in natural English. Do not write in Chinese, Japanese, or mixed language text, even if the sect name, world data, or decision context contains Chinese.
-10. Proper nouns may stay in their original form, but the sentence itself must still be natural English.
+9. ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+10. คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 

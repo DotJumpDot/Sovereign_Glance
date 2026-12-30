@@ -13,249 +13,251 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid " (and sold old {item} at reduced price)"
-msgstr " (and sold old {item} at reduced price)"
+msgstr " (และขาย {item} เดิมในราคาที่ลดลง)"
 
 msgid "Animal realms in current area exceed character realm"
-msgstr "Animal realms in current area exceed character realm"
+msgstr "ขอบเขตของสัตว์ในพื้นที่ปัจจุบันสูงกว่าขอบเขตของตัวละคร"
 
 msgid "Assassination failed! Both sides engaged in fierce battle."
-msgstr "Assassination failed! Both sides engaged in fierce battle."
+msgstr "การลอบสังหารล้มเหลว! ทั้งสองฝ่ายปะทะกันอย่างดุเดือด"
 
 msgid "Breakthrough failed"
-msgstr "Breakthrough failed"
+msgstr "ทะลวงขั้นล้มเหลว"
 
 msgid "Breakthrough succeeded"
-msgstr "Breakthrough succeeded"
+msgstr "ทะลวงขั้นสำเร็จ"
 
 msgid "Can only execute in city areas"
-msgstr "Can only execute in city areas"
+msgstr "สามารถทำได้เฉพาะในเขตเมือง"
 
 msgid "Cannot resolve region: {region}"
-msgstr "Cannot resolve region: {region}"
+msgstr "ไม่สามารถระบุพื้นที่: {region}"
 
 msgid "Cannot sell this type: {name}"
-msgstr "Cannot sell this type: {name}"
+msgstr "ไม่สามารถขายประเภทนี้ได้: {name}"
 
 msgid "Casting succeeded! Obtained {realm} {label} '{item}'"
-msgstr "Casting succeeded! Obtained {realm} {label} '{item}'"
+msgstr "หล่อหลอมสำเร็จ! ได้รับ {realm} {label} '{item}'"
 
 msgid "Cultivation has reached bottleneck, cannot continue cultivating"
-msgstr "Cultivation has reached bottleneck, cannot continue cultivating"
+msgstr "การบำเพ็ญถึงทางตันแล้ว ไม่สามารถบำเพ็ญต่อได้"
 
 msgid "Current HP is full"
-msgstr "Current HP is full"
+msgstr "HP ปัจจุบันเต็มแล้ว"
 
 msgid "Current area {region} has no animals"
-msgstr "Current area {region} has no animals"
+msgstr "พื้นที่ปัจจุบัน {region} ไม่มีสัตว์"
 
 msgid "Do not possess equipment: {name}"
-msgstr "Do not possess equipment: {name}"
+msgstr "ไม่ได้ครอบครองอุปกรณ์: {name}"
 
 msgid "Do not possess item/equipment: {name}"
-msgstr "Do not possess item/equipment: {name}"
+msgstr "ไม่ได้ครอบครองสิ่งของ/อุปกรณ์: {name}"
 
 msgid "Do not possess material: {name}"
-msgstr "Do not possess material: {name}"
+msgstr "ไม่ได้ครอบครองวัสดุ: {name}"
 
 msgid ""
 "Forbidden illegal action (missing Ten Thousand Souls Banner or permission)"
-msgstr ""
-"Forbidden illegal action (missing Ten Thousand Souls Banner or permission)"
+msgstr "การกระทำผิดกฎที่ถูกห้าม (ขาดธงหมื่นวิญญาณหรือสิทธิ์อนุญาต)"
 
 msgid ""
 "Insufficient materials, need {cost} {realm}-tier materials, currently have "
 "{count}"
 msgstr ""
-"Insufficient materials, need {cost} {realm}-tier materials, currently have "
-"{count}"
+"วัสดุไม่เพียงพอ ต้องการวัสดุระดับ{realm} จำนวน {cost} ชิ้น ปัจจุบันมี "
+"{count} ชิ้น"
 
 msgid "Insufficient spirit stones"
-msgstr "Insufficient spirit stones"
+msgstr "หินวิญญาณไม่เพียงพอ"
 
 msgid "Invalid direction: {direction}"
-msgstr "Invalid direction: {direction}"
+msgstr "ทิศทางไม่ถูกต้อง: {direction}"
 
 msgid "Invalid realm: {realm}"
-msgstr "Invalid realm: {realm}"
+msgstr "ขอบเขตไม่ถูกต้อง: {realm}"
 
 msgid "Missing HP information"
-msgstr "Missing HP information"
+msgstr "ไม่มีข้อมูล HP"
 
 msgid "Missing target parameter"
-msgstr "Missing target parameter"
+msgstr "ขาดพารามิเตอร์เป้าหมาย"
 
 msgid "Must be in a City to educate people."
-msgstr "Must be in a City to educate people."
+msgstr "ต้องอยู่ในเมืองจึงจะสั่งสอนประชาชนได้"
 
 msgid "Not at bottleneck, cannot breakthrough"
-msgstr "Not at bottleneck, cannot breakthrough"
+msgstr "ยังไม่ถึงทางตัน ไม่สามารถทะลวงขั้นได้"
 
 msgid "Not currently in normal area"
-msgstr "Not currently in normal area"
+msgstr "ขณะนี้ไม่ได้อยู่ในพื้นที่ธรรมดา"
 
 msgid "Only evil alignment can execute"
-msgstr "Only evil alignment can execute"
+msgstr "เฉพาะฝ่ายมารจึงจะทำได้"
 
 msgid "Only righteous alignment can execute"
-msgstr "Only righteous alignment can execute"
+msgstr "เฉพาะฝ่ายธรรมจึงจะทำได้"
 
 msgid "Refining succeeded! Obtained {realm} elixir '{item}'"
-msgstr "Refining succeeded! Obtained {realm} elixir '{item}'"
+msgstr "ปรุงโอสถสำเร็จ! ได้รับโอสถ {realm} '{item}'"
 
 msgid "Syncing language setting: {lang}..."
-msgstr "Syncing language setting: {lang}..."
+msgstr "กำลังซิงก์การตั้งค่าภาษา: {lang}..."
 
 msgid "Target does not exist"
-msgstr "Target does not exist"
+msgstr "เป้าหมายไม่มีอยู่"
 
 msgid "Target is already dead"
-msgstr "Target is already dead"
+msgstr "เป้าหมายตายแล้ว"
 
 msgid "Target realm not specified"
-msgstr "Target realm not specified"
+msgstr "ไม่ได้ระบุขอบเขตของเป้าหมาย"
 
 msgid "The population of {city} has increased due to {avatar}'s teachings."
-msgstr "The population of {city} has increased due to {avatar}'s teachings."
+msgstr "ประชากรของ {city} เพิ่มขึ้นเพราะการสั่งสอนของ {avatar}"
 
 msgid "This area has no shop"
-msgstr "This area has no shop"
+msgstr "พื้นที่นี้ไม่มีร้านค้า"
 
 msgid "This cave dwelling has been occupied by {name}, cannot respire"
-msgstr "This cave dwelling has been occupied by {name}, cannot respire"
+msgstr "ถ้ำบำเพ็ญเพียรนี้ถูก {name} ครอบครองอยู่ ไม่สามารถฝึกลมหายใจได้"
 
 msgid "Unknown item: {name}"
-msgstr "Unknown item: {name}"
+msgstr "ไม่รู้จักสิ่งของ: {name}"
 
 msgid "Your orthodoxy does not support Body Tempering."
-msgstr "Your orthodoxy does not support Body Tempering."
+msgstr "สายธรรมของท่านไม่สนับสนุนการฝึกกาย"
 
 msgid "Your orthodoxy does not support Confucian Education."
-msgstr "Your orthodoxy does not support Confucian Education."
+msgstr "สายธรรมของท่านไม่สนับสนุนการสั่งสอนประชาชน"
 
 msgid "Your orthodoxy does not support Qi Respiration."
-msgstr "Your orthodoxy does not support Qi Respiration."
+msgstr "สายธรรมของท่านไม่สนับสนุนการฝึกลมหายใจ"
 
 msgid "Your orthodoxy does not support Zen Meditation."
-msgstr "Your orthodoxy does not support Zen Meditation."
+msgstr "สายธรรมของท่านไม่สนับสนุนการนั่งสมาธิ"
 
 msgid ""
 "[{region}] is another sect's territory, you are not a disciple of that sect"
-msgstr ""
-"[{region}] is another sect's territory, you are not a disciple of that sect"
+msgstr "[{region}] เป็นอาณาเขตของสำนักอื่น ท่านไม่ใช่ศิษย์ของสำนักนั้น"
 
 msgid "action_chess"
-msgstr "Chess"
+msgstr "หมากกระดาน"
 
 msgid "action_chess_desc"
-msgstr "Play chess to sharpen your mind."
+msgstr "เล่นหมากกระดานเพื่อฝึกฝนสติปัญญา"
 
 msgid "action_chess_story_prompt"
-msgstr "Two people are playing chess."
+msgstr "สองคนกำลังเล่นหมากกระดานกันอยู่"
 
 msgid "action_devourpeople_short_name"
-msgstr "Devour People"
+msgstr "กลืนกินปุถุชน"
 
 msgid "Prefers male cultivators"
-msgstr "Prefers male cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญชาย"
 
 msgid "Prefers female cultivators"
-msgstr "Prefers female cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญหญิง"
 
 msgid "Prefers righteous cultivators"
-msgstr "Prefers righteous cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญฝ่ายธรรม"
 
 msgid "Prefers evil cultivators"
-msgstr "Prefers evil cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญฝ่ายมาร"
 
 msgid "Prefers neutral cultivators"
-msgstr "Prefers neutral cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญฝ่ายเป็นกลาง"
 
 msgid "Prefers Confucian cultivators"
-msgstr "Prefers Confucian cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญสายขงจื่อ"
 
 msgid "Prefers Daoist cultivators"
-msgstr "Prefers Daoist cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญสายเต๋า"
 
 msgid "Prefers Buddhist cultivators"
-msgstr "Prefers Buddhist cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญสายพุทธ"
 
 msgid "Prefers martial cultivators"
-msgstr "Prefers martial cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญสายบู๊"
 
 msgid "Prefers worldly cultivators"
-msgstr "Prefers worldly cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญที่เข้าสู่ทางโลก"
 
 msgid "Prefers orthodox gentlemen"
-msgstr "Prefers orthodox gentlemen"
+msgstr "ชื่นชอบผู้เคร่งครัดในธรรมเนียม"
 
 msgid "Prefers secluded cultivators"
-msgstr "Prefers secluded cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญที่ปลีกวิเวก"
 
 msgid "Prefers solitary mountain cultivators"
-msgstr "Prefers solitary mountain cultivators"
+msgstr "ชื่นชอบผู้บำเพ็ญที่หลีกเร้นในภูเขา"
 
 msgid "Prefers {value}"
-msgstr "Prefers {value}"
+msgstr "ชื่นชอบ {value}"
 
 msgid "official_rank_none"
-msgstr "Unranked"
+msgstr "ไม่มีตำแหน่ง"
 
 msgid "official_rank_county_magistrate"
-msgstr "County Magistrate"
+msgstr "นายอำเภอ"
 
 msgid "official_rank_commandery_governor"
-msgstr "Commandery Governor"
+msgstr "ผู้ว่าการแคว้น"
 
 msgid "official_rank_provincial_governor"
-msgstr "Provincial Governor"
+msgstr "ผู้ว่าการมณฑล"
 
 msgid "official_rank_grand_chancellor"
-msgstr "Grand Chancellor"
+msgstr "มหาเสนาบดี"
 
 msgid "dynasty_style_law_and_arms"
-msgstr "Law and Arms"
+msgstr "เน้นกฎหมายและทหาร"
 
 msgid "dynasty_style_pure_discourse_and_orthodoxy"
-msgstr "Pure Discourse and Orthodoxy"
+msgstr "สนทนาธรรมและเชิดชูธรรมเนียม"
 
 msgid "dynasty_style_civil_governance"
-msgstr "Civil Governance"
+msgstr "เน้นการปกครองฝ่ายพลเรือน"
 
 msgid "dynasty_style_elegant_courtly_rule"
-msgstr "Elegant Courtly Rule"
+msgstr "การปกครองอันงดงาม"
 
 msgid "dynasty_style_wild_marches"
-msgstr "Wild Marches"
+msgstr "แดนป่าเขาลำน้ำ"
 
 msgid "dynasty_style_pragmatic_commerce"
-msgstr "Pragmatic Commerce"
+msgstr "เน้นการค้าเชิงปฏิบัติ"
 
 msgid "dynasty_style_stoic_frontier_guard"
-msgstr "Stoic Frontier Guard"
+msgstr "ตั้งมั่นพิทักษ์ชายแดน"
 
 msgid "dynasty_style_horsemanship_and_arms"
-msgstr "Horsemanship and Arms"
+msgstr "ขี่ม้ายิงธนูและเชิดชูทหาร"
 
 msgid "dynasty_style_strict_law_and_central_power"
-msgstr "Strict Law and Central Power"
+msgstr "กฎหมายเข้มงวดและอำนาจรวมศูนย์"
 
 msgid "dynasty_style_pragmatic_conservatism"
-msgstr "Pragmatic Conservatism"
+msgstr "เน้นรากฐานและอนุรักษ์"
 
 msgid "dynasty_style_flexible_statecraft"
-msgstr "Flexible Statecraft"
+msgstr "ปกครองนุ่มนวลและยืดหยุ่น"
 
 msgid "dynasty_style_endure_and_strike_late"
-msgstr "Endure and Strike Late"
+msgstr "อดทนรอจังหวะแล้วจึงรุก"
 
 msgid "dynasty_title_format"
-msgstr "{name} Dynasty"
+msgstr "ราชวงศ์{name}"
 
 msgid "dynasty_royal_house_format"
-msgstr "House {surname}"
+msgstr "ราชสกุล{surname}"
 
 msgid "Action on cooldown, {remain} month(s) remaining"
-msgstr "Action on cooldown, {remain} month(s) remaining"
+msgstr "อยู่ในช่วงคูลดาวน์ เหลือเวลาอีก {remain} เดือน"
 
-msgid "Focus on governance affairs, malevolent incidents, local strongmen, and political rivals creating obstacles."
-msgstr "Focus on governance affairs, malevolent incidents, local strongmen, and political rivals creating obstacles."
+msgid ""
+"Focus on governance affairs, malevolent incidents, local strongmen, and "
+"political rivals creating obstacles."
+msgstr ""
+"มุ่งเน้นการบริหารราชการ เหตุการณ์อัปมงคล เจ้าพ่อท้องถิ่น "
+"และคู่แข่งทางการเมืองที่คอยขัดขวาง"

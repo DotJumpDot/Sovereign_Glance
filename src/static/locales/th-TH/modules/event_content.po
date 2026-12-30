@@ -17,107 +17,116 @@ msgid ""
 "In the auction for {item_name}, {winner_name} outbid {runner_up_name} with "
 "{price} spirit stones and won the item."
 msgstr ""
-"In the auction for {item_name}, {winner_name} outbid {runner_up_name} with "
-"{price} spirit stones and won the item."
+"ในการประมูล{item_name} {winner_name} เสนอราคา {price} หินวิญญาณ "
+"สูงกว่า{runner_up_name} และคว้าของไปได้"
 
 msgid "Retreat Bonus"
-msgstr "Retreat Insight"
+msgstr "ปัญญาจากการปิดด่าน"
 
 # Additional Missing Translations
 msgid "Unsupported item type: {item_type}"
-msgstr "Unsupported item type: {item_type}"
+msgstr "ไม่รองรับชนิดไอเทม: {item_type}"
 
 msgid "retreat_action_name"
-msgstr "Retreat"
+msgstr "ปิดด่าน"
 
 msgid "retreat_death_append"
-msgstr ""
-" And exhausted the last trace of vitality during retreat, passed away."
+msgstr " และสิ้นเรี่ยวแรงสุดท้ายระหว่างปิดด่านจนวายชนม์ไป"
 
 msgid "retreat_desc"
 msgstr ""
-"Retreat, to breakthrough self. Extremely risky, only for those with great "
-"perseverance."
+"ปิดด่านเพื่อทะลวงขีดจำกัดของตนเอง เสี่ยงอันตรายยิ่ง "
+"ผู้มีมานะอันแรงกล้าเท่านั้นจึงทำได้"
 
 msgid "retreat_fail"
-msgstr ""
-"Retreat failed! Vitality greatly damaged, lost {years} years of lifespan."
+msgstr "ปิดด่านล้มเหลว! พลังชีวิตเสียหายอย่างหนัก สูญเสียอายุขัยไป {years} ปี"
 
 msgid "retreat_requirements"
-msgstr "No restrictions; cooldown required"
+msgstr "ไม่มีข้อจำกัด; ต้องมีเวลาคูลดาวน์"
 
 msgid "retreat_start"
-msgstr "{avatar} begins retreat, breakthrough time unknown."
+msgstr "{avatar} เริ่มปิดด่าน ไม่ทราบเวลาทะลวงขั้น"
 
 msgid "retreat_story_prompt_fail"
 msgstr ""
-"This is about a failed retreat. Describe how the cultivator was troubled by "
-"inner demons, self-doubt, and finally suffered backlash during the retreat. "
-"No combat description needed."
+"เรื่องนี้เกี่ยวกับการปิดด่านที่ล้มเหลว "
+"จงบรรยายว่าผู้บำเพ็ญถูกรบกวนด้วยจิตมารและความสงสัยในตนเองอย่างไร "
+"จนในที่สุดถูกพลังย้อนกลับเล่นงานระหว่างปิดด่าน ไม่ต้องบรรยายการต่อสู้"
 
 msgid "retreat_story_prompt_success"
 msgstr ""
-"This is about a successful retreat. Describe how the cultivator overcame "
-"loneliness, comprehended the Heavenly Dao, and finally broke through the "
-"state of mind during the retreat. No combat description needed."
+"เรื่องนี้เกี่ยวกับการปิดด่านที่สำเร็จ "
+"จงบรรยายว่าผู้บำเพ็ญเอาชนะความโดดเดี่ยวและเข้าใจเต๋าสวรรค์อย่างไร "
+"จนในที่สุดทะลวงขอบเขตจิตใจได้ระหว่างปิดด่าน ไม่ต้องบรรยายการต่อสู้"
 
 msgid "retreat_success"
-msgstr ""
-"Retreat successfully completed! Cultivation improved, understanding of "
-"Heavenly Dao deepened."
+msgstr "ปิดด่านสำเร็จ! การบำเพ็ญก้าวหน้า ความเข้าใจในเต๋าสวรรค์ลึกซึ้งขึ้น"
 
 msgid "{avatar_name} abandoned {item_name}."
-msgstr "{avatar_name} abandoned {item_name}."
+msgstr "{avatar_name} ละทิ้ง{item_name}"
 
 msgid ""
 "{avatar_name} sold newly obtained {item_name}, gained {price} spirit stones."
-msgstr ""
-"{avatar_name} sold newly obtained {item_name}, gained {price} spirit stones."
+msgstr "{avatar_name} ขาย{item_name}ที่เพิ่งได้รับ ได้รับ {price} หินวิญญาณ"
 
 msgid "game.sect_update_event"
-msgstr "{sect_name} yearly settlement: income {income} spirit stones, salaries paid {upkeep} spirit stones, balance {net_change} spirit stones."
+msgstr ""
+"{sect_name} สรุปยอดประจำปี: รายได้ {income} หินวิญญาณ เงินเดือนที่จ่าย "
+"{upkeep} หินวิญญาณ ยอดคงเหลือ {net_change} หินวิญญาณ"
 
 msgid "War weariness adjusted to {weariness_after} (active wars: {active_war_count}, yearly recovery: 3, previous: {weariness_before})."
-msgstr "War weariness adjusted to {weariness_after} (active wars: {active_war_count}, yearly recovery: 3, previous: {weariness_before})."
+msgstr ""
+"ปรับระดับความเบื่อหน่ายสงครามเป็น {weariness_after} (สงครามที่ดำเนินอยู่: "
+"{active_war_count}, ฟื้นตัวต่อปี: 3, เดิม: {weariness_before})"
 
 msgid "game.sect_thinking_event"
-msgstr "{sect_name} sect's thinking: {thinking}"
+msgstr "ความคิดของ{sect_name}: {thinking}"
 
 msgid "{winner} won the martial tournament championship and earned {amount} sect contribution for {sect_name}."
-msgstr "{winner} won the martial tournament championship and earned {amount} sect contribution for {sect_name}."
+msgstr ""
+"{winner} ชนะเลิศการประลองยุทธ์ ได้รับ {amount} คะแนนผลงานสำนักให้แก่ "
+"{sect_name}"
 
 msgid "{teacher_name} taught and guided others at the preaching conference, earning {amount} sect contribution for {sect_name}."
-msgstr "{teacher_name} taught and guided others at the preaching conference, earning {amount} sect contribution for {sect_name}."
+msgstr ""
+"{teacher_name} สั่งสอนและชี้แนะผู้อื่นในงานประชุมถ่ายทอดวิชา ได้รับ {amount}"
+" คะแนนผลงานสำนักให้แก่ {sect_name}"
 
 msgid "{winner_name} distinguished themselves in sect war and earned {amount} sect contribution for {sect_name}."
-msgstr "{winner_name} distinguished themselves in sect war and earned {amount} sect contribution for {sect_name}."
+msgstr ""
+"{winner_name} สร้างผลงานในสงครามสำนัก ได้รับ {amount} คะแนนผลงานสำนักให้แก่ "
+"{sect_name}"
 
 msgid "Game automatically saved"
-msgstr "Game automatically saved"
+msgstr "เกมบันทึกอัตโนมัติแล้ว"
 
 msgid "{avatar_name} made a name in the cultivation world and came to be known as \"{nickname}\"."
-msgstr "{avatar_name} made a name in the cultivation world and came to be known as \"{nickname}\"."
+msgstr ""
+"{avatar_name} สร้างชื่อเสียงในโลกบำเพ็ญเซียน จนเป็นที่รู้จักในฉายา "
+"\"{nickname}\""
 
 msgid "{avatar} self-created technique '{item}'"
-msgstr "{avatar} self-created technique \"{item}\"."
+msgstr "{avatar} คิดค้นเคล็ดวิชาขึ้นเอง \"{item}\""
 
 msgid "{avatar} self-created weapon '{item}'"
-msgstr "{avatar} self-created weapon \"{item}\"."
+msgstr "{avatar} สร้างอาวุธขึ้นเอง \"{item}\""
 
 msgid "{avatar} self-created auxiliary equipment '{item}'"
-msgstr "{avatar} self-created auxiliary equipment \"{item}\"."
+msgstr "{avatar} สร้างอุปกรณ์เสริมขึ้นเอง \"{item}\""
 
 msgid "Equipped newly created {kind} '{item}', sold old equipment '{old_item}' for {refund} spirit stones"
-msgstr "Equipped newly created {kind} \"{item}\", and sold old equipment \"{old_item}\" for {refund} spirit stones."
+msgstr ""
+"สวมใส่{kind}ที่สร้างขึ้นใหม่ \"{item}\" และขายอุปกรณ์เก่า \"{old_item}\" ได้"
+" {refund} หินวิญญาณ"
 
 msgid "Equipped newly created {kind} '{item}'"
-msgstr "Equipped newly created {kind} \"{item}\"."
+msgstr "สวมใส่{kind}ที่สร้างขึ้นใหม่ \"{item}\""
 
 
 # POI discovery
 
 msgid "{avatar} discovered a grave at {location}: {poi}"
-msgstr "{avatar} discovered a grave at {location}: {poi}"
+msgstr "{avatar} ค้นพบหลุมศพที่ {location}: {poi}"
 
 msgid "{avatar} discovered a point of interest at {location}: {poi}"
-msgstr "{avatar} discovered a point of interest at {location}: {poi}"
+msgstr "{avatar} ค้นพบสถานที่พิเศษที่ {location}: {poi}"

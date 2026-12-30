@@ -15,41 +15,42 @@ msgstr ""
 # Gathering System - Auction
 # Status Text
 msgid "Auction is in progress..."
-msgstr "Auction is in progress..."
+msgstr "การประมูลกำลังดำเนินอยู่..."
 
 msgid "epiphany_event_desc"
 msgstr ""
-"Special Event: Disciples {names} had an epiphany during the lecture and "
-"directly learned {tech_name}!\n"
+"เหตุการณ์พิเศษ: ศิษย์ {names} บรรลุธรรมระหว่างฟังธรรม จนเรียนรู้ {tech_name}"
+" ได้โดยตรง!\n"
 
 msgid "female"
-msgstr "Female"
+msgstr "หญิง"
 
 msgid "sect_teaching_context_prompt"
 msgstr ""
-"Sect: {sect_name}\n"
-"Style: {style}\n"
-"Teacher: {teacher_name} ({teacher_realm})\n"
+"สำนัก: {sect_name}\n"
+"สไตล์: {style}\n"
+"ผู้ถ่ายทอด: {teacher_name} ({teacher_realm})\n"
 "{epiphany_text}\n"
-"Based on the sect and character settings, describe the teacher's understanding of Heaven, Earth, the World, and the Dao, and describe the different reactions of the disciples."
+"อ้างอิงจากการตั้งค่าสำนักและตัวละคร พรรณนาความเข้าใจของผู้ถ่ายทอดที่มีต่อฟ้า ดิน โลก และเต๋า และพรรณนาปฏิกิริยาที่แตกต่างกันของเหล่าศิษย์"
 
 msgid "sect_teaching_event_desc"
-msgstr "{teacher_name} is taking the stage to preach."
+msgstr "{teacher_name} กำลังขึ้นเวทีเพื่อแสดงธรรม"
 
 msgid "sect_teaching_exp_gain"
-msgstr "{student_name} gained {exp} experience."
+msgstr "{student_name} ได้รับค่าประสบการณ์ {exp}"
 
 msgid "sect_teaching_gathering_info"
-msgstr "{sect_name} Teaching Conference"
+msgstr "งานถ่ายทอดวิชาของ{sect_name}"
 
 # Gathering System - Sect Teaching
 msgid "sect_teaching_story_prompt"
 msgstr ""
-"Describe a sect teaching conference. Focus on the atmosphere, the profound "
-"Dao resonance of the teacher, and the varied reactions of the disciples. "
-"Please avoid mentioning specific experience point numbers."
+"พรรณนาการประชุมถ่ายทอดวิชาของสำนัก โดยเน้นบรรยากาศ "
+"พลังการสั่นสะเทือนแห่งเต๋าอันลึกซึ้งของผู้ถ่ายทอด "
+"และปฏิกิริยาที่หลากหลายของเหล่าศิษย์ "
+"โปรดหลีกเลี่ยงการกล่าวถึงตัวเลขค่าประสบการณ์ที่เจาะจง"
 
 msgid "sect_teaching_summary"
 msgstr ""
-"{sect_name} held a teaching conference hosted by {teacher_name}. "
-"Participants: {student_names}."
+"{sect_name} จัดการประชุมถ่ายทอดวิชาโดยมี {teacher_name} เป็นผู้ถ่ายทอด "
+"ผู้เข้าร่วม: {student_names}"

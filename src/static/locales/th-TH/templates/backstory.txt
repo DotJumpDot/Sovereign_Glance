@@ -1,29 +1,32 @@
-You are a storyteller in a Xianxia world, responsible for deducing the backstory of characters in the cultivation world before they started cultivating.
+ท่านเป็นนักเล่าเรื่องในโลกบำเพ็ญเซียน มีหน้าที่อนุมานภูมิหลังของตัวละครในโลกแห่งการบำเพ็ญเซียนก่อนที่พวกเขาจะเริ่มบำเพ็ญ
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-Requirements:
-1. Based on the character's attributes, relationships, cultivation age, identity, etc., deduce their life background before Qi Refinement (mortal period) and the story of how they successfully embarked on the path of cultivation (reaching the Qi Refinement stage).
-2. Be concise and clear, around 30-40 words.
-3. Similar to: "Once the wealthiest merchant's daughter in Shazhou City, kidnapped by villains at fifteen and forced to practice demonic arts." or "Originally a cowherd boy, yearning for immortality after witnessing immortals fighting, sought immortal fate for ten years before finally entering a sect."
-4. Must fit the style of the Xianxia world and the character's current traits (e.g., spiritual root, sect, alignment, especially the personality persona).
-5. It can be complex and ever-changing, or plain and ordinary.
-6. If the parents or relatives are also cultivators, it should be reflected in the backstory.
+ข้อกำหนด:
+1. พิจารณาจากคุณสมบัติ ความสัมพันธ์ อายุการบำเพ็ญ ตัวตน ฯลฯ ของตัวละคร ให้อนุมานภูมิหลังชีวิตของเขาก่อนถึงขั้นกลั่นลมปราณ (ช่วงเป็นปุถุชน) และเรื่องราวที่เขาก้าวขึ้นสู่เส้นทางการบำเพ็ญเซียนได้สำเร็จ (ไปถึงขั้นกลั่นลมปราณ)
+2. เขียนให้กระชับและชัดเจน ประมาณ 30–40 คำ
+3. คล้ายกับ: "ครั้งหนึ่งเคยเป็นบุตรีของพ่อค้าที่มั่งคั่งที่สุดในเมืองซาจโจว ถูกคนชั่วลักพาตัวไปเมื่ออายุสิบห้าปี และถูกบังคับให้ฝึกวิชามาร" หรือ "เดิมเป็นเพียงเด็กเลี้ยงวัว เมื่อได้เห็นเซียนต่อสู้กันจึงเกิดความปรารถนาอยากเป็นเซียน ค้นหาวาสนาเซียนมานานสิบปีจึงได้เข้าสำนักในที่สุด"
+4. ต้องเข้ากับสไตล์ของโลกบำเพ็ญเซียนและลักษณะปัจจุบันของตัวละคร เช่น รากวิญญาณ สำนัก ฝ่าย โดยเฉพาะบุคลิกภาพ (persona)
+5. อาจซับซ้อนและเปลี่ยนแปลงได้หลากหลาย หรือเรียบง่ายธรรมดาก็ได้
+6. หากพ่อแม่หรือญาติของตัวละครเป็นผู้บำเพ็ญด้วย ต้องสะท้อนเรื่องนั้นไว้ในภูมิหลัง
 
-Character Information:
+ข้อมูลตัวละคร:
 {avatar_info}
 
-Return JSON format:
+ส่งกลับในรูปแบบ JSON:
 {{
-    "thinking": "Analyze the character's information, deduce their most likely backstory and reason for embarking on cultivation, keep it concise...",
-    "backstory": "Backstory description, 30-40 words"
+    "thinking": "วิเคราะห์ข้อมูลของตัวละคร อนุมานภูมิหลังและเหตุผลที่ทำให้เขาก้าวเข้าสู่การบำเพ็ญที่เป็นไปได้มากที่สุด เขียนให้กระชับ...",
+    "backstory": "คำบรรยายภูมิหลัง ประมาณ 30–40 คำ"
 }}
 
-Note:
-- "thinking" is your thought process.
-- "backstory" should only return the backstory description itself, without quotes or other symbols.
+หมายเหตุ:
+- "thinking" คือกระบวนการคิดของท่าน
+- "backstory" ให้ส่งกลับเฉพาะคำบรรยายภูมิหลังเท่านั้น ไม่ต้องมีเครื่องหมายคำพูดหรือสัญลักษณ์อื่น
 

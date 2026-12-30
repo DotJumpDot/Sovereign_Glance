@@ -13,10 +13,10 @@ in the same commit, so this page always answers "what is ours?".
 
 | File | Since | What changed |
 |---|---|---|
-| `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column (10th col) — 567/567 terms; **v2** (Phase 2b): 25 rows revised from real Thai novel corpora (R1: กลั่นลมปราณ, ทะลวงขั้น + 9 derived, จิตมาร ×3, สัตว์อสูร ×2, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ; R2: ศิษย์สายใน/นอก, เคล็ดวิชา ×2, โชควาสนา ×2, เต๋าสวรรค์; v2c: 焚诀 -> คัมภีร์เพลิงผลาญ); existing 9 columns untouched — draft for owner approval |
+| `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column (10th col) — 567/567 terms; **v2** (Phase 2b): 25 rows revised from real Thai novel corpora (R1: กลั่นลมปราณ, ทะลวงขั้น + 9 derived, จิตมาร ×3, สัตว์อสูร ×2, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ; R2: ศิษย์สายใน/นอก, เคล็ดวิชา ×2, โชควาสนา ×2, เต๋าสวรรค์; v2c: 焚诀 -> คัมภีร์เพลิงผลาญ); existing 9 columns untouched — approved by owner 2026-12-30 |
 | `src/static/locales/registry.json` | 2026-12-30 (Phase 4) | add `th-TH` locale entry (ไทย, html_lang `th`, enabled) |
-| `src/static/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | th-TH locale dir — 60 modules, 27 game_configs_modules, 29 templates, 4 game_configs + LC_MESSAGES (build_mo); skeleton from en-US, translated in the next commit |
-| `src/web/src/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | 12 JSON files, keys = en-US |
+| `src/static/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | th-TH locale — fully translated from en-US with the glossary: 60 `modules/*.po` (1432 entries: 1410 Thai + 22 token-only), 27 `game_configs_modules/*.po` (1120 entries), 29 `templates/*.txt` (all carry the §3 Thai-output policy lines), `game_configs/` (`given_name.csv` 1116 rows + `last_name.csv` 98 rows from zh-CN via pinyin→Thai; `world_secret.csv` 25 cells + `world_secret_fragment.csv` 144 cells), LC_MESSAGES rebuilt (`messages` + `game_configs`); `uses_space_separated_names` th connected; term drift normalized (สายธรรม, ขงจื่อ, กู่, เผ่าเต่า) |
+| `src/web/src/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | 12 JSON files, keys = en-US — 916 strings (897 Thai + 19 token-only: `HP`, preset names, `{value}` …) |
 | `src/src/i18n/locale_registry.py` | 2026-12-30 (Phase 4) | `uses_space_separated_names`: `th` connected like zh/ja/ko |
 | `src/tests/test_language.py` | 2026-12-30 (Phase 4) | +`test_space_separated_names_by_locale` |
 | `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset |

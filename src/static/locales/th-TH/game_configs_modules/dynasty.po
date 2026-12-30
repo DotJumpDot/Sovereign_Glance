@@ -14,96 +14,120 @@ msgstr ""
 
 #. dynasty.csv: DYNASTY_QIN_NAME
 msgid "DYNASTY_QIN_NAME"
-msgstr "Qin"
+msgstr "ฉิน"
 
 #. dynasty.csv: DYNASTY_QIN_DESC
 msgid "DYNASTY_QIN_DESC"
-msgstr "Esteems law and the military; the court is tightly ordered, and mortal rule is as hard as iron."
+msgstr ""
+"เชิดชูกฎหมายและให้ความสำคัญกับกองทัพ ราชสำนักเคร่งครัดเป็นระเบียบ "
+"ระเบียบของปุถุชนจึงแข็งแกร่งดั่งเหล็ก"
 
 #. dynasty.csv: DYNASTY_JIN_NAME
 msgid "DYNASTY_JIN_NAME"
-msgstr "Jin"
+msgstr "จิ้น"
 
 #. dynasty.csv: DYNASTY_JIN_DESC
 msgid "DYNASTY_JIN_DESC"
-msgstr "Great clans stand in solemn ranks; the gentry delight in lofty discourse, and court and countryside prize ritual and reputation."
+msgstr ""
+"ตระกูลขุนนางมีศักดิ์ลำดับเข้มงวด นักปราชญ์ในตระกูลนิยมการสนทนาธรรมชั้นสูง "
+"ทั้งราชสำนักและบ้านเมืองให้ความสำคัญแก่พิธีกรรมและเชิดชูชื่อเสียงเกียรติยศ"
 
 #. dynasty.csv: DYNASTY_SONG_NAME
 msgid "DYNASTY_SONG_NAME"
-msgstr "Song"
+msgstr "ซ่ง"
 
 #. dynasty.csv: DYNASTY_SONG_DESC
 msgid "DYNASTY_SONG_DESC"
-msgstr "Values letters over arms; its institutions are dense and refined, and private academies flourish among the people."
+msgstr ""
+"ยกย่องวรรณศิลป์มากกว่าศิลปะการรบ ระเบียบแบบแผนมีมากและละเอียดลึกซึ้ง "
+"สำนักศึกษาของราษฎรเจริญรุ่งเรือง"
 
 #. dynasty.csv: DYNASTY_LIANG_NAME
 msgid "DYNASTY_LIANG_NAME"
-msgstr "Liang"
+msgstr "เหลียง"
 
 #. dynasty.csv: DYNASTY_LIANG_DESC
 msgid "DYNASTY_LIANG_DESC"
-msgstr "The court is elegant and polished, the scholarly mood ornate, and its governance inclusive yet full of subtle maneuvering."
+msgstr ""
+"ราชสำนักประณีตงดงาม บรรยากาศของนักปราชญ์หรูหราโอ่อ่า "
+"เปิดกว้างรับทุกสิ่งแต่แฝงเล่ห์เหลี่ยมพลิกแพลงมาก"
 
 #. dynasty.csv: DYNASTY_CHU_NAME
 msgid "DYNASTY_CHU_NAME"
-msgstr "Chu"
+msgstr "ฉู่"
 
 #. dynasty.csv: DYNASTY_CHU_DESC
 msgid "DYNASTY_CHU_DESC"
-msgstr "Its lands are broad and customs varied; shamanic airs still linger, and powerful local houses rise along the frontier."
+msgstr ""
+"ดินแดนกว้างใหญ่ ขนบธรรมเนียมหลากหลาย ธรรมเนียมหมอผียังคงอยู่ "
+"ขุนนางผู้มีอำนาจตามชายแดนผุดขึ้นพร้อมกัน"
 
 #. dynasty.csv: DYNASTY_QI_NAME
 msgid "DYNASTY_QI_NAME"
-msgstr "Qi"
+msgstr "ฉี"
 
 #. dynasty.csv: DYNASTY_QI_DESC
 msgid "DYNASTY_QI_DESC"
-msgstr "Rich in trade and craft, open to the sea, with a court adept at gathering revenue and directing resources."
+msgstr ""
+"การค้าและหัตถกรรมมั่งคั่ง เปิดสู่ทะเล "
+"ราชสำนักเชี่ยวชาญการรวบรวมรายได้และการจัดสรรทรัพยากร"
 
 #. dynasty.csv: DYNASTY_YAN_NAME
 msgid "DYNASTY_YAN_NAME"
-msgstr "Yan"
+msgstr "เยียน"
 
 #. dynasty.csv: DYNASTY_YAN_DESC
 msgid "DYNASTY_YAN_DESC"
-msgstr "The northern land is bitterly cold; it honors martial defense, and the court carries a steady, austere character."
+msgstr ""
+"ดินแดนเหนือหนาวเหน็บ ให้ความสำคัญกับศิลปะการสู้รบและการรักษาชายแดน "
+"ราชสำนักมีท่าทีหนักแน่นเด็ดเดี่ยว"
 
 #. dynasty.csv: DYNASTY_ZHAO_NAME
 msgid "DYNASTY_ZHAO_NAME"
-msgstr "Zhao"
+msgstr "เจ้า"
 
 #. dynasty.csv: DYNASTY_ZHAO_DESC
 msgid "DYNASTY_ZHAO_DESC"
-msgstr "Horsemanship and archery are common custom; military and civil rule stand side by side, and the border spirit runs deep."
+msgstr ""
+"การขี่ม้ายิงธนูเป็นขนบธรรมเนียม "
+"การปกครองทั้งฝ่ายทหารและพลเรือนสำคัญเท่าเทียมกัน กลิ่นอายชายแดนเข้มข้น"
 
 #. dynasty.csv: DYNASTY_WEI_NAME
 msgid "DYNASTY_WEI_NAME"
-msgstr "Wei"
+msgstr "เว่ย"
 
 #. dynasty.csv: DYNASTY_WEI_DESC
 msgid "DYNASTY_WEI_DESC"
-msgstr "Its laws are clear and exacting, sovereign authority is strong, and the hundred offices move with rare efficiency."
+msgstr ""
+"กฎหมายชัดเจนรัดกุม อำนาจของกษัตริย์เข้มแข็ง "
+"ข้าราชการทั้งปวงทำงานอย่างมีประสิทธิภาพ"
 
 #. dynasty.csv: DYNASTY_HAN_NAME
 msgid "DYNASTY_HAN_NAME"
-msgstr "Han"
+msgstr "หาน"
 
 #. dynasty.csv: DYNASTY_HAN_DESC
 msgid "DYNASTY_HAN_DESC"
-msgstr "Though not outwardly overbearing, the dynasty values practical affairs and careful governance at the local level."
+msgstr ""
+"แม้อำนาจของรัฐจะไม่โอ้อวด "
+"แต่ก็ให้ความสำคัญกับการปฏิบัติจริงและการปกครองระดับรากหญ้า"
 
 #. dynasty.csv: DYNASTY_WU_NAME
 msgid "DYNASTY_WU_NAME"
-msgstr "Wu"
+msgstr "อู๋"
 
 #. dynasty.csv: DYNASTY_WU_DESC
 msgid "DYNASTY_WU_DESC"
-msgstr "Rivers and waterways crisscross the realm, merchants travel often, and the court is skilled at using the advantage of boats and transport."
+msgstr ""
+"เครือข่ายแม่น้ำลำคลองทอดตัดกัน พ่อค้าเดินทางไปมาบ่อยครั้ง "
+"ราชสำนักเชี่ยวชาญการใช้ประโยชน์จากเรือและเส้นทางขนส่ง"
 
 #. dynasty.csv: DYNASTY_YUE_NAME
 msgid "DYNASTY_YUE_NAME"
-msgstr "Yue"
+msgstr "เยว่"
 
 #. dynasty.csv: DYNASTY_YUE_DESC
 msgid "DYNASTY_YUE_DESC"
-msgstr "Its mountains and marshes run deep, the people are tenacious, and the court excels at holding fast before striking."
+msgstr ""
+"ภูเขาและหนองน้ำลึกทึบ ประชาชนมีความอดทนแข็งแกร่ง "
+"ราชสำนักเชี่ยวชาญการตั้งรับก่อนแล้วจึงรุก"

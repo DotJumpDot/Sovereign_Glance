@@ -13,11 +13,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid ", keep current『{old_name}』"
-msgstr ", keep current『{old_name}』"
+msgstr ", คง『{old_name}』เดิมไว้"
 
 msgid "Abandon『{new_name}』"
-msgstr "Abandon『{new_name}』"
+msgstr "ละทิ้ง『{new_name}』"
 
 # Option A
 msgid "{action} new {label}『{new_name}』"
-msgstr "{action} new {label}『{new_name}』"
+msgstr "{action}{label}ใหม่『{new_name}』"

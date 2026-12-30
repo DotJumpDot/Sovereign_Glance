@@ -16,13 +16,13 @@ msgid "comma_separator"
 msgstr ", "
 
 msgid "earth_element"
-msgstr "Earth"
+msgstr "ดิน"
 
 msgid "element_separator"
 msgstr ", "
 
 msgid "fire_element"
-msgstr "Fire"
+msgstr "ไฟ"
 
 msgid "material_separator"
 msgstr ", "
@@ -31,7 +31,7 @@ msgid "semicolon_separator"
 msgstr "; "
 
 msgid "sibling"
-msgstr "Sibling"
+msgstr "พี่น้อง"
 
 msgid "sworn_sibling"
-msgstr "Sworn Sibling"
+msgstr "พี่น้องร่วมสาบาน"

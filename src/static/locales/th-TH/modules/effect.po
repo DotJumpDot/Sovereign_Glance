@@ -14,220 +14,220 @@ msgstr ""
 
 # Effect Source Labels
 msgid "Sect [{name}]"
-msgstr "Sect [{name}]"
+msgstr "สำนัก [{name}]"
 
 msgid "Official Rank [{name}]"
-msgstr "Official Rank [{name}]"
+msgstr "ตำแหน่งราชการ [{name}]"
 
 msgid "Special effect (dynamic)"
-msgstr "Special effect (dynamic)"
+msgstr "ผลพิเศษ (ไดนามิก)"
 
 msgid "Spirit Animal [{name}]"
-msgstr "Spirit Animal [{name}]"
+msgstr "สัตว์วิญญาณ [{name}]"
 
 msgid "Spirit Root"
-msgstr "Spirit Root"
+msgstr "รากวิญญาณ"
 
 msgid "Technique [{name}]"
-msgstr "Technique [{name}]"
+msgstr "เคล็ดวิชา [{name}]"
 
 msgid "Trait [{name}]"
-msgstr "Trait [{name}]"
+msgstr "อุปนิสัย [{name}]"
 
 msgid "Weapon [{name}]"
-msgstr "Weapon [{name}]"
+msgstr "อาวุธ [{name}]"
 
 msgid "effect_source_cultivation_realm"
-msgstr "Cultivation Realm"
+msgstr "ขอบเขตการบำเพ็ญ"
 
 msgid "effect_source_breakthrough_failure"
-msgstr "Breakthrough Failure"
+msgstr "ทะลวงขั้นล้มเหลว"
 
 msgid "effect_source_retreat_failure"
-msgstr "Retreat Failure"
+msgstr "ปิดด่านล้มเหลว"
 
 msgid "effect_source_persistent_effect"
-msgstr "Persistent Effect"
+msgstr "ผลถาวร"
 
 msgid "effect_source_help_people_karma"
-msgstr "Help People"
+msgstr "ช่วยเหลือปุถุชน"
 
 msgid "effect_source_plunder_people_karma"
-msgstr "Plunder People"
+msgstr "ปล้นปุถุชน"
 
 msgid "effect_source_devour_people_karma"
-msgstr "Devour People"
+msgstr "กลืนกินปุถุชน"
 
 # Effect Formatting
 msgid "action_list_separator"
 msgstr ", "
 
 msgid "effect_damage_reduction"
-msgstr "Damage Reduction"
+msgstr "การลดทอนความเสียหาย"
 
 msgid "effect_extra_assassinate_success_rate"
-msgstr "Assassinate Success Rate"
+msgstr "อัตราความสำเร็จลอบสังหาร"
 
 msgid "effect_extra_battle_strength_points"
-msgstr "Battle Strength"
+msgstr "แต้มพลังต่อสู้"
 
 msgid "effect_extra_breakthrough_success_rate"
-msgstr "Breakthrough Success Rate"
+msgstr "อัตราความสำเร็จทะลวงขั้น"
 
 msgid "effect_extra_cast_success_rate"
-msgstr "Cast Success Rate"
+msgstr "อัตราความสำเร็จหล่อหลอม"
 
 msgid "effect_extra_catch_success_rate"
-msgstr "Catch Success Rate"
+msgstr "อัตราความสำเร็จจับสัตว์วิญญาณ"
 
 msgid "effect_extra_dual_cultivation_exp"
-msgstr "Dual Cultivation Experience"
+msgstr "ประสบการณ์บำเพ็ญคู่"
 
 msgid "effect_extra_educate_efficiency"
-msgstr "Education Efficiency"
+msgstr "ประสิทธิภาพการอบรมสั่งสอน"
 
 msgid "effect_extra_educate_population_prob"
-msgstr "Education Population Growth Probability"
+msgstr "โอกาสเพิ่มประชากรจากการอบรม"
 
 msgid "effect_extra_govern_reputation_gain_multiplier"
-msgstr "Governance Reputation Gain"
+msgstr "การได้รับบารมีจากการบริหาร"
 
 msgid "effect_extra_epiphany_probability"
-msgstr "Epiphany Probability"
+msgstr "โอกาสบรรลุธรรมฉับพลัน"
 
 msgid "effect_extra_luck"
-msgstr "Luck"
+msgstr "โชควาสนา"
 
 msgid "Luck"
-msgstr "Luck"
+msgstr "โชควาสนา"
 
 msgid "effect_extra_escape_success_rate"
-msgstr "Escape Success Rate"
+msgstr "อัตราความสำเร็จหลบหนี"
 
 msgid "effect_extra_fortune_probability"
-msgstr "Fortune Probability"
+msgstr "โอกาสพบวาสนา"
 
 msgid "effect_extra_harvest_materials"
-msgstr "Harvest Materials"
+msgstr "โบนัสวัสดุเก็บเกี่ยว"
 
 msgid "effect_extra_hidden_domain_danger_prob"
-msgstr "Hidden Domain Danger Rate"
+msgstr "โอกาสเกิดอันตรายในดินแดนลับ"
 
 msgid "effect_extra_hidden_domain_drop_prob"
-msgstr "Hidden Domain Drop Rate"
+msgstr "โอกาสได้ของรางวัลในดินแดนลับ"
 
 # Effect System
 # Effect Names
 msgid "effect_extra_hp_recovery_rate"
-msgstr "HP Recovery Rate"
+msgstr "อัตราฟื้นฟูพลังชีวิต"
 
 msgid "effect_extra_hunt_materials"
-msgstr "Hunt Materials"
+msgstr "โบนัสวัสดุล่าสัตว์"
 
 msgid "effect_extra_item_sell_price_multiplier"
-msgstr "Item Sell Price"
+msgstr "ราคาขายสิ่งของ"
 
 msgid "effect_extra_max_hp"
-msgstr "Max HP"
+msgstr "พลังชีวิตสูงสุด"
 
 msgid "effect_extra_max_lifespan"
-msgstr "Max Lifespan"
+msgstr "อายุขัยสูงสุด"
 
 msgid "effect_extra_appearance"
-msgstr "Appearance"
+msgstr "รูปลักษณ์"
 
 msgid "effect_extra_mine_materials"
-msgstr "Mine Materials"
+msgstr "โบนัสวัสดุขุดแร่"
 
 msgid "effect_extra_misfortune_probability"
-msgstr "Misfortune Probability"
+msgstr "โอกาสเคราะห์ร้าย"
 
 msgid "effect_extra_move_step"
-msgstr "Move Step"
+msgstr "ระยะการเคลื่อนที่"
 
 msgid "effect_extra_observation_radius"
-msgstr "Observation Range"
+msgstr "ระยะการรับรู้"
 
 msgid "effect_extra_plunder_multiplier"
-msgstr "Plunder Gain"
+msgstr "ผลตอบแทนการปล้น"
 
 msgid "effect_extra_refine_success_rate"
-msgstr "Refine Success Rate"
+msgstr "อัตราความสำเร็จปรุงโอสถ"
 
 msgid "effect_extra_sect_mission_success_rate"
-msgstr "Sect Mission Success Rate"
+msgstr "อัตราความสำเร็จภารกิจสำนัก"
 
 msgid "effect_extra_respire_exp"
-msgstr "Respire Experience"
+msgstr "ประสบการณ์ฝึกลมหายใจ"
 
 msgid "effect_extra_respire_exp_multiplier"
-msgstr "Extra Respire Exp Multiplier"
+msgstr "ตัวคูณประสบการณ์ฝึกลมหายใจเพิ่มเติม"
 
 msgid "effect_extra_retreat_success_rate"
-msgstr "Retreat Success Rate"
+msgstr "อัตราความสำเร็จการปิดด่าน"
 
 msgid "effect_extra_temper_exp_multiplier"
-msgstr "Body Tempering Efficiency"
+msgstr "ประสิทธิภาพการหล่อหลอมกายา"
 
 msgid "effect_extra_weapon_proficiency_gain"
-msgstr "Weapon Proficiency Gain"
+msgstr "การได้รับความชำนาญอาวุธ"
 
 msgid "effect_extra_weapon_upgrade_chance"
-msgstr "Weapon Upgrade Chance"
+msgstr "โอกาสยกระดับอาวุธ"
 
 msgid "effect_legal_actions"
-msgstr "Special Abilities"
+msgstr "ความสามารถพิเศษ"
 
 msgid "effect_realm_suppression_bonus"
-msgstr "Realm Suppression"
+msgstr "การกดทับขอบเขต"
 
 msgid "effect_respire_duration_reduction"
-msgstr "Respire Duration Reduction"
+msgstr "การลดระยะเวลาฝึกลมหายใจ"
 
 msgid "effect_separator"
 msgstr "; "
 
 msgid "effect_shop_buy_price_reduction"
-msgstr "Purchase Discount"
+msgstr "ส่วนลดการซื้อ"
 
 msgid "effect_temper_duration_reduction"
-msgstr "Body Tempering Duration Reduction"
+msgstr "การลดระยะเวลาหล่อหลอมกายา"
 
 msgid "play_benefit"
-msgstr "Leisure Benefit"
+msgstr "รายได้จากการผ่อนคลาย"
 
 msgid "effect_extra_plant_income"
-msgstr "Extra Plant Income"
+msgstr "รายได้จากการเพาะปลูกเพิ่มเติม"
 
 msgid "effect_extra_income_per_tile"
-msgstr "Extra income per tile (yearly)"
+msgstr "รายได้เพิ่มต่อแปลง (ต่อปี)"
 
 msgid "effect_extra_formation_power"
-msgstr "Formation Power"
+msgstr "พลังค่ายกล"
 
 msgid "effect_extra_formation_duration_months"
-msgstr "Formation Duration"
+msgstr "ระยะเวลาค่ายกล"
 
 msgid "effect_formation_cost_reduction"
-msgstr "Formation Cost"
+msgstr "ค่าใช้จ่ายวางค่ายกล"
 
 msgid "effect_extra_gu_success_rate"
-msgstr "Gu Infliction Success Rate"
+msgstr "อัตราความสำเร็จการลงกู่"
 
 msgid "effect_extra_gu_duration_months"
-msgstr "Gu Duration Months"
+msgstr "ระยะเวลากู่ (เดือน)"
 
 msgid "effect_extra_gu_resistance_rate"
-msgstr "Gu Resistance"
+msgstr "ต้านทานกู่"
 
 msgid "effect_source_gu_qianxin"
-msgstr "Heartlink Gu"
+msgstr "กู่ผูกใจ"
 
 msgid "effect_source_gu_shixue"
-msgstr "Bloodgnaw Gu"
+msgstr "กู่กลืนเลือด"
 
 msgid "effect_source_gu_shiyuan"
-msgstr "Essence-Eroding Gu"
+msgstr "กู่กัดกร่อนแก่น"
 
 msgid "effect_source_gu_luanxin"
-msgstr "Mind-Disorder Gu"
+msgstr "กู่ป่วนจิต"

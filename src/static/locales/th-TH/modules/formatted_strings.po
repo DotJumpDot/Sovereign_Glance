@@ -13,44 +13,44 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid " But you already have '{current_auxiliary}'."
-msgstr " But you already have '{current_auxiliary}'."
+msgstr " แต่ท่านมี '{current_auxiliary}' อยู่แล้ว"
 
 msgid " But you already have '{current_weapon}'."
-msgstr " But you already have '{current_weapon}'."
+msgstr " แต่ท่านมี '{current_weapon}' อยู่แล้ว"
 
 msgid " But you already have『{auxiliary_name}』."
-msgstr " But you already have『{auxiliary_name}』."
+msgstr " แต่ท่านมี『{auxiliary_name}』อยู่แล้ว"
 
 msgid " But you already have『{weapon_name}』."
-msgstr " But you already have『{weapon_name}』."
+msgstr " แต่ท่านมี『{weapon_name}』อยู่แล้ว"
 
 msgid " This conflicts with your current technique '{current_technique}'."
-msgstr " This conflicts with your current technique '{current_technique}'."
+msgstr " ขัดแย้งกับเคล็ดวิชาหลัก '{current_technique}' ที่ท่านใช้อยู่ในขณะนี้"
 
 msgid " This conflicts with your current technique『{technique_name}』."
-msgstr " This conflicts with your current technique『{technique_name}』."
+msgstr " ขัดแย้งกับเคล็ดวิชาหลัก『{technique_name}』ที่ท่านใช้อยู่ในขณะนี้"
 
 msgid "Comprehended technique '{technique}', {exchange_result}"
-msgstr "Comprehended technique '{technique}', {exchange_result}"
+msgstr "บรรลุเคล็ดวิชา '{technique}' แล้ว, {exchange_result}"
 
 msgid "Comprehended technique『{technique_name}』, {exchange_text}"
-msgstr "Comprehended technique『{technique_name}』, {exchange_text}"
+msgstr "บรรลุเคล็ดวิชา『{technique_name}』แล้ว, {exchange_text}"
 
 msgid "Discovered auxiliary『{auxiliary_name}』, {exchange_text}"
-msgstr "Discovered auxiliary『{auxiliary_name}』, {exchange_text}"
+msgstr "พบอุปกรณ์เสริม『{auxiliary_name}』แล้ว, {exchange_text}"
 
 msgid "Discovered weapon『{weapon_name}』, {exchange_text}"
-msgstr "Discovered weapon『{weapon_name}』, {exchange_text}"
+msgstr "พบอาวุธ『{weapon_name}』แล้ว, {exchange_text}"
 
 msgid "Found auxiliary equipment '{auxiliary}', {exchange_result}"
-msgstr "Found auxiliary equipment '{auxiliary}', {exchange_result}"
+msgstr "พบอุปกรณ์เสริม '{auxiliary}', {exchange_result}"
 
 msgid "Found weapon '{weapon}', {exchange_result}"
-msgstr "Found weapon '{weapon}', {exchange_result}"
+msgstr "พบอาวุธ '{weapon}', {exchange_result}"
 
 # Formatted Strings
 msgid "{weapon_name}, Proficiency: {proficiency}%"
-msgstr "{weapon_name}, Proficiency: {proficiency}%"
+msgstr "{weapon_name}, ความชำนาญ: {proficiency}%"
 
 msgid "【{name}】 {gender} {age} years old"
-msgstr "【{name}】 {gender} {age} years old"
+msgstr "【{name}】 {gender} อายุ {age} ปี"

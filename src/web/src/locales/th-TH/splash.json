@@ -1,13 +1,13 @@
 {
-  "title": "AI Cultivation World Simulator",
-  "tagline_en": "AI Cultivation World Simulator",
-  "subtitle_start_en": "Start Game",
-  "subtitle_load_en": "Load Game",
-  "subtitle_achievements_en": "Achievements",
-  "subtitle_settings_en": "Settings",
-  "subtitle_about_en": "About",
-  "subtitle_exit_en": "Exit",
-  "start": "Start Cultivation",
-  "continue": "Continue Path",
-  "settings": "Settings"
+  "title": "เครื่องจำลองโลกบำเพ็ญเซียน AI",
+  "tagline_en": "เครื่องจำลองโลกบำเพ็ญเซียน AI",
+  "subtitle_start_en": "เริ่มเกม",
+  "subtitle_load_en": "โหลดเกม",
+  "subtitle_achievements_en": "ความสำเร็จ",
+  "subtitle_settings_en": "ตั้งค่า",
+  "subtitle_about_en": "เกี่ยวกับ",
+  "subtitle_exit_en": "ออก",
+  "start": "เริ่มบำเพ็ญ",
+  "continue": "สานต่อวิถี",
+  "settings": "ตั้งค่า"
 }

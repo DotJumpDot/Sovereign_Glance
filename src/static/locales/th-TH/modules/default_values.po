@@ -14,16 +14,16 @@ msgstr ""
 
 # Default Values
 msgid "None"
-msgstr "None"
+msgstr "ไม่มี"
 
 msgid "Rogue Cultivator"
-msgstr "Rogue Cultivator"
+msgstr "ผู้บำเพ็ญอิสระ"
 
 msgid "Unknown"
-msgstr "Unknown"
+msgstr "ไม่ทราบ"
 
 msgid "east"
-msgstr "East"
+msgstr "ตะวันออก"
 
 msgid "Someone"
-msgstr "Someone"
+msgstr "ใครคนหนึ่ง"

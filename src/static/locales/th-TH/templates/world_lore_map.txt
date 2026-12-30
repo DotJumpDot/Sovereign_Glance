@@ -1,41 +1,42 @@
-You are a creator of a Xianxia world. I will provide you with an original world background and a piece of history.
-Based on the world background and this history, you need to modify the information of regions existing in this world (including cities, normal regions, and cultivation regions).
+ท่านคือผู้สร้างโลกบำเพ็ญเซียน ข้าจะมอบภูมิหลังโลกดั้งเดิมและประวัติศาสตร์บางส่วนให้ท่าน
+จากภูมิหลังโลกและประวัติศาสตร์นี้ ท่านต้องแก้ไขข้อมูลของภูมิภาคต่าง ๆ ที่มีอยู่ในโลกนี้ (รวมถึงเมือง ภูมิภาคปกติ และภูมิภาคบำเพ็ญเซียน)
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังโลก:
 {world_info}
 
-History Text:
+ข้อความประวัติศาสตร์:
 {world_lore}
 
-City Region Information:
+ข้อมูลภูมิภาคเมือง:
 {city_regions}
 
-Normal Region Information:
+ข้อมูลภูมิภาคปกติ:
 {normal_regions}
 
-Cultivation Region Information:
+ข้อมูลภูมิภาคบำเพ็ญเซียน:
 {cultivate_regions}
 
-Based on the above information, analyze and return modification suggestions.
+จากข้อมูลข้างต้น จงวิเคราะห์และส่งคืนข้อเสนอการแก้ไข
 
-Return in JSON format:
+ส่งคืนในรูปแบบ JSON:
 {{
-    "thinking": "Analyze what kind of modifications should be made",
+    "thinking": "วิเคราะห์ว่าควรแก้ไขแบบใด",
     "city_regions_change": 
         {{
-            "id": {{ // original id
-                "name": str // new name
-                "desc": desc // new desc
+            "id": {{ // id เดิม
+                "name": str // ชื่อใหม่
+                "desc": desc // คำบรรยายใหม่
             }}
         }},
-    "normal_regions_change": {{}}, // dict, structure as above
-    "cultivate_regions_change": {{}} // dict, structure as above
+    "normal_regions_change": {{}}, // dict โครงสร้างเหมือนข้างต้น
+    "cultivate_regions_change": {{}} // dict โครงสร้างเหมือนข้างต้น
 }}
 
-Requirements:
-1. "thinking" is your thought process; please provide a detailed analysis.
-2. Modifications should be based on the content of the history and be logically sound.
-3. If an item has no modifications, return an empty dictionary {{}}.
-4. For items to be modified, only return "name" and "desc", and no other keys.
-
-
+ข้อกำหนด:
+1. "thinking" คือกระบวนการคิดของท่าน โปรดวิเคราะห์อย่างละเอียด
+2. การแก้ไขต้องอิงเนื้อหาของประวัติศาสตร์และสมเหตุสมผล
+3. หากรายการใดไม่มีการแก้ไข ให้ส่งคืนพจนานุกรมว่าง {{}}
+4. สำหรับรายการที่จะแก้ไข ให้ส่งคืนเฉพาะ "name" และ "desc" เท่านั้น ไม่ต้องมีคีย์อื่น

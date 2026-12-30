@@ -17,496 +17,503 @@ msgid ""
 "prioritizing self-interest above all, disdaining rules, and venerating power"
 " and fear. Acts ruthlessly, often resorting to murder and plunder."
 msgstr ""
-"Evil alignment follows the principles of survival of the fittest, "
-"prioritizing self-interest above all, disdaining rules, and venerating power"
-" and fear. Acts ruthlessly, often resorting to murder and plunder."
+"ฝ่ายมารยึดหลักผู้แข็งแกร่งอยู่รอด "
+"ให้ความสำคัญแก่ผลประโยชน์ของตนเหนือสิ่งอื่นใด ดูหมิ่นกฎเกณฑ์ "
+"และเทิดทูนอำนาจกับความหวาดกลัว ปฏิบัติการอย่างโหดเหี้ยม "
+"มักหันไปใช้การฆ่าคนและชิงสมบัติอยู่เนืองๆ"
 
 msgid ""
 "Neutral alignment follows the principles of going with the flow, seeking "
 "benefit and avoiding harm, valuing self-cultivation and balance, and not "
 "easily taking sides."
 msgstr ""
-"Neutral alignment follows the principles of going with the flow, seeking "
-"benefit and avoiding harm, valuing self-cultivation and balance, and not "
-"easily taking sides."
+"ฝ่ายเป็นกลางยึดหลักไหลตามกระแส แสวงหาประโยชน์และหลีกเลี่ยงภัย "
+"รักษาการบำเพ็ญตนและความสมดุล ไม่เลือกข้างง่ายดาย"
 
 msgid ""
 "Righteous alignment follows the principles of helping the weak, maintaining "
 "order, and vanquishing evil."
 msgstr ""
-"Righteous alignment follows the principles of helping the weak, maintaining "
-"order, and vanquishing evil."
+"ฝ่ายธรรมยึดหลักการช่วยเหลือผู้อ่อนแอ รักษาระเบียบ และปราบปรามความชั่วร้าย"
 
 # Action Short Names (for legal_actions)
 msgid "action_dualcultivation_short_name"
-msgstr "Dual Cultivation"
+msgstr "บำเพ็ญคู่"
 
 msgid "action_educate_short_name"
-msgstr "Educate"
+msgstr "สั่งสอน"
 
 msgid "action_meditate_short_name"
-msgstr "Meditate"
+msgstr "นั่งสมาธิ"
 
 # Action: Play Extended
 msgid "action_reading"
-msgstr "Reading"
+msgstr "อ่านหนังสือ"
 
 msgid "action_reading_desc"
-msgstr "Read ancient books to gain knowledge."
+msgstr "อ่านตำราโบราณเพื่อเพิ่มพูนความรู้"
 
 msgid "action_respire_short_name"
-msgstr "Respire"
+msgstr "ฝึกลมหายใจ"
 
 msgid "action_tea_party"
-msgstr "Tea Party"
+msgstr "งานเลี้ยงน้ำชา"
 
 msgid "action_tea_party_desc"
-msgstr "Share tea with friends."
+msgstr "ดื่มน้ำชาร่วมกับสหาย"
 
 msgid "action_tea_party_story_prompt"
-msgstr "Two people are holding an elegant tea party."
+msgstr "สองคนกำลังจัดงานเลี้ยงน้ำชาอันงดงาม"
 
 msgid "action_tea_tasting"
-msgstr "Tea Tasting"
+msgstr "ชิมน้ำชา"
 
 msgid "action_tea_tasting_desc"
-msgstr "Taste fine tea and cultivate a peaceful mind."
+msgstr "ลิ้มรสชาอันเลิศและกล่อมเกลาจิตใจให้สงบ"
 
 msgid "action_temper_short_name"
-msgstr "Body Tempering"
+msgstr "หล่อหลอมกายา"
 
 msgid "sect_mission_action_name"
-msgstr "Sect Mission"
+msgstr "ภารกิจสำนัก"
 
 msgid "sect_mission_description"
 msgstr ""
-"Remain at your sect headquarters to take on patrol, guard, and internal sect"
-" duties, then settle the outcome and rewards after several months."
+"อยู่ที่ฐานสำนักของตนเพื่อรับงานลาดตระเวน เฝ้ายาม และงานภายในสำนัก "
+"แล้วสรุปผลกับรางวัลหลังจากนั้นหลายเดือน"
 
 msgid "sect_mission_requirements"
-msgstr ""
-"You must be a disciple of the sect and currently at your own sect "
-"headquarters."
+msgstr "ต้องเป็นศิษย์ของสำนักและอยู่ในฐานสำนักของตนขณะนี้"
 
 msgid "sect_mission_hq_only"
-msgstr "Sect missions can only be accepted at your own sect headquarters."
+msgstr "รับภารกิจสำนักได้เฉพาะที่ฐานสำนักของตนเท่านั้น"
 
 msgid "sect_mission_members_only"
-msgstr "Only sect disciples can accept sect missions."
+msgstr "เฉพาะศิษย์ของสำนักเท่านั้นที่รับภารกิจสำนักได้"
 
 msgid "sect_mission_no_task_available"
-msgstr "There is currently no sect mission suited to your realm."
+msgstr "ขณะนี้ไม่มีภารกิจสำนักที่เหมาะกับขอบเขตของท่าน"
 
 msgid "sect_mission_start_headquarter"
 msgstr ""
-"{avatar} accepted the sect mission \"{title}\" at {sect_name}'s "
-"headquarters. It is expected to take {duration} months."
+"{avatar} รับภารกิจสำนัก \"{title}\" ที่ฐานสำนักของ {sect_name} "
+"คาดว่าจะใช้เวลา {duration} เดือน"
 
 msgid "sect_mission_start_member_request"
 msgstr ""
-"{avatar} accepted the sect mission \"{title}\" at the request of fellow "
-"disciple {issuer}. It is expected to take {duration} months."
+"{avatar} รับภารกิจสำนัก \"{title}\" ตามคำขอของศิษย์ร่วมสำนัก {issuer} "
+"คาดว่าจะใช้เวลา {duration} เดือน"
 
 msgid "sect_mission_result_success"
 msgstr ""
-"{avatar} successfully completed \"{title}\" and received {stones} Spirit "
-"Stones and {contribution} sect contribution."
+"{avatar} ทำ \"{title}\" สำเร็จ ได้รับ {stones} หินวิญญาณ และ {contribution} "
+"คะแนนผลงานสำนัก"
 
 msgid "sect_mission_result_fail"
 msgstr ""
-"{avatar} was injured while carrying out \"{title}\", losing {damage} HP. "
-"Current HP: {current}/{max}."
+"{avatar} บาดเจ็บระหว่างทำ \"{title}\" เสีย HP {damage} ปัจจุบัน HP "
+"{current}/{max}"
 
 msgid "sect_mission_result_fail_death_append"
-msgstr " The injuries were fatal, and they died on the spot."
+msgstr " บาดแผลสาหัสถึงตาย จึงเสียชีวิตในที่เกิดเหตุ"
 
 msgid "sect_mission_story_prompt_success"
 msgstr ""
-"Develop the story around this specific sect mission title, describing task "
-"details, setbacks, and the sect atmosphere, and end with the mission being "
-"successfully completed. The task still takes place within the sect "
-"headquarters and its attached areas."
+"จงขยายเรื่องราวรอบชื่อภารกิจสำนักนี้โดยเฉพาะ บรรยายรายละเอียดของงาน อุปสรรค "
+"และบรรยากาศของสำนัก และจบลงด้วยภารกิจที่สำเร็จ "
+"สถานที่ยังคงเป็นฐานสำนักและพื้นที่ใกล้เคียง"
 
 msgid "sect_mission_story_prompt_fail"
 msgstr ""
-"Develop the story around this specific sect mission title, describing task "
-"details, setbacks, and unexpected turns, and end with mission failure, "
-"severe injury, or even near death. The task still takes place within the "
-"sect headquarters and its attached areas."
+"จงขยายเรื่องราวรอบชื่อภารกิจสำนักนี้โดยเฉพาะ บรรยายรายละเอียดของงาน อุปสรรค "
+"และเหตุพลิกผัน และจบลงด้วยภารกิจล้มเหลว บาดเจ็บสาหัส หรือเกือบถึงตาย "
+"สถานที่ยังคงเป็นฐานสำนักและพื้นที่ใกล้เคียง"
 
 msgid "action_traveling"
-msgstr "Traveling"
+msgstr "ท่องโลก"
 
 msgid "action_traveling_desc"
-msgstr "Travel around to experience the world."
+msgstr "ท่องเที่ยวไปรอบๆ เพื่อสัมผัสโลก"
 
 msgid "action_zither_playing"
-msgstr "Playing Zither"
+msgstr "เล่นกู่ฉิน"
 
 msgid "action_zither_playing_desc"
-msgstr "Play the zither and nurture your temperament."
+msgstr "เล่นกู่ฉินเพื่อกล่อมเกลาจิตใจ"
 
 msgid "evil"
-msgstr "Evil"
+msgstr "ฝ่ายมาร"
 
 msgid "failed"
-msgstr "failed"
+msgstr "ล้มเหลว"
 
 msgid "neutral"
-msgstr "Neutral"
+msgstr "เป็นกลาง"
 
 # Action: Play
 msgid "play_action_name"
-msgstr "Leisure"
+msgstr "ผ่อนคลาย"
 
 msgid "play_description"
-msgstr "Leisure activities to relax body and mind"
+msgstr "กิจกรรมผ่อนคลายเพื่อพักกายและใจ"
 
 msgid "play_requirements"
-msgstr "Target within interaction range"
+msgstr "เป้าหมายอยู่ในระยะโต้ตอบ"
 
 msgid "succeeded"
-msgstr "succeeded"
+msgstr "สำเร็จ"
 
 msgid ""
 "{attacker} initiates battle against {target} (Power: {attacker} {att_power} "
 "vs {target} {def_power})"
 msgstr ""
-"{attacker} initiates battle against {target} (Power: {attacker} {att_power} "
-"vs {target} {def_power})"
+"{attacker} เริ่มการต่อสู้กับ {target} (พลัง: {attacker} {att_power} กับ "
+"{target} {def_power})"
 
 msgid "{avatar} begins leisure activities"
-msgstr "{avatar} begins leisure activities"
+msgstr "{avatar} เริ่มกิจกรรมผ่อนคลาย"
 
 msgid ""
 "{avatar} failed to cast {realm}-tier treasure, all materials turned to ash"
 msgstr ""
-"{avatar} failed to cast {realm}-tier treasure, all materials turned to ash"
+"{avatar} หล่อสมบัติวิเศษขั้น{realm}ไม่สำเร็จ วัสดุทั้งหมดกลายเป็นเถ้าถ่าน"
 
 msgid ""
 "{avatar} failed to refine {realm}-tier elixir, all materials turned to ash"
-msgstr ""
-"{avatar} failed to refine {realm}-tier elixir, all materials turned to ash"
+msgstr "{avatar} ปรุงโอสถขั้น{realm}ไม่สำเร็จ วัสดุทั้งหมดกลายเป็นเถ้าถ่าน"
 
 msgid ""
 "{avatar} finished nurturing {weapon}, proficiency increased to "
 "{proficiency}%"
-msgstr ""
-"{avatar} finished nurturing {weapon}, proficiency increased to "
-"{proficiency}%"
+msgstr "{avatar} บำรุง{weapon}เสร็จสิ้น ความชำนาญเพิ่มขึ้นเป็น {proficiency}%"
 
 msgid "{avatar} finished {action}."
-msgstr "{avatar} finished {action}."
+msgstr "{avatar} ทำ{action}เสร็จสิ้น"
 
 msgid ""
 "{avatar} had an epiphany during meditation! Cultivation increased "
 "significantly (+{exp})."
 msgstr ""
-"{avatar} had an epiphany during meditation! Cultivation increased "
-"significantly (+{exp})."
+"{avatar} บรรลุธรรมระหว่างนั่งสมาธิ! พลังบำเพ็ญเพิ่มขึ้นอย่างมาก (+{exp})"
 
 msgid ""
 "{avatar} nurturing {old_weapon}, the weapon's spirituality greatly "
 "increased, evolved into {new_weapon}!"
 msgstr ""
-"{avatar} nurturing {old_weapon}, the weapon's spirituality greatly "
-"increased, evolved into {new_weapon}!"
+"{avatar} บำรุง{old_weapon} วิญญาณของอาวุธเพิ่มพูนขึ้นอย่างมาก "
+"วิวัฒน์เป็น{new_weapon}!"
 
 msgid ""
 "{avatar} successfully tamed spirit beast, {realm} realm {beast} became their"
 " spirit beast"
 msgstr ""
-"{avatar} successfully tamed spirit beast, {realm} realm {beast} became their"
-" spirit beast"
+"{avatar} ฝึกสัตว์วิญญาณสำเร็จ {beast} ขอบเขต{realm} กลายเป็นสัตว์วิญญาณของตน"
 
 msgid "{root_name} ({elements})"
-msgstr "{root_name} ({elements})"
+msgstr "{root_name} (ธาตุ {elements})"
 
 msgid "An anonymous passerby (extra)"
-msgstr "An anonymous passerby"
+msgstr "ผู้ผ่านทางนิรนาม"
 
 msgid "Current world celestial phenomenon: {name}"
-msgstr "Current world celestial phenomenon: {name}"
+msgstr "ปรากฏการณ์ท้องฟ้าของโลกปัจจุบัน: {name}"
 
 msgid "sect_task_title_sect_task_patrol_gate"
-msgstr "Patrol the Mountain Gate"
+msgstr "ลาดตระเวนประตูภูเขา"
 
 msgid "sect_task_title_sect_task_watch_storehouse"
-msgstr "Guard the Storehouse"
+msgstr "เฝ้าคลังพัสดุ"
 
 msgid "sect_task_title_sect_task_tend_herb_garden"
-msgstr "Tend the Herb Garden"
+msgstr "ดูแลแปลงสมุนไพร"
 
 msgid "sect_task_title_sect_task_assist_deacon"
-msgstr "Assist the Deacon"
+msgstr "ช่วยงานผู้ดูแล"
 
 msgid "sect_task_title_sect_task_calm_spirit_beast"
-msgstr "Calm the Spirit Beast Disturbance"
+msgstr "จัดการสัตว์วิญญาณอาละวาด"
 
 msgid "sect_task_title_sect_task_escort_supplies"
-msgstr "Escort Internal Supplies"
+msgstr "ส่งพัสดุภายในสำนัก"
 
 msgid "sect_task_title_sect_task_receive_returnees"
-msgstr "Receive Returning Disciples"
+msgstr "รับศิษย์ที่กลับสำนัก"
 
 msgid "sect_task_title_sect_task_maintain_array_node"
-msgstr "Maintain the Array Node"
+msgstr "รักษาตาค่ายกล"
 
 msgid "sect_task_title_sect_task_inspect_restrictions"
-msgstr "Inspect the Restrictions"
+msgstr "ตรวจสอบข้อจำกัด"
 
 msgid "sect_task_title_sect_task_guard_scripture_pavilion"
-msgstr "Guard the Scripture Pavilion"
+msgstr "เฝ้าหอคัมภีร์"
 
 msgid "sect_task_title_sect_task_investigate_night_anomaly"
-msgstr "Investigate the Night Anomaly"
+msgstr "ตรวจสอบความผิดปกติยามค่ำคืน"
 
 msgid "sect_task_title_sect_task_host_law_hall"
-msgstr "Preside Over the Law Hall"
+msgstr "ดูแลระเบียบหอกฎ"
 
 msgid "sect_task_title_sect_task_clean_training_grounds"
-msgstr "Clear Restriction Residue from the Training Grounds"
+msgstr "ชำระร่องรอยข้อจำกัดในลานฝึก"
 
 msgid "sect_task_title_sect_task_watch_reception_platform"
-msgstr "Guard the Reception Platform"
+msgstr "เฝ้าแท่นต้อนรับ"
 
 msgid "sect_task_title_sect_task_sort_low_tier_scrolls"
-msgstr "Sort Low-Tier Scriptures"
+msgstr "จัดเรียงคัมภีร์ระดับต่ำ"
 
 msgid "sect_task_title_sect_task_count_outer_supplies"
-msgstr "Inventory Outer Sect Supplies"
+msgstr "ตรวจนับพัสดุศิษย์สายนอก"
 
 msgid "sect_task_title_sect_task_maintain_irrigation_channels"
-msgstr "Maintain Spirit Field Irrigation Channels"
+msgstr "ดูแลรางน้ำไร่วิญญาณ"
 
 msgid "sect_task_title_sect_task_feed_spirit_beasts"
-msgstr "Feed Low-Tier Spirit Beasts"
+msgstr "ให้อาหารสัตว์วิญญาณระดับต่ำ"
 
 msgid "sect_task_title_sect_task_register_new_disciples"
-msgstr "Register New Disciples"
+msgstr "ลงทะเบียนศิษย์ใหม่"
 
 msgid "sect_task_title_sect_task_search_lost_tokens"
-msgstr "Search for Lost Tokens"
+msgstr "ค้นหาป้ายคำสั่งที่สูญหาย"
 
 msgid "sect_task_title_sect_task_patrol_restriction_barrier"
-msgstr "Patrol the Mountain Gate Restrictions"
+msgstr "ลาดตระเวนข้อจำกัดประตูภูเขา"
 
 msgid "sect_task_title_sect_task_guard_pill_hall"
-msgstr "Guard the Pill Hall"
+msgstr "เฝ้าห้องปรุงโอสถ"
 
 msgid "sect_task_title_sect_task_escort_message_jade"
-msgstr "Escort Message Jade Slips"
+msgstr "ส่งแผ่นหยกสื่อสาร"
 
 msgid "sect_task_title_sect_task_mediate_disciple_dispute"
-msgstr "Mediate a Dispute Between Disciples"
+msgstr "ไกล่เกลี่ยข้อพิพาทของศิษย์ร่วมสำนัก"
 
 msgid "sect_task_title_sect_task_inspect_market_order"
-msgstr "Inspect the Order of the Attached Bazaar"
+msgstr "ตรวจสอบระเบียบตลาดในสังกัด"
 
 msgid "sect_task_title_sect_task_search_missing_outer_disciple"
-msgstr "Search for Missing Outer Disciples"
+msgstr "ค้นหาศิษย์สายนอกที่หายสาบสูญ"
 
 msgid "sect_task_title_sect_task_repair_field_barrier"
-msgstr "Repair the Spirit Field Barrier"
+msgstr "ซ่อมค่ายกลคุ้มกันไร่วิญญาณ"
 
 msgid "sect_task_title_sect_task_assist_apprentice_trial"
-msgstr "Assist in an Apprentice Selection Trial"
+msgstr "ช่วยงานการทดสอบรับศิษย์"
 
 msgid "sect_task_title_sect_task_inspect_grand_array_nodes"
-msgstr "Inspect the Grand Protective Array Nodes"
+msgstr "ตรวจตราโหนดค่ายกลใหญ่พิทักษ์ภูเขา"
 
 msgid "sect_task_title_sect_task_guard_seclusion_cave"
-msgstr "Guard the Seclusion Cave Perimeter"
+msgstr "เฝ้ารอบนอกถ้ำปิดด่าน"
 
 msgid "sect_task_title_sect_task_track_infiltrator"
-msgstr "Track Down an Infiltrating Spy"
+msgstr "ตามล่าศัตรูที่แฝงเข้ามาในสำนัก"
 
 msgid "sect_task_title_sect_task_investigate_leyline_fluctuation"
-msgstr "Investigate Leyline Fluctuations"
+msgstr "ตรวจสอบความผันผวนของเส้นวิญญาณ"
 
 msgid "sect_task_title_sect_task_escort_secret_treasury"
-msgstr "Escort Secret Treasury Materials"
+msgstr "ส่งวัสดุสมบัติจากคลังลับ"
 
 msgid "sect_task_title_sect_task_suppress_earthfire"
-msgstr "Suppress an Earthfire Leak"
+msgstr "สะกดไฟใต้พิภพที่รั่วไหล"
 
 msgid "sect_task_title_sect_task_investigate_forbidden_art"
-msgstr "Investigate Hidden Forbidden Arts"
+msgstr "ตรวจสอบการซ่อนวิชาต้องห้าม"
 
 msgid "sect_task_title_sect_task_guard_forbidden_area"
-msgstr "Guard the Forbidden Area Entrance"
+msgstr "เฝ้าทางเข้าเขตต้องห้าม"
 
 msgid "sect_task_title_sect_task_oversee_grand_array_core"
-msgstr "Oversee the Grand Protective Array Core"
+msgstr "คุมแกนกลางค่ายกลใหญ่พิทักษ์สำนัก"
 
 msgid "sect_task_title_sect_task_review_treasury_irregularities"
-msgstr "Audit Treasury Allocations"
+msgstr "ตรวจสอบความผิดปกติของการจัดสรรคลังภายใน"
 
 msgid "sect_task_title_sect_task_secure_sect_ceremony"
-msgstr "Secure the Sect Ceremony"
+msgstr "ดูแลความปลอดภัยพิธีของสำนัก"
 
 msgid "sect_task_title_sect_task_trial_major_rule_case"
-msgstr "Try a Major Rule Violation Case"
+msgstr "พิจารณาคดีฝ่าฝืนกฎสำนักร้ายแรง"
 
 msgid "sect_task_title_sect_task_screen_core_promotion"
-msgstr "Review Core Disciple Promotion Trials"
+msgstr "ตรวจสอบการทดสอบเลื่อนขั้นศิษย์แกนกลาง"
 
 msgid "sect_task_title_sect_task_coordinate_border_defense"
-msgstr "Coordinate Border Defense"
+msgstr "ประสานการป้องกันชายแดน"
 
 msgid "sect_task_title_sect_task_investigate_internal_traitor"
-msgstr "Investigate a Suspected Internal Traitor"
+msgstr "สืบสวนผู้ทรยศภายในที่ต้องสงสัย"
 
 msgid "action_setformation_short_name"
-msgstr "Set Formation"
+msgstr "ตั้งค่ายกล"
 
 msgid "set_formation_action_name"
-msgstr "Set Formation"
+msgstr "วางค่ายกล"
 
 msgid "set_formation_description"
-msgstr "Set a formation in the current region. Requires an equipped formation disk and consumes spirit stones. Each region can have only one active formation at a time; a new formation replaces the existing one. The Spirit-Gathering Formation increases breathing cultivation gains and suits cultivation regions and sect headquarters. The Mountain-Guard Formation improves combat capability within the formation and suits sect headquarters and cultivation regions. The Healing Formation improves healing recovery and suits sect headquarters, cultivation regions, and cities. The Clarity Formation improves seclusion and breakthrough stability and suits cultivation regions and sect headquarters. The Vein-Seeking Formation increases mining gains and suits normal regions with mineral lodes. The Wood-Growth Formation increases gathering gains and suits normal regions with plants. The Beast-Driving Formation increases hunting gains and suits normal regions with animals."
+msgstr ""
+"วางค่ายกลหนึ่งชุดในพื้นที่ปัจจุบัน ต้องสวมแผ่นค่ายกลและใช้หินวิญญาณ "
+"แต่ละพื้นที่จะมีค่ายกลได้เพียงชุดเดียวในเวลาเดียวกัน "
+"ค่ายกลใหม่จะแทนที่ค่ายกลเดิมของพื้นที่นั้น "
+"ค่ายกลรวมปราณเพิ่มผลตอบแทนการฝึกลมหายใจ เหมาะกับพื้นที่บำเพ็ญและฐานสำนัก "
+"ค่ายกลพิทักษ์ภูเขาเพิ่มพลังต่อสู้ภายในค่ายกล "
+"เหมาะกับฐานสำนักและพื้นที่บำเพ็ญ ค่ายกลรักษาเพิ่มการฟื้นตัวจากบาดแผล "
+"เหมาะกับฐานสำนัก พื้นที่บำเพ็ญ และเมือง "
+"ค่ายกลจิตสงบเพิ่มความเสถียรของการปิดด่านและการทะลวงขั้น "
+"เหมาะกับพื้นที่บำเพ็ญและฐานสำนัก ค่ายกลค้นเส้นเพิ่มผลตอบแทนการขุดแร่ "
+"เหมาะกับพื้นที่ทั่วไปที่มีเส้นแร่ ค่ายกลพืชงอกงามเพิ่มผลตอบแทนการเก็บเกี่ยว "
+"เหมาะกับพื้นที่ทั่วไปที่มีพืช ค่ายกลขับไล่สัตว์เพิ่มผลตอบแทนการล่าสัตว์ "
+"เหมาะกับพื้นที่ทั่วไปที่มีสัตว์"
 
 msgid "set_formation_requirements"
-msgstr "Requires an equipped formation disk, a valid location for the selected formation, and enough spirit stones."
+msgstr ""
+"ต้องมีแผ่นค่ายกลที่สวมใส่อยู่ ตำแหน่งปัจจุบันต้องวางค่ายกลที่เลือกได้ "
+"และมีหินวิญญาณเพียงพอ"
 
 msgid "formation_spirit_gathering_name"
-msgstr "Spirit-Gathering Formation"
+msgstr "ค่ายกลรวมปราณ"
 
 msgid "formation_mountain_guard_name"
-msgstr "Mountain-Guard Formation"
+msgstr "ค่ายกลพิทักษ์ภูเขา"
 
 msgid "formation_healing_name"
-msgstr "Healing Formation"
+msgstr "ค่ายกลรักษา"
 
 msgid "formation_clarity_name"
-msgstr "Clarity Formation"
+msgstr "ค่ายกลจิตสงบ"
 
 msgid "formation_vein_seeking_name"
-msgstr "Vein-Seeking Formation"
+msgstr "ค่ายกลค้นเส้น"
 
 msgid "formation_wood_growth_name"
-msgstr "Wood-Growth Formation"
+msgstr "ค่ายกลพืชงอกงาม"
 
 msgid "formation_beast_driving_name"
-msgstr "Beast-Driving Formation"
+msgstr "ค่ายกลขับไล่สัตว์"
 
 msgid "Missing formation disk"
-msgstr "Missing formation disk"
+msgstr "ขาดแผ่นค่ายกล"
 
 msgid "Invalid formation type"
-msgstr "Invalid formation type"
+msgstr "ชนิดค่ายกลไม่ถูกต้อง"
 
 msgid "Current location cannot set formation"
-msgstr "Current location cannot set formation"
+msgstr "ไม่สามารถวางค่ายกลในตำแหน่งปัจจุบัน"
 
 msgid "Formation cannot be set in current region"
-msgstr "Formation cannot be set in current region"
+msgstr "ไม่สามารถวางค่ายกลนี้ในพื้นที่ปัจจุบัน"
 
 msgid "Not enough spirit stones"
-msgstr "Not enough spirit stones"
+msgstr "หินวิญญาณไม่เพียงพอ"
 
 msgid "Current region"
-msgstr "Current region"
+msgstr "พื้นที่ปัจจุบัน"
 
 msgid "{avatar} begins setting {formation} in {region}."
-msgstr "{avatar} begins setting {formation} in {region}."
+msgstr "{avatar} เริ่มวาง{formation}ใน{region}"
 
 msgid "{avatar} set {formation} in {region}."
-msgstr "{avatar} set {formation} in {region}."
+msgstr "{avatar} วาง{formation}ใน{region}แล้ว"
 
 msgid "{avatar} set {formation} in {region}; the original formation in this region was replaced."
-msgstr "{avatar} set {formation} in {region}; the original formation in this region was replaced."
+msgstr "{avatar} วาง{formation}ใน{region}แล้ว ค่ายกลเดิมในพื้นที่นี้ถูกแทนที่"
 
 msgid "action_inflictgu_short_name"
-msgstr "Inflict Gu"
+msgstr "ลงกู่"
 
 msgid "inflict_gu_action_name"
-msgstr "Inflict Gu"
+msgstr "ลงกู่"
 
 msgid "inflict_gu_description"
-msgstr "Inflict a Gu on the target. If successful, its effect is settled monthly."
+msgstr "ลงกู่กับเป้าหมาย หากสำเร็จจะสรุปผลทุกเดือน"
 
 msgid "inflict_gu_requirements"
-msgstr "Requires an equipped Gu tool."
+msgstr "ต้องมีเครื่องมือลงกู่ที่สวมใส่อยู่"
 
 msgid "gu_qianxin_name"
-msgstr "Heartlink Gu"
+msgstr "กู่ผูกใจ"
 
 msgid "gu_shixue_name"
-msgstr "Bloodgnaw Gu"
+msgstr "กู่กัดเลือด"
 
 msgid "gu_shiyuan_name"
-msgstr "Essence-Eroding Gu"
+msgstr "กู่กัดแก่น"
 
 msgid "gu_luanxin_name"
-msgstr "Mind-Disorder Gu"
+msgstr "กู่ปั่นจิต"
 
 msgid "Missing Gu tool"
-msgstr "Missing Gu tool"
+msgstr "ขาดเครื่องมือกู่"
 
 msgid "Invalid Gu type"
-msgstr "Invalid Gu type"
+msgstr "ชนิดกู่ไม่ถูกต้อง"
 
 msgid "Cannot inflict Gu on self"
-msgstr "Cannot inflict Gu on self"
+msgstr "ไม่สามารถลงกู่กับตัวเองได้"
 
 msgid "{caster} attempts to inflict {gu_name} on {target}."
-msgstr "{caster} attempts to inflict {gu_name} on {target}."
+msgstr "{caster} พยายามลง{gu_name}กับ{target}"
 
 msgid "{caster} successfully inflicted {gu_name} on {target}."
-msgstr "{caster} successfully inflicted {gu_name} on {target}."
+msgstr "{caster} ลง{gu_name}กับ{target}สำเร็จ"
 
 msgid "{caster} failed to inflict {gu_name} on {target}."
-msgstr "{caster} failed to inflict {gu_name} on {target}."
+msgstr "{caster} ลง{gu_name}กับ{target}ไม่สำเร็จ"
 
 msgid ""
 "{caster} failed to inflict {gu_name} on {target}; the attempt was detected."
-msgstr "{caster} failed to inflict {gu_name} on {target}; the attempt was detected."
+msgstr "{caster} ลง{gu_name}กับ{target}ไม่สำเร็จ และถูกจับได้"
 
 msgid "{target}'s {gu_name} took effect, losing {amount} HP."
-msgstr "{target}'s {gu_name} took effect, losing {amount} HP."
+msgstr "{gu_name} ของ{target}ออกฤทธิ์ เสีย HP {amount}"
 
 msgid ""
 "{target}'s {gu_name} took effect, losing {amount} cultivation experience."
-msgstr "{target}'s {gu_name} took effect, losing {amount} cultivation experience."
+msgstr "{gu_name} ของ{target}ออกฤทธิ์ เสียประสบการณ์บำเพ็ญ {amount}"
 
 # Grave POI action
 
 msgid "dig_grave_action_name"
-msgstr "Dig Grave"
+msgstr "ขุดหลุมศพ"
 
 msgid "dig_grave_description"
-msgstr "Attempt to dig up weapon or auxiliary relics from a known grave at the current location. It may fail or cause injury, and slightly reduces luck."
+msgstr ""
+"พยายามขุดอาวุธหรืออุปกรณ์เสริมจากหลุมศพที่รู้อยู่ ณ ตำแหน่งปัจจุบัน "
+"อาจล้มเหลวหรือบาดเจ็บ และทำให้โชควาสนาลดลงเล็กน้อย"
 
 msgid "dig_grave_requirements"
-msgstr "Requires standing at a known grave."
+msgstr "ต้องอยู่ที่หลุมศพที่รู้อยู่"
 
 msgid "Cannot resolve grave: {poi}"
-msgstr "Cannot resolve grave: {poi}"
+msgstr "ไม่สามารถระบุหลุมศพ: {poi}"
 
 msgid "Grave has expired"
-msgstr "Grave has expired"
+msgstr "หลุมศพสลายไปแล้ว"
 
 msgid "Grave is unknown"
-msgstr "Grave is unknown"
+msgstr "ยังไม่รู้จักหลุมศพนี้"
 
 msgid "Must be at the grave to dig"
-msgstr "Must be at the grave to dig"
+msgstr "ต้องอยู่ที่หลุมศพจึงจะขุดได้"
 
 msgid "{avatar} dug at {grave}, but found no usable relics."
-msgstr "{avatar} dug at {grave}, but found no usable relics."
+msgstr "{avatar} ขุดที่{grave} แต่ไม่พบของโบราณที่ใช้ได้"
 
 msgid "{avatar} disturbed {grave}, but the relic inside had already decayed."
-msgstr "{avatar} disturbed {grave}, but the relic inside had already decayed."
+msgstr "{avatar} รบกวน{grave} แต่ของโบราณข้างในเสื่อมสลายไปแล้ว"
 
 msgid "{avatar} failed to dig up useful relics from {grave}."
-msgstr "{avatar} failed to dig up useful relics from {grave}."
+msgstr "{avatar} ขุดของโบราณที่มีประโยชน์จาก{grave}ไม่สำเร็จ"
 
 msgid "{avatar} triggered lingering grave restrictions at {grave} and was injured for {damage} HP."
-msgstr "{avatar} triggered lingering grave restrictions at {grave} and was injured for {damage} HP."
+msgstr ""
+"{avatar} ไปถูกข้อจำกัดที่หลงเหลืออยู่ของ{grave} และได้รับบาดเจ็บ {damage} HP"
 
 msgid "{avatar} dug up {item} from {grave}."
-msgstr "{avatar} dug up {item} from {grave}."
+msgstr "{avatar} ขุด{item}ออกมาจาก{grave}"
 
 msgid "{avatar} dug up {item} from {grave}. {result}"
-msgstr "{avatar} dug up {item} from {grave}. {result}"
+msgstr "{avatar} ขุด{item}ออกมาจาก{grave} {result}"

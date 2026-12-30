@@ -14,47 +14,42 @@ msgstr ""
 
 msgid "ORTHODOXY_BUDDHISM_DESC"
 msgstr ""
-"Save all sentient beings, and improve cultivation realm through meditation "
-"and sudden enlightenment."
+"โปรดสัตว์ทั้งปวงให้พ้นทุกข์ ยกระดับขอบเขตผ่านการทำสมาธิและรู้แจ้งในบัดดล"
 
 # Buddhism
 msgid "ORTHODOXY_BUDDHISM_NAME"
-msgstr "Buddhism"
+msgstr "พุทธ"
 
 msgid "ORTHODOXY_CONFUCIANISM_DESC"
 msgstr ""
-"Educate the common people, cultivate the Noble Spirit (Haoran Qi), and the "
-"realm will increase accordingly."
+"สั่งสอนประชาชน หล่อเลี้ยงลมปราณธรรมอันไพศาล ขอบเขตจึงเพิ่มพูนตามไปด้วย"
 
 # Confucianism
 msgid "ORTHODOXY_CONFUCIANISM_NAME"
-msgstr "Confucianism"
+msgstr "ขงจื่อ"
 
 msgid "ORTHODOXY_DAO_DESC"
-msgstr ""
-"Conform to the Heavenly Dao, breathe in spiritual energy (Qi), and improve "
-"cultivation realm through practice."
+msgstr "คล้อยตามเต๋าสวรรค์ ฝึกลมหายใจรับปราณวิญญาณ ยกระดับขอบเขตผ่านการบำเพ็ญ"
 
 # Dao (Daoism)
 msgid "ORTHODOXY_DAO_NAME"
-msgstr "Dao"
+msgstr "เต๋า"
 
 msgid "ORTHODOXY_SANXIU_DESC"
-msgstr "Take Heaven and Earth as teacher, follow the Way of Nature."
+msgstr "ยึดฟ้าดินเป็นอาจารย์ ดำเนินตามวิถีธรรมชาติ"
 
 # Nature (Sanxiu)
 msgid "ORTHODOXY_SANXIU_NAME"
-msgstr "Nature"
+msgstr "ฟ้าดิน"
 
 msgid "ORTHODOXY_WU_DESC"
 msgstr ""
-"Entering the Dao through martial arts and Body Tempering. Although progress "
-"is slow, the foundation is solid, and breaking through bottlenecks comes as "
-"naturally as eating and drinking."
+"เข้าสู่เต๋าด้วยวิถีบู๊ หล่อหลอมกายาและกระดูก แม้ก้าวหน้าช้า แต่รากฐานมั่นคง "
+"ทะลวงคอขวดได้ดั่งดื่มน้ำกินข้าว"
 
 # Martial (Wu)
 msgid "ORTHODOXY_WU_NAME"
-msgstr "Martial"
+msgstr "บู๊"
 
 msgid "Orthodoxy [{name}]"
-msgstr "Orthodoxy [{name}]"
+msgstr "สายธรรม [{name}]"

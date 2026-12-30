@@ -13,32 +13,34 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "condition_has_spirit_animal"
-msgstr "When possessing a Spirit Animal"
+msgstr "เมื่อมีสัตว์วิญญาณประจำตัว"
 
 msgid "condition_level_ge_30"
-msgstr "When Level >= 30"
+msgstr "เมื่อเลเวลตั้งแต่ 30 ขึ้นไป"
 
 msgid "condition_realm_early"
-msgstr "At Qi Refinement or Foundation Establishment stage"
+msgstr "เมื่ออยู่ในขั้นกลั่นลมปราณหรือสร้างฐานราก"
 
 # Celestial Phenomenon
 msgid "condition_realm_high"
-msgstr "At Divinity Transformation stage or higher"
+msgstr "เมื่ออยู่ในขั้นแปรเทพขึ้นไป"
 
 msgid "condition_realm_late"
-msgstr "At Core Formation or Nascent Soul stage"
+msgstr "เมื่ออยู่ในขั้นก่อแก่นทองหรือกำเนิดทารกวิญญาณ"
 
 msgid "condition_realm_low"
-msgstr "Below Divinity Transformation stage"
+msgstr "เมื่อต่ำกว่าขั้นแปรเทพ"
 
 # Personas
 msgid "condition_unarmed"
-msgstr "When unarmed"
+msgstr "เมื่อไม่ได้ถืออาวุธ"
 
 # Weapons
 msgid "effect_god_slaying_spear_desc"
-msgstr "Increases Battle Strength based on Spear Proficiency"
+msgstr "เพิ่มพลังต่อสู้ตามพรสวรรค์ด้านหอก"
 
 # Auxiliary
 msgid "effect_ten_thousand_souls_banner_desc"
-msgstr "Devour city mortals to gather souls; grants tiered Battle Strength up to +8"
+msgstr ""
+"กลืนกินปุถุชนในเมืองเพื่อรวบรวมวิญญาณ เพิ่มพลังต่อสู้เป็นขั้นตามจำนวนวิญญาณ "
+"สูงสุด +8"

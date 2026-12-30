@@ -16,203 +16,203 @@ msgid ""
 "(Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style}, "
 "Headquarters: {hq_name}){effect}"
 msgstr ""
-"(Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style}, "
-"Headquarters: {hq_name}){effect}"
+"(สายธรรม: {orthodoxy}, ฝ่าย: {alignment}, รูปแบบ: {style}, ที่มั่น: "
+"{hq_name}){effect}"
 
 # Scene Setting
 msgid ""
 "Event Type: Mysterious Auction\n"
 "Scene Setting: The auction takes place in a mysterious space, hosted by a mysterious figure with an unfathomable aura."
 msgstr ""
-"Event Type: Mysterious Auction\n"
-"Scene Setting: The auction takes place in a mysterious space, hosted by a mysterious figure with an unfathomable aura."
+"ประเภทเหตุการณ์: การประมูลลึกลับ\n"
+"ฉากเหตุการณ์: การประมูลเกิดขึ้นในสถานที่ลึกลับ จัดขึ้นโดยบุคคลลึกลับที่มีกลิ่นอายลึกซึ้งหยั่งถึงไม่ได้"
 
 msgid "SECT_10_STYLE"
 msgstr ""
-"Calculating beneath elegance, preferring to control situations with words "
-"and melody, killing without smoke and fire."
+"งามสง่าวรรณศิลป์แต่แฝงการคำนวณ ชอบใช้ถ้อยคำและท่วงทำนองดนตรีควบคุมสถานการณ์ "
+"การเข่นฆ่าไม่เปื้อนไอควันไฟ"
 
 msgid "SECT_11_STYLE"
 msgstr ""
-"Rigorous and meticulous, pursuing technical perfection, skilled in counter-"
-"attacking with formations, advancing step by step."
+"เคร่งครัดละเอียดถี่ถ้วน มุ่งสู่ความเป็นเลิศทางวิชาการ "
+"ในการต่อสู้ถนัดใช้ค่ายกลฝ่ายรับเพื่อสยบศัตรู รุกคืบทีละก้าวอย่างมั่นคง"
 
 msgid "SECT_12_RANK_ELDER"
-msgstr "Pavilion Elder"
+msgstr "ผู้อาวุโสหอ"
 
 msgid "SECT_12_RANK_INNER"
-msgstr "Commander"
+msgstr "ผู้บัญชาการ"
 
 msgid "SECT_12_RANK_OUTER"
-msgstr "Night Watchman"
+msgstr "ยามราตรี"
 
 msgid "SECT_12_RANK_PATRIARCH"
-msgstr "City Lord"
+msgstr "เจ้าเมือง"
 
 msgid "SECT_12_STYLE"
 msgstr ""
-"Resilient and tenacious, striving in adversity, open and aboveboard but far-"
-"sighted, extremely protective of their own."
+"อดทนไม่ท้อถอย มุ่งมั่นในยามวิกฤต กระทำการโจ่งแจ้งตรงไปตรงมาแต่ก็คิดการณ์ไกล "
+"ปกป้องพวกพ้องของตนอย่างสุดขีด"
 
 msgid "SECT_13_STYLE"
 msgstr ""
-"Adhering to principles, stressing justice, leading in exorcising demons, "
-"rather break than bend."
+"ยึดมั่นในหลักการ ให้ความสำคัญกับคุณธรรม ปราบมารพิทักษ์ธรรมเป็นผู้นำ "
+"ยอมหักไม่ยอมงอ"
 
 msgid "SECT_14_STYLE"
 msgstr ""
-"Might makes right, doing as one pleases, worshipping absolute power and "
-"slaughter, viewing all beings as food."
+"ผู้แข็งแกร่งเป็นใหญ่ กระทำตามใจปรารถนา เคารพบูชาพลังเด็ดขาดและการเข่นฆ่า "
+"มองสรรพชีวิตเป็นอาหารเลือดเนื้อ"
 
 msgid "SECT_1_STYLE"
 msgstr ""
-"Clear-minded and self-disciplined, actions matching words. Valuing both "
-"sword and heart, emphasizing understanding one's true nature."
+"จิตใจใสกระจ่าง รู้จักข่มใจ ประพฤติปฏิบัติสอดคล้องกับถ้อยคำ "
+"ให้ความสำคัญทั้งกระบี่และจิตใจ ยึดถือการรู้แจ้งเห็นธรรมชาติแท้ของตน"
 
 msgid "SECT_2_RANK_ELDER"
-msgstr "Grand Elder"
+msgstr "ผู้อาวุโสสูงสุด"
 
 msgid "SECT_2_RANK_INNER"
-msgstr "Beast Tamer"
+msgstr "นักฝึกสัตว์"
 
 msgid "SECT_2_RANK_OUTER"
-msgstr "Retainer"
+msgstr "ผู้ติดตาม"
 
 msgid "SECT_2_RANK_PATRIARCH"
-msgstr "Valley Master"
+msgstr "เจ้าธาร"
 
 msgid "SECT_2_STYLE"
 msgstr ""
-"Direct in speech, valuing strength and bloodlines, worshipping hunting and "
-"combat."
+"พูดจาตรงไปตรงมา ให้ความสำคัญกับพละกำลังและเลือดเนื้อ "
+"เคารพบูชาการล่าสัตว์และการต่อสู้"
 
 msgid "SECT_3_RANK_ELDER"
-msgstr "Mirror Holder"
+msgstr "ผู้ถือกระจก"
 
 msgid "SECT_3_RANK_INNER"
-msgstr "Successor"
+msgstr "ผู้สืบทอด"
 
 msgid "SECT_3_RANK_OUTER"
-msgstr "Mirror Attendant"
+msgstr "ผู้ปรนนิบัติกระจก"
 
 msgid "SECT_3_RANK_PATRIARCH"
-msgstr "Mirror Master"
+msgstr "เจ้ากระจก"
 
 msgid "SECT_3_STYLE"
 msgstr ""
-"Calm and tactful, preferring softness to overcome hardness, skilled in "
-"borrowing force and counter-control."
+"จัดการเรื่องราวอย่างเย็นสงบและกลมกลืน ชอบเอาความอ่อนโยนเอาชนะความแข็งกร้าว "
+"ถนัดการยืมพลังและการโต้กลับ"
 
 msgid "SECT_4_RANK_ELDER"
-msgstr "Judge"
+msgstr "ตุลาการ"
 
 msgid "SECT_4_RANK_INNER"
-msgstr "Impermanence"
+msgstr "อนิจจัง"
 
 msgid "SECT_4_RANK_OUTER"
-msgstr "Ghost Soldier"
+msgstr "ทหารผี"
 
 msgid "SECT_4_RANK_PATRIARCH"
-msgstr "Hall Master"
+msgstr "เจ้าตำหนัก"
 
 msgid "SECT_4_STYLE"
 msgstr ""
-"Cold and emotionless in speech, revering karma but fearless in slaughter, "
-"favoring efficiency and results."
+"วาจาเย็นชาและรุนแรง ไร้ความรู้สึก เคารพในกฎแห่งกรรมแต่ไม่เกรงกลัวการเข่นฆ่า "
+"โน้มเอียงไปทางประสิทธิภาพและผลลัพธ์"
 
 msgid "SECT_5_RANK_ELDER"
-msgstr "Punishment Officer"
+msgstr "ผู้คุมการลงทัณฑ์"
 
 msgid "SECT_5_RANK_INNER"
-msgstr "Shadow Assassin"
+msgstr "เงาสังหาร"
 
 msgid "SECT_5_RANK_OUTER"
-msgstr "Scout"
+msgstr "สายลับ"
 
 msgid "SECT_5_RANK_PATRIARCH"
-msgstr "Tower Lord"
+msgstr "เจ้าหอ"
 
 msgid "SECT_5_STYLE"
 msgstr ""
-"Facing desires and costs directly, fearless of darkness, excelling in "
-"offensive warfare."
+"เผชิญหน้ากับตัณหาและราคาที่ต้องจ่ายโดยตรง ไม่เกรงกลัวความมืด "
+"โดดเด่นในการรุกราน"
 
 msgid "SECT_6_RANK_ELDER"
-msgstr "Protector"
+msgstr "ผู้พิทักษ์ธรรม"
 
 msgid "SECT_6_RANK_INNER"
-msgstr "Charming Immortal"
+msgstr "เซียนเย้ายวน"
 
 msgid "SECT_6_RANK_OUTER"
-msgstr "Attendant Boy"
+msgstr "เด็กปรนนิบัติ"
 
 msgid "SECT_6_RANK_PATRIARCH"
-msgstr "Palace Master"
+msgstr "เจ้าวัง"
 
 msgid "SECT_6_STYLE"
 msgstr ""
-"Tactful in speech, skilled in manipulating desires and situations, "
-"overcoming hardness with softness."
+"วาจาอ่อนหวานไพเราะ ถนัดงัดข้อกับความปรารถนาของผู้คนและสถานการณ์ "
+"เอาความอ่อนโยนควบคุมความแข็งกร้าว"
 
 msgid "SECT_7_RANK_ELDER"
-msgstr "Chief Monk"
+msgstr "หัวหน้าพระ"
 
 msgid "SECT_7_RANK_INNER"
-msgstr "Walker"
+msgstr "นักปฏิบัติ"
 
 msgid "SECT_7_RANK_OUTER"
-msgstr "Layman"
+msgstr "อุบาสก"
 
 msgid "SECT_7_RANK_PATRIARCH"
-msgstr "Abbot"
+msgstr "เจ้าอาวาส"
 
 msgid "SECT_7_STYLE"
 msgstr ""
-"Solemn and steady, focusing on soothing souls and suppressing evil, few "
-"words but decisive."
+"เคร่งขรึมมั่นคง ให้ความสำคัญกับการปลอบประโลมวิญญาณและปราบปรามความชั่ว "
+"พูดน้อยแต่เด็ดขาด"
 
 msgid "SECT_8_RANK_ELDER"
-msgstr "Protector"
+msgstr "ผู้พิทักษ์ธรรม"
 
 msgid "SECT_8_RANK_INNER"
-msgstr "Shadow Guard"
+msgstr "องครักษ์เงา"
 
 msgid "SECT_8_RANK_OUTER"
-msgstr "Scout"
+msgstr "สายลับ"
 
 msgid "SECT_8_RANK_PATRIARCH"
-msgstr "Sect Master"
+msgstr "เจ้าประตู"
 
 msgid "SECT_8_STYLE"
 msgstr ""
-"Secretive and decisive, valuing results over reputation, skilled in stealth "
-"and surprise attacks."
+"กระทำการอย่างลับๆ และเด็ดขาด ให้ความสำคัญกับผลลัพธ์มากกว่าชื่อเสียงจอมปลอม "
+"ถนัดการซ่อนพรางและการจู่โจมโดยไม่ทันตั้งตัว"
 
 msgid "SECT_9_RANK_ELDER"
-msgstr "Grand Elder"
+msgstr "ผู้อาวุโสสูงสุด"
 
 msgid "SECT_9_RANK_INNER"
-msgstr "Deacon"
+msgstr "ผู้ดูแลกิจการ"
 
 msgid "SECT_9_RANK_OUTER"
-msgstr "Apprentice"
+msgstr "ผู้ฝึกหัด"
 
 msgid "SECT_9_RANK_PATRIARCH"
-msgstr "City Lord"
+msgstr "เจ้าเมือง"
 
 msgid "SECT_9_STYLE"
 msgstr ""
-"Pragmatic and shrewd, valuing trade and reputation, upholding rules and "
-"order."
+"เน้นการปฏิบัติและเฉียบแหลม ให้ความสำคัญกับการค้าและชื่อเสียง "
+"ยึดถือกฎเกณฑ์และระเบียบ"
 
 msgid "elder"
-msgstr "Elder"
+msgstr "ผู้อาวุโส"
 
 msgid "inner_disciple"
-msgstr "Inner Disciple"
+msgstr "ศิษย์สายใน"
 
 msgid "outer_disciple"
-msgstr "Outer Disciple"
+msgstr "ศิษย์สายนอก"
 
 msgid "World lore and history"
-msgstr "World lore and history"
+msgstr "โลกทัศน์และประวัติศาสตร์"

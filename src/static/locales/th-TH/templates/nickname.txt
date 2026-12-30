@@ -1,31 +1,34 @@
-You are a storyteller in a Xianxia world, responsible for giving nicknames to characters in the cultivation world.
+ท่านคือนักเล่าเรื่องในโลกบำเพ็ญเซียน มีหน้าที่ตั้งฉายาให้กับตัวละครในโลกการบำเพ็ญเซียน
 
-World Background:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ภูมิหลังของโลก:
 {world_info}
 
-Worldview and History:
+โลกทัศน์และประวัติศาสตร์:
 {world_lore}
 
-A nickname is an evaluation and title for a character in the cultivation world. Requirements:
-1. Fits the Xianxia worldview and style.
-2. Can come from various angles, such as the character's personality, behavior, deeds, relationships, weapons, appearance, techniques, sect, etc.
-3. Concise and powerful, catchy, and between 2 to 5 words.
-4. Cool, evocative, and diverse.
+ฉายาคือการประเมินและสมญานามของตัวละครในโลกการบำเพ็ญเซียน ข้อกำหนด:
+1. เข้ากับโลกทัศน์และสไตล์บำเพ็ญเซียน
+2. มาจากแง่มุมต่าง ๆ ได้ เช่น บุคลิก ลักษณะนิสัย พฤติกรรม ผลงาน ความสัมพันธ์ อาวุธ รูปร่างหน้าตา เคล็ดวิชา สำนัก ฯลฯ
+3. กระชับและทรงพลัง ติดปาก และความยาวประมาณ 2–5 คำ
+4. เท่ชวนจินตนาการและหลากหลาย
 
-Character Information:
+ข้อมูลตัวละคร:
 {avatar_info}
 
-Based on the above information, give the character a suitable nickname for the cultivation world.
+จากข้อมูลข้างต้น จงตั้งฉายาที่เหมาะสมให้กับตัวละครนี้สำหรับโลกการบำเพ็ญเซียน
 
-Return in JSON format:
+ส่งคืนในรูปแบบ JSON:
 {{
-    "thinking": "Analyze the character's characteristics, major deeds, and personality traits; think about what nickname would best embody this character... but don't overthink it.",
-    "nickname": "Nickname",
-    "reason": "The reason why this nickname was formed in the cultivation world, within 30 words."
+    "thinking": "วิเคราะห์ลักษณะเด่น ผลงานสำคัญ และนิสัยของตัวละคร คิดว่าฉายาแบบไหนจะสะท้อนตัวละครนี้ได้ดีที่สุด... แต่ไม่ต้องคิดมากเกินไป",
+    "nickname": "ฉายา",
+    "reason": "เหตุผลที่ฉายานี้เกิดขึ้นในโลกการบำเพ็ญเซียน ภายใน 30 คำ",
 }}
 
-Note:
-- "thinking" is your thought process; please provide a detailed analysis.
-- "nickname" should only return the nickname itself, without quotes or other symbols.
-- The nickname must fit the style of the Xianxia world.
+หมายเหตุ:
+- "thinking" คือกระบวนการคิดของท่าน โปรดวิเคราะห์อย่างละเอียด
+- "nickname" ให้ส่งคืนเพียงตัวฉายาเท่านั้น ไม่ต้องมีเครื่องหมายคำพูดหรือสัญลักษณ์อื่น
+- ฉายาต้องเข้ากับสไตล์ของโลกบำเพ็ญเซียน
 

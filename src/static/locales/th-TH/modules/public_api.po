@@ -1,82 +1,84 @@
+#
 msgid ""
 msgstr ""
 "Language: en-US\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "World not initialized"
-msgstr "World not initialized"
+msgstr "โลกยังไม่ถูกเริ่มต้น"
 
 msgid "Avatar not found"
-msgstr "Avatar not found"
+msgstr "ไม่พบตัวละคร"
 
 msgid "Objective set"
-msgstr "Objective set"
+msgstr "ตั้งเป้าหมายแล้ว"
 
 msgid "Objective cleared"
-msgstr "Objective cleared"
+msgstr "ล้างเป้าหมายแล้ว"
 
 msgid "No user objective to clear"
-msgstr "No user objective to clear"
+msgstr "ไม่มีเป้าหมายของผู้ใช้ที่ต้องล้าง"
 
 msgid "Invalid pic_id for avatar gender"
-msgstr "Invalid pic_id for avatar gender"
+msgstr "pic_id ไม่ถูกต้องสำหรับเพศของตัวละคร"
 
 msgid "Avatar portrait updated"
-msgstr "Avatar portrait updated"
+msgstr "อัปเดตภาพประจำตัวของตัวละครแล้ว"
 
 msgid "Avatar deleted"
-msgstr "Avatar deleted"
+msgstr "ลบตัวละครแล้ว"
 
 msgid "Finish the active roleplay before deleting this avatar"
-msgstr "Finish the active roleplay before deleting this avatar"
+msgstr "โปรดจบการสวมบทบาทที่กำลังดำเนินอยู่ก่อนลบตัวละครนี้"
 
 msgid "Avatar adjustment applied"
-msgstr "Avatar adjustment applied"
+msgstr "ใช้การปรับแก้ตัวละครแล้ว"
 
 msgid "Invalid pic_id for selected gender"
-msgstr "Invalid pic_id for selected gender"
+msgstr "pic_id ไม่ถูกต้องสำหรับเพศที่เลือก"
 
 msgid "Created avatar {avatar_name}"
-msgstr "Created avatar {avatar_name}"
+msgstr "สร้างตัวละคร {avatar_name} แล้ว"
 
 msgid "Age {age} exceeds the maximum {max_age} for {realm}"
-msgstr "Age {age} exceeds the maximum {max_age} for {realm}"
+msgstr ""
+"{realm} มีอายุสูงสุด {max_age} จึงไม่สามารถสร้างตัวละครอายุ {age} ปีได้"
 
 msgid "Phenomenon not found"
-msgstr "Phenomenon not found"
+msgstr "ไม่พบปรากฏการณ์ฟ้าดิน"
 
 msgid "Phenomenon set to {phenomenon_name}"
-msgstr "Phenomenon set to {phenomenon_name}"
+msgstr "ตั้งปรากฏการณ์ฟ้าดินเป็น {phenomenon_name} แล้ว"
 
 msgid "Invalid filename"
-msgstr "Invalid filename"
+msgstr "ชื่อไฟล์ไม่ถูกต้อง"
 
 msgid "Game not initialized"
-msgstr "Game not initialized"
+msgstr "เกมยังไม่ถูกเริ่มต้น"
 
 msgid "Invalid save name"
-msgstr "Invalid save name"
+msgstr "ชื่อบันทึกเกมไม่ถูกต้อง"
 
 msgid "Save failed"
-msgstr "Save failed"
+msgstr "บันทึกเกมล้มเหลว"
 
 msgid "Save deleted"
-msgstr "Save deleted"
+msgstr "ลบไฟล์บันทึกเกมแล้ว"
 
 msgid "File not found"
-msgstr "File not found"
+msgstr "ไม่พบไฟล์"
 
 msgid "Game loaded"
-msgstr "Game loaded"
+msgstr "โหลดเกมแล้ว"
 
 msgid "Load failed: {error}"
-msgstr "Load failed: {error}"
+msgstr "โหลดเกมล้มเหลว: {error}"
 
 msgid "Game reset to idle"
-msgstr "Game reset to idle"
+msgstr "รีเซ็ตเกมกลับสู่สถานะว่างแล้ว"
 
 msgid "Game paused"
-msgstr "Game paused"
+msgstr "พักเกมแล้ว"
 
 msgid "Game resumed"
-msgstr "Game resumed"
+msgstr "เล่นเกมต่อแล้ว"

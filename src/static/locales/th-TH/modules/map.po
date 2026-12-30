@@ -14,89 +14,87 @@ msgstr ""
 
 # Map & Region & Others (New)
 msgid "Cultivate Region (can respire to increase cultivation)"
-msgstr "Cultivate Region (can respire to increase cultivation)"
+msgstr "พื้นที่บำเพ็ญ (สามารถฝึกลมหายใจเพื่อเพิ่มการบำเพ็ญได้)"
 
 msgid ""
 "Cultivate Region: {name} ({essence_type} Essence: {essence_density}) - "
 "{desc}"
 msgstr ""
-"Cultivate Region: {name} ({essence_type} Essence: {essence_density}) - "
-"{desc}"
+"พื้นที่บำเพ็ญ: {name} (ปราณ{essence_type}: {essence_density}) - {desc}"
 
 msgid "No special resources"
-msgstr "No special resources"
+msgstr "ไม่มีทรัพยากรพิเศษ"
 
 msgid "Normal Region (can hunt, gather, mine)"
-msgstr "Normal Region (can hunt, gather, mine)"
+msgstr "พื้นที่ปกติ (ล่าสัตว์ เก็บเกี่ยว และขุดแร่ได้)"
 
 msgid "Normal Region: {name} - {desc} | Resource Distribution: {species_info}"
-msgstr ""
-"Normal Region: {name} - {desc} | Resource Distribution: {species_info}"
+msgstr "พื้นที่ปกติ: {name} - {desc} | การกระจายทรัพยากร: {species_info}"
 
 msgid "Sect Headquarters (sect disciples heal faster here)"
-msgstr "Sect Headquarters (sect disciples heal faster here)"
+msgstr "ที่ตั้งสำนัก (ศิษย์สำนักฟื้นตัวเร็วกว่าเมื่ออยู่ที่นี่)"
 
 msgid "Sell: "
-msgstr "Sell: "
+msgstr "ขาย: "
 
 msgid "emotion_angry"
-msgstr "Angry"
+msgstr "โกรธ"
 
 msgid "emotion_anticipating"
-msgstr "Anticipating"
+msgstr "คาดหวัง"
 
 msgid "emotion_calm"
-msgstr "Calm"
+msgstr "สงบ"
 
 msgid "emotion_confused"
-msgstr "Confused"
+msgstr "สงสัย"
 
 msgid "emotion_disgusted"
-msgstr "Disgusted"
+msgstr "รังเกียจ"
 
 msgid "emotion_fearful"
-msgstr "Fearful"
+msgstr "กลัว"
 
 msgid "emotion_happy"
-msgstr "Happy"
+msgstr "ดีใจ"
 
 msgid "emotion_sad"
-msgstr "Sad"
+msgstr "เศร้า"
 
 msgid "emotion_surprised"
-msgstr "Surprised"
+msgstr "ประหลาดใจ"
 
 msgid "emotion_tired"
-msgstr "Tired"
+msgstr "เหนื่อยล้า"
 
 msgid "misfortune_dynamic_story_prompt"
 msgstr ""
-"The character's current realm is {realm}. They were just at {location} performing the action: [{action_desc}]. The final result is: [{result}].\n"
-"Task: Based on the character's realm, background, and the [action they were performing], please automatically deduce a reasonable, coherent, and creative reason for the misfortune as a bridge to explain why this action led to this result. Describe rich environmental details and the character's psychological activities. Keep the word count between 100-200 words."
+"ตัวละครอยู่ในขอบเขต {realm} ในขณะนี้ เมื่อสักครู่นี้อยู่ที่ {location} กำลังทำการกระทำ: [{action_desc}] ผลลัพธ์สุดท้ายคือ: [{result}]\n"
+"ภารกิจ: จากขอบเขต ภูมิหลัง และ [การกระทำที่กำลังทำอยู่] ของตัวละคร โปรดอนุมานหาเหตุของเคราะห์ร้ายที่สมเหตุสมผล ต่อเนื่อง และเต็มไปด้วยจินตนาการขึ้นมาเป็นสะพานเชื่อม เพื่ออธิบายว่าทำไมการกระทำนี้จึงนำไปสู่ผลลัพธ์นี้ บรรยายรายละเอียดสภาพแวดล้อมและความคิดในใจของตัวละครอย่างเต็มที่ รักษาจำนวนคำไว้ระหว่าง 100-200 คำ"
 
 msgid "{names} ({price} Spirit Stones)"
-msgstr "{names} ({price} Spirit Stones)"
+msgstr "{names} ({price} หินวิญญาณ)"
 
 msgid "{value} Spirit Stones"
-msgstr "{value} Spirit Stones"
+msgstr "{value} หินวิญญาณ"
 
 msgid "MAP_PRESET_CLASSIC_NAME"
-msgstr "Central Nine Provinces"
+msgstr "แผ่นดินกลางเก้ามณฑล"
 
 msgid "MAP_PRESET_CLASSIC_DESC"
-msgstr "A balanced landscape suited for the default experience."
+msgstr "ภูมิประเทศสมดุล เหมาะกับประสบการณ์เริ่มต้น"
 
 msgid "MAP_PRESET_ISLAND_SEAS_NAME"
-msgstr "Azure Isles"
+msgstr "หมู่เกาะทะเลคราม"
 
 msgid "MAP_PRESET_ISLAND_SEAS_DESC"
-msgstr "Open seas divide the isles, giving the world a broader sense of space."
+msgstr "ทะเลกว้างแบ่งแยกหมู่เกาะ ทำให้โลกดูมีพื้นที่กว้างขวางขึ้น"
 
 msgid "MAP_PRESET_MOUNTAIN_FRONTIER_NAME"
-msgstr "Ten Thousand Mountains"
+msgstr "ชายแดนหมื่นภูเขา"
 
 msgid "MAP_PRESET_MOUNTAIN_FRONTIER_DESC"
-msgstr "Dense mountain ranges make caves and sect grounds feel more perilous."
+msgstr "เทือกเขาหนาแน่นทำให้ถ้ำบำเพ็ญและที่ตั้งสำนักดูสูงชันอันตรายยิ่งขึ้น"
 
 msgid "MAP_PRESET_SIZE_MEDIUM"
-msgstr "Medium"
+msgstr "กลาง"

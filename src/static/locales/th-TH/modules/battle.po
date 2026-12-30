@@ -14,64 +14,63 @@ msgstr ""
 
 msgid ""
 "(Alignment: {alignment}, Style: {style}, Headquarters: {hq_name}){effect}"
-msgstr ""
-"(Alignment: {alignment}, Style: {style}, Headquarters: {hq_name}){effect}"
+msgstr "(ฝ่าย: {alignment}, แนวทาง: {style}, ที่ตั้งสำนัก: {hq_name}){effect}"
 
 msgid "(Unknown technique)"
-msgstr "(Unknown technique)"
+msgstr "(เคล็ดวิชาที่ไม่รู้จัก)"
 
 msgid "Current World Phenomenon"
-msgstr "Current World Phenomenon"
+msgstr "ปรากฏการณ์ฟ้าดินปัจจุบัน"
 
 msgid "Drops: {materials}"
-msgstr "Drops: {materials}"
+msgstr "ของที่ดรอป: {materials}"
 
 msgid "History"
-msgstr "History"
+msgstr "ประวัติศาสตร์"
 
 msgid "Unknown character"
-msgstr "Unknown character"
+msgstr "ตัวละครที่ไม่รู้จัก"
 
 msgid "When alignment is {align}"
-msgstr "When alignment is {align}"
+msgstr "เมื่อฝ่ายเป็น {align}"
 
 msgid "When using {weapon_type}"
-msgstr "When using {weapon_type}"
+msgstr "เมื่อใช้ {weapon_type}"
 
 msgid "Wilderness"
-msgstr "Wilderness"
+msgstr "ถิ่นทุรกันดาร"
 
 msgid "[{name}] ({realm})"
 msgstr "[{name}] ({realm})"
 
 # Additional (New)
 msgid "action_thinking"
-msgstr "Thinking"
+msgstr "กำลังคิด"
 
 msgid "battle"
-msgstr "Battle"
+msgstr "ตายในสงคราม"
 
 msgid "date_format_year_month"
-msgstr "Year {year} Month {month}"
+msgstr "ปี {year} เดือน {month}"
 
 # Battle - action descriptions
 msgid "defeated"
-msgstr "defeated"
+msgstr "เอาชนะ"
 
 msgid "old_age"
-msgstr "Old Age"
+msgstr "ตายด้วยอายุขัย"
 
 msgid "phenomenon_format"
 msgstr "{name}: {desc}"
 
 msgid "sect_headquarters_desc_format"
-msgstr "({sect_name} HQ)"
+msgstr "({sect_name} ที่ตั้งสำนัก)"
 
 msgid "serious_injury"
-msgstr "Serious Injury"
+msgstr "บาดเจ็บสาหัส"
 
 msgid "son"
-msgstr "son"
+msgstr "ลูกชาย"
 
 msgid "{alignment}: {description}"
 msgstr "{alignment}: {description}"
@@ -95,7 +94,7 @@ msgid "{name} ({type}·{realm}, {desc}){effect}"
 msgstr "{name} ({type}·{realm}, {desc}){effect}"
 
 msgid "{name} has ascended to a cultivator."
-msgstr "{name} has ascended to a cultivator."
+msgstr "{name} ได้เลื่อนขึ้นเป็นผู้บำเพ็ญแล้ว"
 
 msgid "{name}: {desc}"
 msgstr "{name}: {desc}"
@@ -104,25 +103,25 @@ msgid "{name}: {desc} ({realm})"
 msgstr "{name}: {desc} ({realm})"
 
 msgid "{p1} and {p2} gave birth to a {gender} named {child}."
-msgstr "{p1} and {p2} gave birth to a {gender} named {child}."
+msgstr "{p1} และ {p2} ให้กำเนิด{gender}ชื่อ {child}"
 
 msgid "{realm} {stage} (Level {level}) {status}"
-msgstr "{realm} {stage} (Level {level}) {status}"
+msgstr "{realm} {stage} (ระดับ {level}) {status}"
 
 msgid "{realm} {stage} (Level {level}). At bottleneck: {status}"
-msgstr "{realm} {stage} (Level {level}). At bottleneck: {status}"
+msgstr "{realm} {stage} (ระดับ {level}) อยู่ในช่วงคอขวด: {status}"
 
 # Battle messages
 msgid ""
 "{winner} defeated {loser}, dealing {damage} damage. {loser} was fatally "
 "wounded and perished."
 msgstr ""
-"{winner} defeated {loser}, dealing {damage} damage. {loser} was fatally "
-"wounded and perished."
+"{winner} เอาชนะ {loser} สร้างความเสียหาย {damage} หน่วย {loser} "
+"ได้รับบาดเจ็บสาหัสจนสิ้นชีวิตในที่เกิดเหตุ"
 
 msgid ""
 "{winner} defeated {loser}. {loser} took {loser_dmg} damage, {winner} also "
 "took {winner_dmg} damage."
 msgstr ""
-"{winner} defeated {loser}. {loser} took {loser_dmg} damage, {winner} also "
-"took {winner_dmg} damage."
+"{winner} เอาชนะ {loser} {loser} ได้รับความเสียหาย {loser_dmg} หน่วย และ "
+"{winner} ก็ได้รับความเสียหาย {winner_dmg} หน่วยเช่นกัน"

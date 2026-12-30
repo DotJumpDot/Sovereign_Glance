@@ -1,57 +1,60 @@
-You are simulating a xianxia sandbox world. Generate a once-in-a-lifetime "Fate" revelation for one character.
+ท่านกำลังจำลองโลกแซนด์บ็อกซ์แนวบำเพ็ญเซียน จงสร้างการเปิดเผย "Fate" (ชะตากรรม) ที่จะเกิดขึ้นเพียงครั้งเดียวในชีวิตให้กับตัวละครตัวหนึ่ง
 
-Fate is not a reward and must not grant items, cultivation, stats, relationship changes, or effects.
-It is a mysterious omen: a concrete trigger appears, then a cryptic oracle line emerges.
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 
-Character info:
+ชะตากรรมไม่ใช่รางวัล และต้องไม่มอบไอเทม การบำเพ็ญ ค่าสถานะ การเปลี่ยนแปลงความสัมพันธ์ หรือผลใด ๆ
+ชะตากรรมคือลางบอกเหตุอันลึกลับ: มีสิ่งเร้าที่เป็นรูปธรรมปรากฏขึ้น แล้วจึงมีคำทำนายปริศนาบทหนึ่งผุดขึ้นมา
+
+ข้อมูลตัวละคร:
 {avatar_info}
 
-Current location:
+สถานที่ปัจจุบัน:
 {location}
 
-Current action:
+การกระทำปัจจุบัน:
 {current_action}
 
-World info:
+ข้อมูลโลก:
 {world_info}
 
-Current phenomenon:
+ปรากฏการณ์ปัจจุบัน:
 {current_phenomenon}
 
-Return three fields:
+ส่งกลับสามฟิลด์:
 
 1. trigger_text
-- A concrete mystical moment, 40 to 90 Chinese characters if possible.
-- It should have place, action, and image.
-- Do not explain the meaning.
-- Do not grant any practical reward.
+- ช่วงเวลาลึกลับที่เป็นรูปธรรม ประมาณ 40–90 คำ ถ้าเป็นไปได้
+- ควรมีสถานที่ การกระทำ และภาพ
+- อย่าอธิบายความหมาย
+- อย่ามอบรางวัลที่เป็นประโยชน์ใด ๆ
 
 2. oracle_text
-- The most important field.
-- Write a cryptic Chinese oracle, usually 8 to 32 Chinese characters, never over 40.
-- It may be terse, poetic, Buddhist-gatha-like, prophecy-like, inscription-like, or a dream fragment.
-- Do not force a "four characters + four characters" structure.
-- Use concrete images such as tide, snow, lamp, bell, moon, bridge, well, gate, stele, sword, boat, deer, flower, ash, mirror, cloud, fire, rain, shadow, stone, wind, sea, mountain.
-- Prefer motion and tension: fall, return, open, shine, cross, hide, sink, ring, break, turn, wax, wane, arise, vanish.
-- Leave mystery. Do not explain what it predicts.
-- Do not state definite future results such as death, ascension, kingship, marriage, revenge, artifact gain, or realm breakthrough.
-- Avoid modern, system, attribute, probability, and reward language.
+- ฟิลด์ที่สำคัญที่สุด
+- เขียนคำทำนายปริศนาภาษาไทย ปกติประมาณ 8–32 คำ ไม่เกิน 40 คำ
+- อาจเป็นถ้อยคำกระชับ กวีนิพนธ์ คล้ายคาถาพุทธ คล้ายคำพยากรณ์ คล้ายคำจารึก หรือเศษความฝัน
+- อย่าบังคับให้เป็นโครงสร้าง "สี่คำ + สี่คำ"
+- ใช้ภาพรูปธรรม เช่น น้ำขึ้นน้ำลง หิมะ ตะเกียง ระฆัง ดวงจันทร์ สะพาน บ่อน้ำ ประตู ศิลาจารึก กระบี่ เรือ กวาง ดอกไม้ เถ้าถ่าน กระจก เมฆ ไฟ ฝน เงา หิน ลม ทะเล ภูเขา
+- ควรมีการเคลื่อนไหวและความตึงเครียด เช่น ร่วงหล่น หวนคืน เปิดออก ส่องสว่าง ข้ามผ่าน ซ่อนเร้น จมลง ก้องกังวาน แตกสลาย หันกลับ เต็มเปี่ยม ขาดพร่อง กำเนิด ดับสูญ
+- ทิ้งความลึกลับไว้ อย่าอธิบายว่ามันทำนายอะไร
+- อย่าระบุผลลัพธ์ในอนาคตอย่างแน่ชัด เช่น ความตาย ทะยานสู่สวรรค์ การได้เป็นกษัตริย์ การแต่งงาน การแก้แค้น การได้สมบัติวิเศษ หรือการทะลวงขั้น
+- หลีกเลี่ยงภาษาสมัยใหม่ ภาษาแบบระบบ คำศัพท์ค่าสถานะ ภาษาความน่าจะเป็น และภาษารางวัล
 
-Style references, do not copy:
-- "遇潮而圆，见信而寂"
-- "花落非春尽，钟鸣不是归"
-- "千山暮雪倾东海，初日潮头又上来"
-- "一盏孤灯照旧雪，半生新骨葬春潮"
-- "云根断处，旧门重开"
-- "逢桥莫问渡，见鹿且回身"
+ตัวอย่างรูปแบบอ้างอิง ห้ามคัดลอก:
+- "พบน้ำขึ้นจึงกลมสมบูรณ์ พบสาส์นจึงสงบนิ่ง"
+- "ดอกไม้ร่วงมิใช่สิ้นฤดูใบไม้ผลิ ระฆังดังก้องมิใช่การหวนคืน"
+- "หิมะเย็นพันภูเขาหลั่งสู่ทะเลตะวันออก แสงตะวันแรกยามน้ำขึ้นก็ผุดขึ้นอีกครา"
+- "ตะเกียงดวงเดียวส่องหิมะเก่า กระดูกใหม่ครึ่งชีพฝังในน้ำขึ้นฤดูใบไม้ผลิ"
+- "ตรงที่รากเมฆขาด ประตูเก่าจึงเปิดอีกครา"
+- "พบสะพานอย่าเอ่ยถามการข้าม เห็นกวางจงหันกายกลับ"
 
 3. event_text
-- 80 to 140 Chinese characters if possible.
-- Combine trigger_text and oracle_text naturally.
-- End by showing oracle_text inside 『』.
-- Do not explain the oracle.
+- ประมาณ 80–140 คำ ถ้าเป็นไปได้
+- รวม trigger_text และ oracle_text เข้าด้วยกันอย่างเป็นธรรมชาติ
+- ปิดท้ายด้วยการแสดง oracle_text ไว้ภายใน 『』
+- อย่าอธิบายคำทำนาย
 
-Return strict JSON only:
+ส่งกลับเฉพาะ JSON แบบเคร่งครัด:
 ```json
 {{
   "trigger_text": "...",

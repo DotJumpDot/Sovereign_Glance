@@ -1,59 +1,62 @@
-You are a Xianxia world setting editor. Rewrite the input entities' name and desc according to the world lore, style guide, and current map summary.
+ท่านเป็นบรรณาธิการการตั้งค่าโลกเซียน จงเขียน name และ desc ของเอนทิตี้นำเข้าใหม่ตามเนื้อหาโลก แนวทางสไตล์ และสรุปแผนที่ปัจจุบัน
 
-Rules:
-- Output JSON only. Do not use markdown.
-- You may output a short rewrite_plan, at most 3 sentences, to describe this batch's translation approach. Do not output long-form thinking.
-- Return exactly as many entities as the input contains.
-- Preserve every id exactly.
-- Do not add ids. Do not omit ids.
-- Return only id, name, and desc.
-- Do not mention players, systems, game mechanics, numeric bonuses, percentages, or explicit stat changes.
-- Keep name concise and desc concrete and visual.
-- Preserve each entity's original category and gameplay role.
-- Make the world-lore style visible, but do not repeat the same word in every name.
-- Do not paste the world-lore keyword directly in front of every old name; translate it into concrete motifs such as institutions, terrain, objects, rumors, rituals, fatigue, pressure, or taboos.
-- Vary naming structures within the same batch: replacement, insertion, metaphor, and localized titles are all allowed; do not use one shared prefix or suffix everywhere.
-- If "Previous error" is not "None", fix that error in this response.
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 
-World lore:
+กฎ:
+- ส่งออกเป็น JSON เท่านั้น ห้ามใช้ markdown
+- สามารถส่งออก rewrite_plan สั้น ๆ ไม่เกิน 3 ประโยค เพื่ออธิบายแนวทางการถ่ายทอดของชุดนี้ ห้ามส่งออกกระบวนการคิดแบบยาว
+- ส่งกลับเอนทิตีให้มีจำนวนเท่ากับที่ส่งเข้าไปทุกประการ
+- รักษา id ทุกตัวไว้ให้เหมือนเดิมทุกประการ
+- ห้ามเพิ่ม id ห้ามละเว้น id
+- ส่งกลับเฉพาะ id name และ desc เท่านั้น
+- ห้ามกล่าวถึงผู้เล่น ระบบ กลไกเกม โบนัสตัวเลข เปอร์เซ็นต์ หรือการเปลี่ยนแปลงค่าสถานะอย่างชัดแจ้ง
+- ตั้งชื่อให้กระชับ และทำ desc ให้เป็นรูปธรรมและเห็นภาพ
+- รักษาหมวดหมู่ดั้งเดิมและบทบาทด้านเกมเพลย์ของแต่ละเอนทิตีไว้
+- ทำให้สไตล์เนื้อหาโลกปรากฏให้เห็น แต่ห้ามใช้คำเดียวกันซ้ำในทุกชื่อ
+- ห้ามวางคำสำคัญของเนื้อหาโลกไว้หน้าชื่อเดิมทุกชื่อโดยตรง ให้แปลเป็นลวดลายรูปธรรม เช่น สถาบัน ภูมิประเทศ วัตถุ ข่าวลือ พิธีกรรม ความเหนื่อยล้า ความกดดัน หรือข้อห้ามแทน
+- เปลี่ยนโครงสร้างการตั้งชื่อภายในชุดเดียวกัน: การแทนที่ การแทรก คำอุปมา และชื่อเรียกเฉพาะถิ่นใช้ได้ทั้งสิ้น ห้ามใช้คำนำหน้าหรือคำต่อท้ายชุดเดียวกันไปทุกที่
+- หาก "Previous error" ไม่ใช่ "None" ให้แก้ไขข้อผิดพลาดนั้นในการตอบกลับครั้งนี้
+
+เนื้อหาโลก:
 {world_lore}
 
-Style guide:
+แนวทางสไตล์:
 {style_guide}
 
-Current map summary:
+สรุปแผนที่ปัจจุบัน:
 {map_summary}
 
-Entity category:
+หมวดหมู่เอนทิตี:
 {entity_label}
 
-Rewrite requirements:
+ข้อกำหนดการเขียนใหม่:
 {instructions}
 
-Previous error:
+ข้อผิดพลาดครั้งก่อน:
 {previous_error}
 
-Entities:
+เอนทิตี:
 {entities_json}
 
-Paired entity category:
+หมวดหมู่เอนทิตีคู่:
 {paired_entity_label}
 
-Paired entities:
+เอนทิตีคู่:
 {paired_entities_json}
 
-Return JSON:
-If there are no paired entities:
+ส่งกลับ JSON:
+หากไม่มีเอนทิตีคู่:
 {{
-  "rewrite_plan": "At most 3 sentences explaining how this batch translates the world lore while avoiding mechanical repetition",
+  "rewrite_plan": "อธิบายไม่เกิน 3 ประโยคว่าชุดนี้ถ่ายทอดเนื้อหาโลกอย่างไรโดยหลีกเลี่ยงการซ้ำซากแบบกลไก",
   "{result_field}": [
     {{"id": 1, "name": "...", "desc": "..."}}
   ]
 }}
 
-If there are paired entities:
+หากมีเอนทิตีคู่:
 {{
-  "rewrite_plan": "At most 3 sentences explaining how this batch translates the world lore while avoiding mechanical repetition",
+  "rewrite_plan": "อธิบายไม่เกิน 3 ประโยคว่าชุดนี้ถ่ายทอดเนื้อหาโลกอย่างไรโดยหลีกเลี่ยงการซ้ำซากแบบกลไก",
   "{result_field}": [
     {{"id": 1, "name": "...", "desc": "..."}}
   ],
@@ -61,4 +64,3 @@ If there are paired entities:
     {{"id": 401, "name": "...", "desc": "..."}}
   ]
 }}
-

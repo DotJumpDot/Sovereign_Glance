@@ -5,6 +5,20 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — th-TH locale fully translated (Phase 4b):
+  - modules 60 files / 1432 entries (1410 Thai + 22 token-only),
+    game_configs_modules 27 files / 1120 entries, web JSON 12 files /
+    916 strings (897 Thai + 19 token-only), templates 29 files (all
+    carry the §3 Thai-output policy lines), world_secret CSVs 25 + 144
+    cells; LC_MESSAGES rebuilt
+  - term drift normalized: สายธรรม (orthodoxy), ขงจื่อ (Confucius),
+    กู่ (蛊 Gu), เผ่าเต่า (turtle yao); battle.po keeps source
+    punctuation (no 「」 brackets)
+  - Tool/thai-glossary/validate_locale.py (parity/placeholders/CJK/leak
+    checker) + Docs/thai/TRANSLATION-WORKFLOW.md; THAI_STYLE approved
+    + README status updated
+  - tests: 92 locale/CSV tests, full backend 2045 passed / 2 skipped,
+    frontend 77 files / 599 tests, tsc clean, vite build ok
 - 2026-12-30 — th-TH locale skeleton (Phase 4):
   - registry.json: th-TH entry (ไทย / html_lang th / enabled)
   - static/locales/th-TH from en-US (60 modules, 27 game_configs_modules,

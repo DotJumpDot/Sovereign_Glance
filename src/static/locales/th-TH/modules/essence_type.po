@@ -15,16 +15,14 @@ msgstr ""
 msgid ""
 "At the auction, {winner_name} acquired {item_name} for {price} spirit "
 "stones."
-msgstr ""
-"At the auction, {winner_name} acquired {item_name} for {price} spirit "
-"stones."
+msgstr "ในการประมูล {winner_name} ได้{item_name} ไปในราคา {price} หินวิญญาณ"
 
 # Essence Type
 msgid "gold_essence"
-msgstr "Gold"
+msgstr "ทอง"
 
 msgid "water_essence"
-msgstr "Water"
+msgstr "น้ำ"
 
 msgid "wood_essence"
-msgstr "Wood"
+msgstr "ไม้"

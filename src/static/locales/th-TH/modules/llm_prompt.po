@@ -17,22 +17,22 @@ msgid ""
 "Effect: {effect_desc}"
 msgstr ""
 "\n"
-"Effect: {effect_desc}"
+"ผล: {effect_desc}"
 
 msgid " (Distance: {months} months)"
-msgstr " (Distance: {months} months)"
+msgstr " (ระยะทาง: {months} เดือน)"
 
 msgid " (Owner: {owner}, {realm})"
-msgstr " (Owner: {owner}, {realm})"
+msgstr " (เจ้าของ: {owner}, {realm})"
 
 msgid " (Resource Distribution: {species_info})"
-msgstr " (Resource Distribution: {species_info})"
+msgstr " (การกระจายทรัพยากร: {species_info})"
 
 msgid " ({desc})"
 msgstr " ({desc})"
 
 msgid " ({essence_type} Essence: {essence_density})"
-msgstr " ({essence_type} Essence: {essence_density})"
+msgstr " (ปราณธาตุ{essence_type}: {essence_density})"
 
 msgid " ({store_info})"
 msgstr " ({store_info})"
@@ -41,14 +41,14 @@ msgid " | {store_info}"
 msgstr " | {store_info}"
 
 msgid "City Region (can trade)"
-msgstr "City Region (can trade)"
+msgstr "พื้นที่เมือง (ซื้อขายได้)"
 
 msgid "City Region: {name} - {desc}{desc_part}"
-msgstr "City Region: {name} - {desc}{desc_part}"
+msgstr "พื้นที่เมือง: {name} - {desc}{desc_part}"
 
 # LLM Prompt
 msgid "auction_story_prompt"
 msgstr ""
-"Select the most interesting aspect or a single bid to describe, without "
-"needing to cover everything. Focus on describing the tense atmosphere during"
-" the bidding process."
+"เลือกแง่มุมที่น่าสนใจที่สุดหรือการประมูลเพียงครั้งเดียวมาพรรณนา "
+"โดยไม่จำเป็นต้องกล่าวถึงทุกอย่าง "
+"เน้นการพรรณนาบรรยากาศตึงเครียดระหว่างการประมูล"

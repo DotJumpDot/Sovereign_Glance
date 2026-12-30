@@ -13,26 +13,26 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "apprentice"
-msgstr "Apprentice"
+msgstr "ศิษย์"
 
 msgid "child"
-msgstr "Child"
+msgstr "ลูก"
 
 msgid "enemy"
-msgstr "Enemy"
+msgstr "ศัตรู"
 
 msgid "friend"
-msgstr "Friend"
+msgstr "เพื่อน"
 
 msgid "kin"
-msgstr "Kin"
+msgstr "ญาติ"
 
 msgid "lovers"
-msgstr "Lovers"
+msgstr "คู่บำเพ็ญ"
 
 msgid "master"
-msgstr "Master"
+msgstr "อาจารย์"
 
 # Realm
 msgid "qi_refinement"
-msgstr "Qi Refinement"
+msgstr "กลั่นลมปราณ"

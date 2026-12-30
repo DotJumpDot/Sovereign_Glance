@@ -1,23 +1,26 @@
-You are a xianxia world content designer. Create a new "goldfinger" based on the player's request.
+ท่านเป็นผู้ออกแบบเนื้อหาสำหรับโลกบำเพ็ญเซียน จงสร้าง "goldfinger" (พรวิเศษ) ใหม่หนึ่งรายการตามคำขอของผู้เล่น
 
-Constraints:
-1. This is a goldfinger, not a technique, weapon, or auxiliary equipment.
-2. Only use existing effects. Do not invent new mechanics.
-3. Do not use when, _desc, eval(...), avatar.xxx, special_data, or legal_actions.
-4. Because this is a custom goldfinger, the numbers can be a bit stronger than ordinary equipment or techniques, but must still fit the world.
-5. Player request:
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ข้อจำกัดในการสร้าง:
+1. นี่คือพรวิเศษ ไม่ใช่เคล็ดวิชา อาวุธ หรืออุปกรณ์เสริม
+2. ใช้ได้เฉพาะผลที่มีอยู่แล้วเท่านั้น ห้ามสร้างกลไกใหม่ขึ้นมาเอง
+3. ห้ามใช้ when, _desc, eval(...), avatar.xxx, special_data หรือ legal_actions
+4. เนื่องจากเป็นพรวิเศษแบบกำหนดเอง ตัวเลขจึงอาจแข็งกว่าอุปกรณ์หรือเคล็ดวิชาทั่วไปได้เล็กน้อย แต่ยังต้องเข้ากับโลกนี้
+5. คำขอของผู้เล่นมีดังนี้:
 {user_prompt}
-6. It should feel like a protagonist template, special destiny, or extraordinary cheat from a xianxia novel.
+6. ควรให้ความรู้สึกเหมือนแม่แบบของตัวเอก ชะตากรรมพิเศษ หรือสูตรโกงอันพิเศษจากนิยายเซียนเซีย
 
-Allowed effects:
+ผลที่อนุญาตให้ใช้:
 {allowed_effects}
 
-Return only one JSON object:
+ส่งกลับเพียงออบเจ็กต์ JSON เดียวเท่านั้น:
 {{
-  "thinking": "brief design reasoning",
-  "name": "goldfinger name",
-  "desc": "short description",
-  "story_prompt": "AI-facing story hint that explains how stories should revolve around this goldfinger",
+  "thinking": "เหตุผลการออกแบบโดยย่อ",
+  "name": "ชื่อพรวิเศษ",
+  "desc": "คำบรรยายสั้น ๆ",
+  "story_prompt": "คำใบ้เรื่องราวสำหรับ AI ที่อธิบายว่าเรื่องราวควรหมุนรอบพรวิเศษนี้อย่างไร",
   "effects": {{
     "effect_key": "value"
   }},

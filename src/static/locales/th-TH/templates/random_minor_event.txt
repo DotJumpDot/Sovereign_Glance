@@ -1,19 +1,22 @@
-You are participating in a sandbox simulation of a cultivation (Xianxia) world. You need to generate a short "random minor event" for a character.
+ท่านกำลังมีส่วนร่วมในการจำลองแบบแซนด์บ็อกซ์ของโลกบำเพ็ญเซียน ท่านต้องสร้าง "เหตุการณ์ย่อยแบบสุ่ม" สั้น ๆ ให้กับตัวละครหนึ่งตัว
 
-Character Info: {avatar_info}
-Current Location: {location}
-World State: {world_info}
-Event Cause: {cause}
-Target Person/Extra: {target_info}
+ต้องเขียนผลลัพธ์ทั้งหมดเป็นภาษาไทยธรรมชาติ ห้ามเขียนเป็นภาษาจีน ญี่ปุ่น อังกฤษ หรือภาษาผสมกัน แม้ชื่อสำนัก ข้อมูลโลก หรือบริบทการตัดสินใจจะมีภาษาจีนอยู่ก็ตาม
+คำนามเฉพาะอาจคงรูปเดิมได้ แต่ประโยคต้องเป็นภาษาไทยที่เป็นธรรมชาติ
 
-Requirements:
-1. Based on the information above and the cultivation background, generate a very brief event description, which can be interesting, bland, or just daily life (20~50 words).
-2. If there is a target person and the character info contains historical events/relations between them, seamlessly integrate this background into the minor event interaction.
-3. Only describe the minor event itself. Do not include any forced mechanical stat changes or major effects (e.g., "was severely injured" or "obtained a divine artifact").
-4. If the target person is an "anonymous passerby", invent a reasonable background for this passerby in a cultivation world.
-5. The response MUST be a strict JSON in the following format:
+ข้อมูลตัวละคร: {avatar_info}
+สถานที่ปัจจุบัน: {location}
+สถานะโลก: {world_info}
+สาเหตุของเหตุการณ์: {cause}
+บุคคลเป้าหมาย/ส่วนเสริม: {target_info}
+
+ข้อกำหนด:
+1. จากข้อมูลข้างต้นและภูมิหลังการบำเพ็ญเซียน จงสร้างคำบรรยายเหตุการณ์ที่สั้นมาก ซึ่งอาจน่าสนใจ จืดชืด หรือเป็นเพียงชีวิตประจำวันก็ได้ (ประมาณ 20–50 คำ)
+2. หากมีบุคคลเป้าหมายและข้อมูลตัวละครมีเหตุการณ์ในอดีต/ความสัมพันธ์ระหว่างกัน ให้สอดแทรกภูมิหลังนั้นเข้ากับการปฏิสัมพันธ์ในเหตุการณ์ย่อยอย่างกลมกลืน
+3. บรรยายเฉพาะเหตุการณ์ย่อยนั้นเท่านั้น ห้ามใส่การเปลี่ยนแปลงค่าสถานะเชิงกลไกหรือผลกระทบใหญ่ ๆ ที่ฝืนธรรมชาติ (เช่น "บาดเจ็บสาหัส" หรือ "ได้สมบัติวิเศษมา")
+4. หากบุคคลเป้าหมายเป็น "ผู้สัญจรไม่มีชื่อ" ให้คิดภูมิหลังที่สมเหตุสมผลให้กับผู้สัญจรคนนี้ในโลกบำเพ็ญเซียน
+5. คำตอบต้องเป็น JSON เคร่งครัดในรูปแบบต่อไปนี้:
 ```json
 {{
-  "event_text": "Fill in the event description here"
+  "event_text": "ใส่คำบรรยายเหตุการณ์ที่นี่"
 }}
 ```
