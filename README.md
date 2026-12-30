@@ -1,37 +1,85 @@
-# Project Base
+# Sovereign Glance
 
-Template repo in the DotJumpDot house style. Copy this folder to start
-any new project so every repo keeps the same shape, docs and commit
-style. Maintained by [DotJumpDot](https://github.com/DotJumpDot).
+Thai-first, UX-polished build of the **Cultivation World Simulator**
+(AI 修仙世界模拟器) — an AI-driven xianxia world simulator. You play
+Heaven's Dao: observe the world, nudge it, intervene. Every NPC is an
+LLM agent with a personality, memory and relationships, kept credible by
+hard rules (realms, spiritual roots, techniques, sects, elixirs,
+tribulations).
+
+A web app at the core: Vue 3 + TypeScript + PixiJS map + Naive UI front
+end ⇄ WebSocket ⇄ Python FastAPI backend. Upstream's Electron build is
+only its Epic Games Store wrapper. Maintained by
+[DotJumpDot](https://github.com/DotJumpDot).
 
 ## Status
 
-Scaffold — no code yet. Replace this section with the project status
-(what works, what's next) as soon as real work starts.
+| Goal | State |
+|---|---|
+| Link the folder to a new GitHub repo, upstream kept as a `src/` subtree | done 2026-12-30 |
+| Basic setup on Windows (py 3.11 venv, npm, boots with the local LLM) | in progress — `Docs/HOW_TO_RUN.md` |
+| Thai (`th-TH`) locale: UI, content, NPC narration | planned — glossary goes to the owner first |
+| UX/UI pass: transitions, overlays, Thai typography | planned |
 
-## What's inside
+## Run it
+
+Short version — full instructions for both shells are in
+`Docs/HOW_TO_RUN.md`:
+
+```bash
+cd src && python src/server/main.py --dev   # backend + Vite, opens the browser
+```
+
+Needs an LLM to play. Any OpenAI- or Anthropic-format endpoint is set
+on the in-app Settings page; keys persist to the user data directory,
+never to the repo. `RunConfig.test_mode` runs on rule-based fallbacks
+with zero LLM calls.
+
+## Repo layout
 
 | Path | Purpose |
 |---|---|
 | `AGENTS.md` | Working rules + the commit & push style contract (read first) |
 | `CHANGELOG.md` | Newest-first `YYYY-MM-DD — what` log of the work |
 | `Docs/` | Long-form docs; `Docs/README.md` is the index |
-| `.gitignore` | Generic ignores (secrets, deps, build output) |
-
-## Start a new project from this base
-
-1. Copy this folder, rename it to the new project.
-2. `git init -b main` (or copy the `.git` history away and re-init).
-3. Fill `AGENTS.md` → "What this repo is".
-4. Fill this README's title + Status; trim what doesn't apply.
-5. Skim `Docs/` skeletons, keep the ones the project needs.
-6. First commit follows `AGENTS.md` — `Type: summary` + `- [x]` body +
-   `Verified:` closer. Every commit after that too.
+| `src/` | Upstream as a git subtree — its own `AGENTS.md` and `LICENSE` apply inside |
 
 ## Docs index
 
 - [`Docs/README.md`](Docs/README.md) — documentation index
-- [`Docs/ARCHITECTURE.md`](Docs/ARCHITECTURE.md) — how it's built
 - [`Docs/HOW_TO_RUN.md`](Docs/HOW_TO_RUN.md) — setup and run
+- [`Docs/CHANGES.md`](Docs/CHANGES.md) — every file changed under `src/` vs the upstream pin
+- [`Docs/ARCHITECTURE.md`](Docs/ARCHITECTURE.md) — how it's built
 - [`Docs/PLAN_NOTES.md`](Docs/PLAN_NOTES.md) — phase plan + version pins
-- [`Docs/HANDOFF.md`](Docs/HANDOFF.md) — pick-up-where-we-left-off notes
+- [`Docs/HANDOFF.md`](Docs/HANDOFF.md) — first-session review, license verdict, plan
+
+## Attribution & license
+
+This project is an adaptation of
+**[Cultivation World Simulator (修仙世界模拟器)](https://github.com/4thfever/cultivation-world-simulator)**
+by **[4thfever](https://github.com/4thfever)** and its contributors,
+used under **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**
+(the full text is `src/LICENSE`). Upstream's README explicitly welcomes
+derivative works (二次创作).
+
+- **Changes made:** Thai (`th-TH`) locale, UX/UI polish, Windows-first
+  run docs. The per-file list against the upstream pin is in
+  `Docs/CHANGES.md`.
+- **ShareAlike:** this adaptation stays under CC BY-NC-SA 4.0 — share
+  and adapt it freely for **non-commercial** purposes with credit, a
+  license link, a note of what changed, and the same license.
+- **Assets:** music is CC BY 4.0 (Kevin MacLeod, Peritune), sound
+  effects are CC0 (Kenney); credits live in `src/ASSETS_CREDITS.md`.
+
+## Pulling upstream updates
+
+`src/` is a git subtree carrying the full upstream history (the pin is
+recorded in `Docs/CHANGES.md`):
+
+```bash
+git fetch upstream
+git subtree pull --prefix=src upstream main
+```
+
+Reconcile the rows in `Docs/CHANGES.md`, then commit the merge in house
+style with a `CHANGELOG.md` line and the new pin.

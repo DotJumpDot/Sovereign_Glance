@@ -6,10 +6,19 @@ a new project and the style carries over unchanged.
 
 ## What this repo is
 
-> **Replace this block on day one of the real project.** Two to five
-> sentences: what the project does, the launch/run command if any, and
-> the primary platform (for us: Windows, Git Bash + PowerShell, Windows
-> Terminal first).
+**Sovereign Glance** — a Thai-first, UX-polished adaptation of
+[4thfever/cultivation-world-simulator](https://github.com/4thfever/cultivation-world-simulator)
+(AI 修仙世界模拟器): an AI-driven xianxia world simulator where you play
+Heaven's Dao and every NPC is an LLM agent bound by hard rules. Web app
+at the core — Vue 3 + TypeScript + PixiJS + Naive UI (`src/web/`) ⇄
+WebSocket ⇄ FastAPI (`src/src/`); upstream's Electron build is only its
+store wrapper. Upstream lives as a git subtree under `src/` (pin and
+per-file changes in `Docs/CHANGES.md`); inside `src/` the upstream
+`src/AGENTS.md` rules apply on top of these. Run (dev), from the root
+venv: `cd src && python src/server/main.py --dev` → browser at
+`http://localhost:5173`. Windows is the primary platform (Git Bash +
+PowerShell / Windows Terminal first). License stays CC BY-NC-SA 4.0 —
+non-commercial, share-alike, attribution (see `README.md`).
 
 ## Repo layout
 

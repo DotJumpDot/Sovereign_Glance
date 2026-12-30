@@ -12,6 +12,10 @@ themselves follow the style in `AGENTS.md`.
   - upstream [4thfever/cultivation-world-simulator](https://github.com/4thfever/cultivation-world-simulator)
     `main` @ `d6a20ae9` (v4.2.1) added as the `src/` subtree with its full
     history (1,256 commits, merge commit; `git subtree pull` ready)
+  - real `README.md` (what it is, status, run, CC BY-NC-SA 4.0
+    attribution to 4thfever, upstream-update recipe); `AGENTS.md`
+    "What this repo is" filled; `Docs/CHANGES.md` opened with the
+    upstream pin (`src/` byte-identical, no row yet)
 - 2026-12-30 — Docs: add `Docs/HANDOFF.md` — first-session handoff written
   before the folder rename to `Sovereign_Glance`: project review findings,
   license verdict (CC BY-NC-SA 4.0), setup and repo-linking plan, open
