@@ -106,5 +106,5 @@ Note: R2's INKREALM corpus uses its own profile (ผู้ฝึกตนอิ�
 
 `.git/zresearch/work/corpus/*.jsonl` (scratch, not committed) — 4 novels
 thai-novel.com + Sanook คัมภีร์วิถีเซียน; reports
-`.git/zresearch/r1-realms.md` (R1), `r2-items.md` (R2), `r3-names.md`
-(R3) once written.
+committed copies in [research/](research/): `r1-realms.md`, `r2-items.md`,
+`r3-names.md`.

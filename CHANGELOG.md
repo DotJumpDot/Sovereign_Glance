@@ -5,6 +5,11 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Thai research reports published (R1/R2/R3) + R3 rules
+  in THAI_STYLE: full names written as one Thai word (หานลี่, เซียวเหยียน,
+  เย่ฟาน...), Royal Society Mandarin; register ข้า/เจ้า/ท่าน (never
+  ฉัน/ผม/คุณ/ครับ), หรือ not ไหม, ซิ/เถิด/ขอรับ; units จั้ง/ลี้/ชุ่น/
+  ชั่วยาม/ตำลึง/ก้าว; Docs/thai/research/ holds the three reports.
 - 2026-12-30 — Thai glossary v2b (R2 evidence, 7 more rows):
   内门/外门弟子 -> ศิษย์สายใน/ศิษย์สายนอก, 功法 -> เคล็ดวิชา,
   气运 -> โชควาสนา (2 rows), 天道 -> เต๋าสวรรค์; THAI_STYLE + TERMS

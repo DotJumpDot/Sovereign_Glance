@@ -10,10 +10,15 @@ is the rule sheet. **Still pending owner approval.**
 
 Rules and tables: [thai/NAME-TRANSLITERATION.md](thai/NAME-TRANSLITERATION.md).
 
-- NPC personal names: Thai-script transliteration of the Mandarin reading,
-  written connected (no spaces): 秦铮 → ฉินเจิง · 逍遥 → เซียวเหยา ·
-  无极 → อู๋จี๋ · 慕容 → มู่หรง · 司马 → ซือหม่า · 凌天 → หลิงเทียน ·
-  青云 → ชิงหยุน · 李 → หลี่ · 張 → จาง
+- NPC personal names: Thai-script transliteration of the Mandarin reading
+  (Royal Society guideline), **whole name as one Thai word, no space**:
+  秦铮 → ฉินเจิง · 逍遥 → เซียวเหยา · 无极 → อู๋จี๋ · 慕容 → มู่หรง ·
+  司马 → ซือหม่า · 凌天 → หลิงเทียน · 青云 → ชิงหยุน · 李 → หลี่ · 張 → จาง.
+  Attested from real editions (R3): 韩立 → หานลี่ · 张铁 → จางเถี่ย ·
+  萧炎 → เซียวเหยียน · 叶凡 → เย่ฟาน · 林动 → หลินต้ง · 牧尘 → มู่เฉิน ·
+  石昊 → สือฮ่าว · 王林 → หวังหลิน · 陈平安 → เฉินผิงอัน · 张小凡 → จางเสี่ยวฝาน ·
+  唐三 → ถังซาน. Address/rank = Thai title + name: ศิษย์พี่หาน, ผู้อาวุโสจาง,
+  ท่านหมอม่อ.
 - Sects / cities / places: translate the type word, transliterate the
   proper part: 天行健宗 → สำนักเทียนสิงเจี้ยน · 明心剑宗 → สำนักกระบี่หมิงซิน ·
   连霞山 → ภูเขาเหลียนเซีย · 落魂海 → ทะเลหลัวหุน
@@ -27,11 +32,11 @@ Rules and tables: [thai/NAME-TRANSLITERATION.md](thai/NAME-TRANSLITERATION.md).
 - Legacy Teochew/Hokkien forms (哪吒=นาจา, 孙悟空=ซุนหงอคง, 关羽=กวนอู,
   北京=ปักกิ่ง) are NOT used by default — modern translated novels use the
   Mandarin rule form.
-- **Name joining gotcha**: upstream joins given + last name with a space
-  for non-zh/ja/ko `html_lang` (so `th` would give "ฉิน เจิง"), while Thai
-  novels write names connected ("หานลี่"). Decide at locale build:
-  adjust the join rule for `th` or accept the space. (Flagged, not yet
-  changed — `src/src/i18n/locale_registry.py` `uses_space_separated_names`.)
+- **Name joining**: R3 confirms Thai editions write a full name as ONE
+  word ("หานลี่"). Upstream currently joins given + last name with a
+  space for non-zh/ja/ko `html_lang` (so `th` would give "ฉิน เจิง"). At
+  locale build, make `th` connected (`src/src/i18n/locale_registry.py`
+  `uses_space_separated_names`). Flagged, not yet changed.
 
 ## 2. Core terms (v2 — excerpt; full list in `src/docs/glossary.csv`)
 
@@ -83,12 +88,22 @@ en-US pattern with the Thai replacements:
 
 ## 4. Register & pronouns
 
-- NPC speech: classic xianxia register — `ข้า` (I), `เจ้า` (you,
-  intimate/peer), `ท่าน` (you, respectful), `ผู้นั้น`/`เขา`/`นาง` third
-  person; `สหายเต๋า` for 道友, `รุ่นก่อน` for 前辈, `รุ่นหลัง` for 晚辈,
-  `พระอาจารย์` for 师尊; `ศิษย์พี่/ศิษย์น้อง` for 师兄/师弟.
+- NPC speech (R3, verified against the licensed Sanook text): 1st
+  person `ข้า` (humble `ข้าน้อย`); 2nd person `เจ้า` / `พวกเจ้า` /
+  `ท่าน` (respectful); 3rd person `เขา`/`นาง`/`มัน`. **Never** `ฉัน`,
+  `ผม`, `กระผม`, `ข้าพเจ้า`, `คุณ`, `ครับ`. Questions with `หรือ` (not
+  `ไหม`); particles `ซิ`/`เถิด`; `ขอรับ` for deferential male speech.
+  Plain `ข้า` is the normal 1st person, even for old masters (老夫/本座 →
+  ข้า). Address: `ศิษย์พี่/ศิษย์น้อง` (+ name), `อาจารย์/ท่านอาจารย์`,
+  `ผู้อาวุโส/ท่านอาวุโส`, `เจ้าสำนัก`, `สหายเต๋า/สหายร่วมมรรคา` (道友),
+  `ท่านเซียน`, `พี่ใหญ่/พี่รอง`. (前辈/晚辈 specifics unverified — use
+  ผู้อาวุโส/ท่านอาวุโส.)
 - Narration (`story_*`, events, backstory): third-person literary Thai,
   xianxia tone, no modern slang.
+- Units keep the Chinese loanword: จั้ง (丈) · ลี้ (里) · ชุ่น (寸) ·
+  ฉื่อ (尺) · ชั่วยาม (时辰) · ตำลึง (两) · ก้าว (步) · เหรียญทองแดง (铜钱).
+  Spell numbers in Thai words in prose ("ห้าปี", "ร้อยกว่าลี้"), digits for
+  levels/chapter numbers.
 - Kinship terms follow the Thai side of the family: 爷爷=ปู่, 奶奶=ย่า,
   外公=ตา, 外婆=ยาย, 伯=ลุง, 叔=อา, 姑=อา, 舅=น้า/ลุง, 姨=น้า/ป้า,
   婶=อาสะใภ้.

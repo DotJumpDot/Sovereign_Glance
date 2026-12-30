@@ -128,3 +128,26 @@ use old forms only as an explicit, recorded exception.
 | 李 / 張 | Lǐ / Zhāng | หลี่ / จาง | classic examples in novel-translator's rule string |
 | 諸葛亮 | Zhūgě Liàng | จูเก่อเลี่ยง | pongcool example |
 | 青云 | Qīngyún | ชิงหยุน | qing → ชิง; yun tone 2 → หยุน (NOT อวิ๋น) |
+
+## Attested protagonist spellings (R3, real Thai editions / Google snippets)
+
+| Chinese | pinyin | attested Thai | where |
+|---|---|---|---|
+| 韩立 | Hán Lì | **หานลี่** | Sanook คัมภีร์วิถีเซียน ch 1 (licensed) |
+| 张铁 | Zhāng Tiě | **จางเถี่ย** | Sanook ch 5 |
+| 厉飞雨 | Lì Fēiyǔ | **ลี่เฟยอวี่** | Sanook ch 21 |
+| 萧炎 | Xiāo Yán | **เซียวเหยียน** | OpenReader / InkRealm / KaweBook / Pantip |
+| 叶凡 | Yè Fán | **เย่ฟาน** | ThaiNovel อำพรางสวรรค์ ch 89 |
+| 林动 | Lín Dòng | **หลินต้ง** (var. หลินตง) | ReadRealm / Pantip |
+| 牧尘 | Mù Chén | **มู่เฉิน** | Monomax / Fandom TH |
+| 石昊 | Shí Hào | **สือฮ่าว** (var. สือฮ้าว) | OpenReader / MyNovel |
+| 王林 | Wáng Lín | **หวังหลิน** | REEEED / Pantip / ReadAWrite |
+| 陈平安 | Chén Píng'ān | **เฉินผิงอัน** | YouTube "จักรวาลนิยาย" |
+| 张小凡 | Zhāng Xiǎofán | **จางเสี่ยวฝาน** (var. จางเสียวฝาน) | Facebook / ReadAWrite |
+| 唐三 | Táng Sān | **ถังซาน** | mebmarket / KaweBook |
+
+Rules confirmed by these (R3 §8): Mandarin per Royal Society guideline
+(no Cantonese wuxia readings for new xianxia names); **a full personal
+name is one Thai word — surname first, no space**; tone marks follow the
+official mapping but attested exceptions win; address = Thai title +
+name (ศิษย์พี่หาน, ผู้อาวุโสจาง, ท่านหมอม่อ).
