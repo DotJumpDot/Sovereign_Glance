@@ -59,7 +59,7 @@ strongest-attested form elsewhere.
 | 灵草 | สมุนไพรวิญญาณ | **สมุนไพรวิญญาณ 95** (all 4) | keep | high |
 | 灵药 | ยาวิเศษ | ยาวิเศษ 6 (Sanook 4) | keep | med |
 | 法宝 | สมบัติวิเศษ | อาวุธวิเศษ 23 (nov31) · สมบัติวิญญาณ 11 (nov41) · สมบัติล้ำค่า 8 · สมบัติวิเศษ 5 | สมบัติวิเศษ (kept; matches xianxia style note) | low-med |
-| 功法 | วิชาบำเพ็ญ | เคล็ดวิชา 83 · วิชา 348 · วิชาบำเพ็ญ 8 · คัมภีร์ 57 | วิชาบำเพ็ญ (kept) | low-med |
+| 功法 | วิชาบำเพ็ญ | เคล็ดวิชา 83 (+49 INKREALM) · คัมภีร์ 57 · วิชา 348 | **เคล็ดวิชา** (R2; named manuals = คัมภีร์) | med-high |
 | 法术 | เวท | เวท 41 (nov31) · คาถา 37 | เวท (kept) | med |
 | 神识 | ญาณสัมผัส | **จิตสัมผัส 5** (nov41/45) · สัมผัสวิญญาณ 6 (nov05) | (concept) **จิตสัมผัส** | med |
 | 灵气 | ลมปราณ | ปราณ 851 · พลังวิญญาณ 203 (灵力) · **ปราณวิญญาณ 142** (nov45: "ปราณวิญญาณแห่งฟ้าดิน") · ลมปราณ 84 (Sanook 10) | (concept) **ปราณวิญญาณ**; 灵力 = พลังวิญญาณ | med |
@@ -81,6 +81,26 @@ strongest-attested form elsewhere.
   ฉางข้าว · ต้าอิ้ง · นางกำนัล (กงหนี่ว์/กูกู/มามา) · ยามเหม่า · หนึ่งจั้ง ·
   จวนท่านแม่ทัพ · โรงเตี๊ยม · เหลาอาหาร.
 - **Name style**: see [NAME-TRANSLITERATION.md](NAME-TRANSLITERATION.md).
+
+
+## R2 additions (second corpus: INKREALM 126 ch + Sanook 30 ch + ThaiNovel)
+
+| Chinese | v2 | attested | conf |
+|---|---|---|---|
+| 内门弟子 / 外门弟子 | **ศิษย์สายใน / ศิษย์สายนอก** (was ศิษย์ประตูใน/นอก) | ศิษย์สายนอก 21 · ศิษย์สายใน 3 · Pantip defines the pair | high |
+| 气运 | **โชควาสนา** (was ดวงชะตา) | โชควาสนา 3 web; ดวงชะตา 0 | med |
+| 天道 | **เต๋าสวรรค์** (was วิถีสวรรค์) | เต๋าสวรรค์ 3 inkrealm; เต๋าแห่งสวรรค์ FB | med |
+| 妖族 | **เผ่าอสูร** (was เผ่าปีศาจ) | เผ่าอสูร 1 inkrealm; เผ่าปีศาจ FB only | low-med |
+| 洞府 | **ถ้ำบำเพ็ญเพียร** (was ถ้ำบำเพ็ญ) | ถ้ำบำเพ็ญเพียร 1 tn + 1 inkrealm | med |
+| 秘境 | **ดินแดนลับ** confirmed | 3 web (inkrealm ch108 text) | med-high |
+| 破境丹 | **โอสถทะลวงขั้น** confirmed | 3 web (inkrealm ch20, lanniyay, landnovel); โอสถฝ่าขั้น 0 | med-high |
+| 法宝 | **สมบัติวิเศษ** confirmed | 5 web (kawebook, readawrite, dek-d, inkrealm tag, FB) | med-high |
+| 散修 | ผู้บำเพ็ญอิสระ kept (same profile as ผู้บำเพ็ญ) | R1 ผู้บำเพ็ญอิสระ 47; R2 INKREALM uses ผู้ฝึกตนอิสระ — different profile | med |
+| 双修 | บำเพ็ญคู่ kept | low (FB/video only) | low |
+| 法术 / 神通 | คาถา·เวท / no consensus (อิทธิฤทธิ์, ปาฏิหาริย์, อภิญญา each 1) | — | low |
+
+Note: R2's INKREALM corpus uses its own profile (ผู้ฝึกตนอิสระ, ศิลาปราณ variant mix,
+สมบัติปราณ/ของวิเศษ in-text) — recorded in `.git/zresearch/r2-items.md`.
 
 ## Sources of the counts
 

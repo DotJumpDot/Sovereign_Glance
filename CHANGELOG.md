@@ -5,6 +5,11 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Thai glossary v2b (R2 evidence, 7 more rows):
+  内门/外门弟子 -> ศิษย์สายใน/ศิษย์สายนอก, 功法 -> เคล็ดวิชา,
+  气运 -> โชควาสนา (2 rows), 天道 -> เต๋าสวรรค์; THAI_STYLE + TERMS
+  updated (妖族 เผ่าอสูร, 洞府 ถ้ำบำเพ็ญเพียร; สมบัติวิเศษ/โอสถทะลวงขั้น/
+  สัตว์อสูร/ดินแดนลับ/วาสนา confirmed by the second corpus).
 - 2026-12-30 — Thai glossary v2 (Phase 2b, research-based):
   - `src/docs/glossary.csv` `thai` column revised from real Thai xianxia
     prose (4 thai-novel.com novels + Sanook คัมภีร์วิถีเซียน, ~1.1M chars):

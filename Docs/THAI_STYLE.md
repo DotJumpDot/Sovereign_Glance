@@ -48,14 +48,17 @@ Evidence counts per term: [thai/TERMS.md](thai/TERMS.md).
 | 丹田 / 经脉 / 神识 | ตันเถียน / เส้นลมปราณ / จิตสัมผัส | dantian / meridians / divine sense |
 | 闭关 / 渡劫 / 天劫 / 心魔 | ปิดด่าน / เผชิญทัณฑ์สวรรค์ / ทัณฑ์สวรรค์ / จิตมาร | seclusion / cross tribulation / heavenly tribulation / heart demon |
 | 走火入魔 | ธาตุไฟเข้าแทรก | qi deviation |
-| 寿元 / 机缘 / 气运 | อายุขัย / วาสนา / ดวงชะตา | lifespan / fortuitous opportunity / fortune |
+| 寿元 / 机缘 / 气运 | อายุขัย / วาสนา / โชควาสนา | lifespan / fortuitous opportunity / fortune |
 | 宗门 / 散修 / 弟子 / 长老 / 掌门 | สำนัก / ผู้บำเพ็ญอิสระ / ศิษย์ / ผู้อาวุโส / เจ้าสำนัก | sect / rogue cultivator / disciple / elder / sect master |
+| 内门弟子 / 外门弟子 | ศิษย์สายใน / ศิษย์สายนอก | inner / outer disciple |
 | 道侣 / 师父 / 师兄 / 师弟 | คู่บำเพ็ญ / อาจารย์ / ศิษย์พี่ / ศิษย์น้อง | dao companion / master / senior brother / junior brother |
-| 妖兽 / 灵兽 / 妖族 / 魔族 / 魔道 | สัตว์อสูร / สัตว์วิญญาณ / เผ่าปีศาจ / เผ่ามาร / วิถีมาร | monster beast / spirit beast / demon race / demonic path |
+| 妖兽 / 灵兽 / 妖族 / 魔族 / 魔道 | สัตว์อสูร / สัตว์วิญญาณ / เผ่าอสูร / เผ่ามาร / วิถีมาร | monster beast / spirit beast / demon race / demonic path |
 | 灵石 / 丹药 / 炼丹 / 法宝 | หินวิญญาณ / โอสถ / ปรุงโอสถ / สมบัติวิเศษ | spirit stone / elixir / alchemy / artifact |
+| 功法 / 法术 | เคล็ดวิชา / คาถา (เวท) | technique / spell |
+| 天道 | เต๋าสวรรค์ | Heaven's Dao |
 | 阵法 / 符箓 / 神兵 | ค่ายกล / ยันต์ / ศาสตราเทพ | formation / talisman / divine weapon |
 | 正道 / 魔道 | ฝ่ายธรรมะ / วิถีมาร | righteous path / demonic path |
-| 凡人 / 秘境 / 洞府 | ปุถุชน / ดินแดนลับ / ถ้ำบำเพ็ญ | mortal / secret realm / cave dwelling |
+| 凡人 / 秘境 / 洞府 | ปุถุชน / ดินแดนลับ / ถ้ำบำเพ็ญเพียร | mortal / secret realm / cave dwelling |
 | 里 / 丈 | ลี้ / จั้ง | li / zhang |
 
 ## 3. LLM template policy (the 29 `templates/*.txt`)

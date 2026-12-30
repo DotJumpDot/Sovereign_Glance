@@ -53,8 +53,8 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 噬魔宗,噬魔宗,Demon Devouring Sect,噬魔宗,Phệ Ma Tông,İblis Yutan Tarikat,sect,name,Demonic cultivation - plunder,สำนักกลืนมาร
 掌门,掌門,Sect Master,掌門,Chưởng Môn,Tarikat Lideri,sect,rank,Also: Sect Leader,เจ้าสำนัก
 长老,長老,Elder,長老,Trưởng Lão,Kıdemli,sect,rank,,ผู้อาวุโส
-内门弟子,內門弟子,Inner Disciple,内門弟子,Nội Môn Đệ Tử,İç Mürit,sect,rank,,ศิษย์ประตูใน
-外门弟子,外門弟子,Outer Disciple,外門弟子,Ngoại Môn Đệ Tử,Dış Mürit,sect,rank,,ศิษย์ประตูนอก
+内门弟子,內門弟子,Inner Disciple,内門弟子,Nội Môn Đệ Tử,İç Mürit,sect,rank,,ศิษย์สายใน
+外门弟子,外門弟子,Outer Disciple,外門弟子,Ngoại Môn Đệ Tử,Dış Mürit,sect,rank,,ศิษย์สายนอก
 弟子,弟子,Disciple,弟子,Đệ Tử,Mürit,sect,rank,Generic,ศิษย์
 谷主,谷主,Valley Master,谷主,Cốc Chủ,Vadi Beyi,sect,rank,Hundred Beasts Sect,เจ้าธาร
 供奉,供奉,Grand Elder,供奉,Cung Phụng,Onursal Kıdemli,sect,rank,Honorary position,ผู้อาวุโสสูงสุด
@@ -168,7 +168,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 火劫时代,火劫時代,Era of Fire Tribulation,火劫時代,Hỏa Kiếp Thời Đại,Ateş Felaketi Çağı,event,celestial,R,ยุคเคราะห์เพลิง
 土厚之世,土厚之世,Age of Thick Earth,土厚之世,Thổ Hậu Chi Thế,Kalın Toprak Çağı,event,celestial,R,ยุคธาตุดินหนา
 五行逆乱,五行逆亂,Five Elements in Chaos,五行逆亂,Ngũ Hành Nghịch Loạn,Beş Elementin Kargaşası,event,celestial,SR,ธาตุทั้งห้าแปรปรวน
-天道均衡,天道均衡,Heavenly Dao Balance,天道均衡,Thiên Đạo Cân Bằng,Göksel Dao'nun Dengesi,event,celestial,SR,วิถีสวรรค์สมดุล
+天道均衡,天道均衡,Heavenly Dao Balance,天道均衡,Thiên Đạo Cân Bằng,Göksel Dao'nun Dengesi,event,celestial,SR,เต๋าสวรรค์สมดุล
 劫数将至,劫數將至,Tribulation Approaches,劫數將至,Kiếp Số Sắp Đến,Yaklaşan Felaket,event,celestial,SR,เคราะห์ร้ายใกล้มาถึง
 灵气复苏,靈氣復甦,Spiritual Energy Revival,靈氣復甦,Linh Khí Phục Tô,Qi'nin Canlanışı,event,celestial,SSR,ลมปราณฟื้นคืน
 灵气枯竭,靈氣枯竭,Spiritual Energy Depletion,靈氣枯竭,Linh Khí Khô Kiệt,Qi'nin Tükenişi,event,celestial,R,ลมปราณเหือดแห้ง
@@ -178,7 +178,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 阴阳交泰,陰陽交泰,Yin-Yang Harmony,陰陽交泰,Âm Dương Giao Thái,Yin ile Yang'ın Kavuşması,event,celestial,R,หยินหยางสมดุล
 杀劫降临,殺劫降臨,Killing Tribulation Descends,殺劫降臨,Sát Kiếp Giáng Lâm,Kıyım Felaketi,event,celestial,SR,เคราะห์สังหารมาเยือน
 太平盛世,太平盛世,Era of Great Peace,太平盛世,Thái Bình Thịnh Thế,Barış Çağı,event,celestial,R,ยุคสุขสงบร่มเย็น
-气运加身,氣運加身,Fortune Bestowed,氣運加身,Khí Vận Gia Thân,Şansla Sarılmak,event,celestial,R,ดวงชะตาคุ้มครอง
+气运加身,氣運加身,Fortune Bestowed,氣運加身,Khí Vận Gia Thân,Şansla Sarılmak,event,celestial,R,โชควาสนาคุ้มครอง
 血月当空,血月當空,Blood Moon Rises,血月當空,Huyết Nguyệt Đương Không,Gökte Kan Ayı,event,celestial,SR,ดวงจันทร์สีเลือด
 飞升之门,飛昇之門,Gate of Ascension,飛昇之門,Phi Thăng Chi Môn,Yükseliş Kapısı,event,celestial,SSR,ประตูทะยานสู่สวรรค์
 法则显化,法則顯化,Laws Manifest,法則顯化,Pháp Tắc Hiển Hóa,Yasaların Belirişi,event,celestial,SSR,กฎสวรรค์สำแดง
@@ -256,7 +256,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 矿工,礦工,Miner,礦工,Khoáng Công,Madenci,persona,advanced,Bonus to mining,คนขุดแร่
 苟,苟,Cautious,苟,Cẩu,Göze Batmayan,persona,advanced,Extremely risk-averse,ขี้ระวัง
 穿越者,穿越者,Transmigrator,穿越者,Xuyên Việt Giả,Başka Dünyadan Gelen,persona,legendary,From modern world,ผู้ข้ามภพ
-气运之子,氣運之子,Child of Destiny,氣運之子,Khí Vận Chi Tử,Talihin Çocuğu,persona,legendary,Heaven's chosen one,บุตรแห่งดวงชะตา
+气运之子,氣運之子,Child of Destiny,氣運之子,Khí Vận Chi Tử,Talihin Çocuğu,persona,legendary,Heaven's chosen one,บุตรแห่งโชควาสนา
 重生者,重生者,Reborn,重生者,Trọng Sinh Giả,Yeniden Doğan,persona,legendary,Lived a previous life,ผู้เกิดใหม่
 福缘深厚,福緣深厚,Blessed,福緣深厚,Phúc Duyên Thâm Hậu,Kısmeti Bol,persona,legendary,Natural good fortune,บุญวาสนาหนาแน่น
 剑修,劍修,Sword Cultivator,劍修,Kiếm Tu,Kılıç Yetişimcisi,persona,weapon,Sword specialist,ผู้บำเพ็ญกระบี่
@@ -428,7 +428,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 丹药,丹藥,Elixir,丹薬,Đan Dược,İksir,item,,Also: Pill - Medicine,โอสถ
 法宝,法寶,Artifact,法宝,Pháp Bảo,Hazine,item,,Magical treasure,สมบัติวิเศษ
 兵器,兵器,Weapon,武器,Binh Khí,Silah,item,,,อาวุธ
-功法,功法,Cultivation Technique,功法,Công Pháp,Teknik,item,,Also: Art - Manual,วิชาบำเพ็ญ
+功法,功法,Cultivation Technique,功法,Công Pháp,Teknik,item,,Also: Art - Manual,เคล็ดวิชา
 辅助装备,輔助裝備,Auxiliary Equipment,補助装備,Trang Bị Phụ Trợ,Yardımcı Ekipman,item,,Accessories,อุปกรณ์เสริม
 吐纳,吐納,Respire,吐納,Thổ Nạp,Qi Soluma,action,solo,Gain experience,ฝึกลมหายใจ
 突破,突破,Breakthrough,突破,Đột Phá,Atılım,action,solo,Advance realm,ทะลวงขั้น
@@ -558,7 +558,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 情绪,情緒,Emotion,感情,Cảm Xúc,Duygu,ui,,,อารมณ์
 当前思考,當前思考,Current Thoughts,現在の思考,Suy Nghĩ Hiện Tại,Aklındaki,ui,,,ความคิดปัจจุบัน
 特质,特質,Traits,特質,Đặc Chất,Özellikler,ui,,Also: Persona,อุปนิสัย
-功法与装备,功法與裝備,Techniques & Equipment,功法と装備,Công Pháp Và Trang Bị,Teknik ve Ekipman,ui,,,วิชาบำเพ็ญและอุปกรณ์
+功法与装备,功法與裝備,Techniques & Equipment,功法と装備,Công Pháp Và Trang Bị,Teknik ve Ekipman,ui,,,เคล็ดวิชาและอุปกรณ์
 长期目标,長期目標,Long-term Objective,長期目標,Mục Tiêu Dài Hạn,Uzun Vadeli Hedef,ui,,,เป้าหมายระยะยาว
 短期目标,短期目標,Short-term Objective,短期目標,Mục Tiêu Ngắn Hạn,Kısa Vadeli Hedef,ui,,,เป้าหมายระยะสั้น
 设定目标,設定目標,Set Objective,目標設定,Đặt Mục Tiêu,Hedef Koy,ui,,,ตั้งเป้าหมาย
