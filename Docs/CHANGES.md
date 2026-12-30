@@ -13,7 +13,7 @@ in the same commit, so this page always answers "what is ours?".
 
 | File | Since | What changed |
 |---|---|---|
-| `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column (10th col) — 567/567 terms; **v2** (Phase 2b): 24 rows revised from real Thai novel corpora (R1: กลั่นลมปราณ, ทะลวงขั้น + 9 derived, จิตมาร ×3, สัตว์อสูร ×2, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ; R2: ศิษย์สายใน/นอก, เคล็ดวิชา ×2, โชควาสนา ×2, เต๋าสวรรค์); existing 9 columns untouched — draft for owner approval |
+| `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column (10th col) — 567/567 terms; **v2** (Phase 2b): 25 rows revised from real Thai novel corpora (R1: กลั่นลมปราณ, ทะลวงขั้น + 9 derived, จิตมาร ×3, สัตว์อสูร ×2, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ; R2: ศิษย์สายใน/นอก, เคล็ดวิชา ×2, โชควาสนา ×2, เต๋าสวรรค์; v2c: 焚诀 -> คัมภีร์เพลิงผลาญ); existing 9 columns untouched — draft for owner approval |
 | `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset |
 | `src/web/src/main.ts` | 2026-12-30 (Phase 3) | import `@fontsource-variable/noto-sans-thai` before `style.css` |
 | `src/web/index.html` | 2026-12-30 (Phase 3) | `lang` `en` → `zh-CN` (matches default locale); favicon `./vite.svg` → `./favicon.ico` |
