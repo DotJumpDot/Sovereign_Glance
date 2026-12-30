@@ -5,6 +5,10 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Space toggles pause + control-button a11y (Phase 3c):
+  `useGameControl` Space shortcut guarded for typing/controls/menu;
+  pause/menu buttons get aria labels + `aria-keyshortcuts="Space"`;
+  pause indicator is `role="status"` with a pulsing dot.
 - 2026-12-30 — UX polish II (Phase 3b):
   - Thai map labels: `th` is a compact-script locale (long Thai region
     names no longer truncated at 16 chars), canvas text uses the bundled

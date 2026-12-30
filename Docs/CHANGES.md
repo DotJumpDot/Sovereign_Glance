@@ -53,6 +53,9 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/__tests__/components/StatusWidget.test.ts` | 2026-12-30 (Phase 3b) | keyboard-operability test (9 tests) |
 | `src/web/src/__tests__/components/game/roleplay/RoleplayViews.test.ts` | 2026-12-30 (Phase 3b) | i18n plugin for the history mount + localized fallback speaker-label test (8 tests) |
 | `src/web/src/__tests__/composables/useLlmAndAvatarDetailPanels.test.ts` | 2026-12-30 (Phase 3b) | localized rank label + localized "None" effects test (10 tests) |
+| `src/web/src/composables/useGameControl.ts` | 2026-12-30 (Phase 3c) | Space toggles pause/resume (only when initialized, menu closed, target is not an input/textarea/select/button/link/contenteditable, no modifier/repeat; `preventDefault`); Escape unchanged |
+| `src/web/src/App.vue` | 2026-12-30 (Phase 3c) | pause button `aria-label` + `aria-keyshortcuts="Space"`; menu button gets `title`/`aria-label` (`ui.system_menu`); pause indicator `role="status" aria-live="polite"` + pulsing dot on `.pause-text::before` (`pause-pulse` keyframes) |
+| `src/web/src/__tests__/composables/useGameControl.test.ts` | 2026-12-30 (Phase 3c) | +2 Space shortcut tests (10 total) |
 
 ## Bumping the pin
 

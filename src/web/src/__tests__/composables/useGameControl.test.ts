@@ -123,8 +123,7 @@ describe('useGameControl', () => {
     wrapper.unmount()
   })
 
-  it('resumes backend after websocket reconnect when game is active and not manually paused', async () => {
-    const resumeSpy = vi.spyOn(systemStore, 'resume').mockResolvedValue(undefined)
+  it('resumes backend after websocket reconnect when game is active and not manually paused', async () => {    const resumeSpy = vi.spyOn(systemStore, 'resume').mockResolvedValue(undefined)
     const { component, gameInitialized, showMenu } = createTestComponent()
     gameInitialized.value = true
     showMenu.value = false
@@ -153,6 +152,47 @@ describe('useGameControl', () => {
     await Promise.resolve()
 
     expect(resumeSpy).not.toHaveBeenCalled()
+    wrapper.unmount()
+  })
+
+  it('toggles pause on Space when initialized, off-menu and not typing', () => {
+    const togglePauseSpy = vi.spyOn(systemStore, 'togglePause').mockResolvedValue(undefined)
+    const { component, gameInitialized } = createTestComponent()
+    gameInitialized.value = true
+    const wrapper = mount(component)
+
+    const evt = new KeyboardEvent('keydown', { key: ' ', code: 'Space', cancelable: true })
+    wrapper.vm.handleKeydown(evt)
+
+    expect(togglePauseSpy).toHaveBeenCalledTimes(1)
+    expect(evt.defaultPrevented).toBe(true)
+    wrapper.unmount()
+  })
+
+  it('ignores Space before init, in menu, while typing, on controls, or with modifiers', () => {
+    const togglePauseSpy = vi.spyOn(systemStore, 'togglePause').mockResolvedValue(undefined)
+    const { component, gameInitialized, showMenu } = createTestComponent()
+    const wrapper = mount(component)
+
+    wrapper.vm.handleKeydown(new KeyboardEvent('keydown', { key: ' ', code: 'Space' }))
+
+    gameInitialized.value = true
+    showMenu.value = true
+    wrapper.vm.handleKeydown(new KeyboardEvent('keydown', { key: ' ', code: 'Space' }))
+    showMenu.value = false
+
+    const inputEvt = new KeyboardEvent('keydown', { key: ' ', code: 'Space' })
+    Object.defineProperty(inputEvt, 'target', { value: document.createElement('input') })
+    wrapper.vm.handleKeydown(inputEvt)
+
+    const buttonEvt = new KeyboardEvent('keydown', { key: ' ', code: 'Space' })
+    Object.defineProperty(buttonEvt, 'target', { value: document.createElement('button') })
+    wrapper.vm.handleKeydown(buttonEvt)
+
+    wrapper.vm.handleKeydown(new KeyboardEvent('keydown', { key: ' ', code: 'Space', ctrlKey: true }))
+    wrapper.vm.handleKeydown(new KeyboardEvent('keydown', { key: ' ', code: 'Space', repeat: true }))
+
+    expect(togglePauseSpy).not.toHaveBeenCalled()
     wrapper.unmount()
   })
 })

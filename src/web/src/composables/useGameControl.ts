@@ -44,6 +44,15 @@ export function useGameControl(options: UseGameControlOptions) {
     systemStore.resume().catch((e) => logError('GameControl resume after reconnect', e))
   })
 
+  // Inputs/buttons keep their own Space/Enter semantics — never hijack them.
+  function isFocusableControlTarget(target: EventTarget | null): boolean {
+    if (!(target instanceof HTMLElement)) return false
+    if (target.isContentEditable) return true
+    const tag = target.tagName
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return true
+    return target.closest('button, a, [role="button"], [role="textbox"], [role="combobox"]') !== null
+  }
+
   // 快捷键处理
   function handleKeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
@@ -58,6 +67,16 @@ export function useGameControl(options: UseGameControlOptions) {
           options.openGameMenu()
         }
       }
+      return
+    }
+
+    // Space: pause/resume while the world is running (not in menu, not typing).
+    if (e.key === ' ' || e.code === 'Space') {
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return
+      if (!options.gameInitialized.value || options.showMenu.value) return
+      if (isFocusableControlTarget(e.target)) return
+      e.preventDefault()
+      toggleManualPause()
     }
   }
 

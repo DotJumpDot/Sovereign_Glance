@@ -224,7 +224,14 @@ watch(sidebarWidth, width => {
                 <!-- 顶部控制栏 -->
                 <div class="top-controls">
                   <!-- 暂停/播放按钮 -->
-                  <button class="control-btn pause-toggle" @click="toggleManualPause" :title="isManualPaused ? t('game.controls.resume') : t('game.controls.pause')">
+                  <button
+                    class="control-btn pause-toggle"
+                    type="button"
+                    :aria-label="isManualPaused ? t('game.controls.resume') : t('game.controls.pause')"
+                    aria-keyshortcuts="Space"
+                    @click="toggleManualPause"
+                    :title="isManualPaused ? t('game.controls.resume') : t('game.controls.pause')"
+                  >
                     <span
                       class="control-btn-icon"
                       :style="{ '--icon-url': `url(${isManualPaused ? playIcon : pauseIcon})` }"
@@ -233,7 +240,13 @@ watch(sidebarWidth, width => {
                   </button>
 
                   <!-- 菜单按钮 -->
-                  <button class="control-btn menu-toggle" @click="openGameMenu()">
+                  <button
+                    class="control-btn menu-toggle"
+                    type="button"
+                    :title="t('ui.system_menu')"
+                    :aria-label="t('ui.system_menu')"
+                    @click="openGameMenu()"
+                  >
                     <span
                       class="control-btn-icon"
                       :style="{ '--icon-url': `url(${menuIcon})` }"
@@ -243,7 +256,7 @@ watch(sidebarWidth, width => {
                 </div>
 
                 <!-- 暂停状态提示 -->
-                <div v-if="isManualPaused" class="pause-indicator">
+                <div v-if="isManualPaused" class="pause-indicator" role="status" aria-live="polite">
                   <div class="pause-text">{{ t('game.controls.paused') }}</div>
                 </div>
 
@@ -409,6 +422,9 @@ watch(sidebarWidth, width => {
 }
 
 .pause-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   background: rgba(0, 0, 0, 0.6);
   color: #fff;
   padding: 6px 16px;
@@ -417,6 +433,28 @@ watch(sidebarWidth, width => {
   letter-spacing: 2px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(4px);
+}
+
+.pause-text::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e8ca8f;
+  animation: pause-pulse 1.8s var(--ease-in-out) infinite;
+}
+
+@keyframes pause-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(232, 202, 143, 0.5);
+  }
+  50% {
+    opacity: 0.55;
+    box-shadow: 0 0 0 5px rgba(232, 202, 143, 0);
+  }
 }
 
 .roleplay-pause-indicator {
