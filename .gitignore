@@ -10,6 +10,12 @@ secrets/
 node_modules/
 .pnp/
 
+# Python (root venv + tool caches; src/ carries upstream's own .gitignore)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
 # Build output
 dist/
 build/
