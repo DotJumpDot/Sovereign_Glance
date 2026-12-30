@@ -45,6 +45,12 @@
       "label": "Türkçe",
       "html_lang": "tr",
       "enabled": true
+    },
+    {
+      "code": "th-TH",
+      "label": "ไทย",
+      "html_lang": "th",
+      "enabled": true
     }
   ]
 }

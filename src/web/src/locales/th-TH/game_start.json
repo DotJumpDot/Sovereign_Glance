@@ -1,0 +1,35 @@
+{
+  "title": "Start Game",
+  "description": "Configure initial world state. Note: These settings cannot be changed once the game starts.",
+  "labels": {
+    "map": "World Map",
+    "init_npc_num": "Initial Cultivators",
+    "sect_num": "Active Sects",
+    "new_npc_rate": "Monthly New Cultivator Rate",
+    "world_lore": "Worldview and History",
+    "world_secret": "World Secret",
+    "test_mode": "Test Mode"
+  },
+  "tips": {
+    "sect_num": "Sect number should be less than half of initial cultivators.",
+    "test_mode": "For testing features and the overall game flow only. No real LLM is called; AI results use built-in rules."
+  },
+  "placeholders": {
+    "world_lore": "Describe the cultivation system, moral alignment, sect ecosystem, and regional flavor first, then add major historical eras and events. Enabling this uses the LLM and noticeably increases initialization time. (Optional)"
+  },
+  "options": {
+    "test_mode": "Enable rule-based test mode"
+  },
+  "actions": {
+    "start": "Start"
+  },
+  "messages": {
+    "load_failed": "Failed to load configuration",
+    "start_success": "Configuration saved, initializing world...",
+    "start_failed": "Failed to start game"
+  },
+  "fallback_map": {
+    "name": "Central Nine Provinces",
+    "desc": ""
+  }
+}

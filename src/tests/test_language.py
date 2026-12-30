@@ -22,6 +22,15 @@ class TestLanguage:
         assert language_manager.current == default_locale
         assert str(language_manager) == default_locale
 
+    def test_space_separated_names_by_locale(self):
+        """Thai (th) writes a full name connected like zh/ja/ko; Latin-script locales use spaces."""
+        from src.i18n.locale_registry import uses_space_separated_names
+        assert uses_space_separated_names("zh-CN") is False
+        assert uses_space_separated_names("ja-JP") is False
+        assert uses_space_separated_names("th-TH") is False
+        assert uses_space_separated_names("en-US") is True
+        assert uses_space_separated_names("fr-FR") is True
+
     def test_language_manager_switch(self):
         """测试语言切换"""
         target_locale = get_fallback_locale()

@@ -1,0 +1,16 @@
+{
+  "year": "Y",
+  "month": "M",
+  "none": "None",
+  "loading": "Loading...",
+  "detail": "Detail",
+  "version": "Version",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "refresh": "Refresh",
+  "error": "Error",
+  "success": "Success",
+  "app_title": "Cultivation World Simulator",
+  "world": "World",
+  "list_separator": ", "
+}

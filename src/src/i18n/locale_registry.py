@@ -126,4 +126,5 @@ def get_html_lang(locale_code: str | None) -> str:
 
 def uses_space_separated_names(locale_code: str | None) -> bool:
     html_lang = get_html_lang(locale_code).lower()
-    return not html_lang.startswith(("zh", "ja", "ko"))
+    # Thai editions write a full name as one word (e.g. หานลี่), like zh/ja/ko.
+    return not html_lang.startswith(("zh", "ja", "ko", "th"))

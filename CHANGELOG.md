@@ -5,6 +5,14 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — th-TH locale skeleton (Phase 4):
+  - registry.json: th-TH entry (ไทย / html_lang th / enabled)
+  - static/locales/th-TH from en-US (60 modules, 27 game_configs_modules,
+    29 templates, 4 game_configs) + LC_MESSAGES built; web locales 12 JSON
+  - name CSVs from zh-CN names: 1116 given (100% pinyin match) + 98
+    surnames (83 single, 15 compound) via pongcool Mandarin→Thai rules
+  - uses_space_separated_names: th connected; new unit test
+  - Tool/thai-glossary/pinyin_to_thai.py + make_name_csvs.py
 - 2026-12-30 — Thai glossary v2c: 焚诀 -> คัมภีร์เพลิงผลาญ (attested ด้านเพลิงผลาญ rendering, R3).
 - 2026-12-30 — Thai research reports published (R1/R2/R3) + R3 rules
   in THAI_STYLE: full names written as one Thai word (หานลี่, เซียวเหยียน,

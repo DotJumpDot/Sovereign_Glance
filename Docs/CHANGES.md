@@ -14,6 +14,11 @@ in the same commit, so this page always answers "what is ours?".
 | File | Since | What changed |
 |---|---|---|
 | `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column (10th col) — 567/567 terms; **v2** (Phase 2b): 25 rows revised from real Thai novel corpora (R1: กลั่นลมปราณ, ทะลวงขั้น + 9 derived, จิตมาร ×3, สัตว์อสูร ×2, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ; R2: ศิษย์สายใน/นอก, เคล็ดวิชา ×2, โชควาสนา ×2, เต๋าสวรรค์; v2c: 焚诀 -> คัมภีร์เพลิงผลาญ); existing 9 columns untouched — draft for owner approval |
+| `src/static/locales/registry.json` | 2026-12-30 (Phase 4) | add `th-TH` locale entry (ไทย, html_lang `th`, enabled) |
+| `src/static/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | th-TH locale dir — 60 modules, 27 game_configs_modules, 29 templates, 4 game_configs + LC_MESSAGES (build_mo); skeleton from en-US, translated in the next commit |
+| `src/web/src/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | 12 JSON files, keys = en-US |
+| `src/src/i18n/locale_registry.py` | 2026-12-30 (Phase 4) | `uses_space_separated_names`: `th` connected like zh/ja/ko |
+| `src/tests/test_language.py` | 2026-12-30 (Phase 4) | +`test_space_separated_names_by_locale` |
 | `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset |
 | `src/web/src/main.ts` | 2026-12-30 (Phase 3) | import `@fontsource-variable/noto-sans-thai` before `style.css` |
 | `src/web/index.html` | 2026-12-30 (Phase 3) | `lang` `en` → `zh-CN` (matches default locale); favicon `./vite.svg` → `./favicon.ico` |
