@@ -1,0 +1,30 @@
+[MESSAGES CONTROL]
+# Disable specific warnings that are acceptable in this codebase context:
+# - broad-exception-caught: We catch general exceptions for graceful fallbacks
+# - import-outside-toplevel: Used for lazy loading in auto-discovery system
+# - logging-fstring-interpolation: f-strings in logging are acceptable
+# - invalid-name: Variable naming follows project conventions
+disable=broad-exception-caught,import-outside-toplevel,logging-fstring-interpolation,invalid-name
+
+[DESIGN]
+# Maximum number of arguments for function / method
+max-args=10
+
+# Maximum number of positional arguments for function / method
+max-positional-arguments=6
+
+# Maximum number of locals for function / method body
+max-locals=25
+
+# Maximum number of return statements in function / method body
+max-returns=6
+
+# Maximum number of branch for function / method body
+max-branches=15
+
+# Maximum number of statements in function / method body
+max-statements=50
+
+[FORMAT]
+# Maximum number of characters on a single line
+max-line-length=120

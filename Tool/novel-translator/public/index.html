@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novel Lock · แปลนิยายด้วย AI แบบชื่อไม่เพี้ยน</title>
+  <meta name="description" content="แปลนิยายจีน ญี่ปุ่น เกาหลี อังกฤษ เวียดนาม เป็นไทยทีละหลายตอน ด้วย AI ฟรี ล็อกชื่อตัวละคร สถานที่ วิชา ไม่ให้เพี้ยน ขัดเกลาสำนวน และส่งออก .docx / .epub">
+  <meta property="og:title" content="Novel Lock · แปลนิยายด้วย AI แบบชื่อไม่เพี้ยน">
+  <meta property="og:description" content="ล็อกชื่อตัวละคร สถานที่ วิชา ด้วยอภิธานศัพท์ แปลทีละหลายตอน ใช้ Gemini ฟรีได้">
+  <meta property="og:image" content="/og.png">
+  <meta name="theme-color" content="#171512">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" data-action="home" aria-label="หน้าแรก">
+      <svg class="seal" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1d1a17"/><path d="M23 30v-7a9 9 0 0 1 18 0v7" fill="none" stroke="#f8f5ef" stroke-width="4.5" stroke-linecap="round"/><path d="M9 30.5q12-4.5 23 1.5v21q-11-6-23-1.5z" fill="#b42318"/><path d="M55 30.5q-12-4.5-23 1.5v21q11-6 23-1.5z" fill="#d64a33"/><circle cx="32" cy="40" r="3.4" fill="#1d1a17"/><path d="M30.4 41.5h3.2l.9 6.5h-5z" fill="#1d1a17"/></svg>
+      <span><b>Novel Lock</b><small>แปลนิยาย ชื่อไม่เพี้ยน</small></span>
+    </a>
+    <div class="top-project" id="topProject"></div>
+    <button class="ai-pill" id="aiPill" data-action="view" data-view="ai" type="button"></button>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-action="view" data-view="home" type="button">หน้าแรก</button>
+    <button data-action="view" data-view="chapters" type="button">ตอน</button>
+    <button data-action="view" data-view="book" type="button">อ่าน</button>
+    <button data-action="view" data-view="settings" type="button">ตั้งค่าเรื่อง</button>
+    <button data-action="view" data-view="export" type="button">ส่งออก</button>
+    <button data-action="view" data-view="ai" type="button">ตั้งค่า AI</button>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+  <div class="runner" id="runner" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="foot">
+    ทุกอย่างเก็บในเครื่องคุณเท่านั้น · key ส่งตรงไปที่ผู้ให้บริการ AI
+  </footer>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

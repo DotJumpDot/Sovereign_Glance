@@ -1,0 +1,24 @@
+[project]
+name = "kien-thai-evals"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pythainlp>=5.3.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-xdist>=3.8.0",
+    "pyyaml>=6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+markers = [
+    "generate: invokes a real backend (claude/codex) to produce artifacts.",
+    "evaluate: reads artifacts from latest iteration and grades them.",
+    "recall: feeds known-bad examples through the audit pass; costly, opt-in.",
+]
+addopts = "-m 'not generate and not evaluate and not recall'"

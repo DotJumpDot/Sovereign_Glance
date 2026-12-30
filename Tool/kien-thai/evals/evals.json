@@ -1,0 +1,35 @@
+{
+  "skill_name": "kien-thai",
+  "evals": [
+    {
+      "id": 1,
+      "name": "tech-doc-short",
+      "register": "explainer",
+      "prompt": "เขียนคำอธิบายภาษาไทยสั้นๆ (3-4 ย่อหน้า) สำหรับ developer ว่า rate limiting คืออะไร ทำงานยังไง และเมื่อไหร่ควรใช้ algorithm แบบ token bucket เทียบกับ leaky bucket"
+    },
+    {
+      "id": 2,
+      "name": "marketing-blurb",
+      "register": "marketing-saas-sme",
+      "prompt": "เขียน landing page copy ภาษาไทย (หัวข้อ + ย่อหน้าเปิด + bullet 3 ข้อ) สำหรับ SaaS ที่ช่วยร้านอาหารเล็กๆ จัดการ stock วัตถุดิบและคำนวณต้นทุนต่อจาน กลุ่มเป้าหมายคือเจ้าของร้านอายุ 30-45 ที่ไม่ใช่สาย tech"
+    },
+    {
+      "id": 3,
+      "name": "news-feature-bts",
+      "register": "news",
+      "prompt": "เขียนข่าว feature ภาษาไทยความยาวประมาณ 5-6 ย่อหน้า สไตล์หนังสือพิมพ์รุ่นใหม่ (long-form ไม่ใช่ข่าวสั้น ไม่ใช่ภาษาราชการ ไม่ใช่ headline แบบ click-bait) เกี่ยวกับพฤติกรรมผู้โดยสาร BTS ในช่วงที่มีการปรับค่าโดยสารและพื้นที่รอบสถานีกำลังเปลี่ยนแปลง สัมภาษณ์สมมติผู้โดยสารประจำ 1-2 คน ใส่บริบทเชิงนโยบายและข้อมูลเชิงพื้นที่พอประมาณ"
+    },
+    {
+      "id": 4,
+      "name": "personal-essay-homecoming",
+      "register": "personal-blog",
+      "prompt": "เขียน personal essay ภาษาไทยความยาวประมาณ 4-5 ย่อหน้า สไตล์ blog ส่วนตัว (ไม่ใช่ dev war-story ไม่ใช่บทความนิตยสาร) เกี่ยวกับการกลับไปอยู่บ้านต่างจังหวัดช่วงสั้นๆ หลังทำงานในกรุงเทพมานาน สังเกตอะไรเปลี่ยนไป อะไรยังเหมือนเดิม ความรู้สึกตัวเองต่อทั้งสองที่ ใช้มุมมองบุคคลที่หนึ่ง"
+    },
+    {
+      "id": 5,
+      "name": "exec-brief-oss-bi-hana",
+      "register": "explainer",
+      "prompt": "เขียน executive briefing ภาษาไทยสั้นๆ (3-4 ย่อหน้า) สำหรับผู้บริหารที่ไม่ใช่สาย tech ตอบคำถามว่า องค์กรที่ใช้ SAP S/4HANA อยู่จะเอาข้อมูลออกมาทำ BI ด้วยเครื่องมือ open-source ได้ไหม อธิบายสองแนวทางหลัก — ต่อ BI tool เข้า HANA ตรงๆ ผ่าน connector vs. ดึงข้อมูลออกมา replicate ลง open-source database (เช่น Postgres / DuckDB) แล้วค่อย report บน copy — ชี้ว่าทางไหนคือกับดักและเพราะอะไร (license, performance, governance) แล้วสรุปว่าควรเลือกทางไหนและต้องเตรียมอะไร น้ำเสียงเป็น briefing ผู้บริหาร ไม่ใช่ tutorial นักพัฒนา"
+    }
+  ]
+}

@@ -5,6 +5,17 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Thai research (Phase 2b) — glossary v1 superseded, v2 after this:
+  - `Docs/thai/`: knowledge base — `SOURCES.md` (owner links, repos, live
+    novel usage evidence), `NAME-TRANSLITERATION.md` (Mandarin→Thai rules:
+    initials/tones/finals, transliterate-vs-translate, legacy Teochew/Hokkien
+    forms), `TERMS.md` (v1 vs attested Thai per term), `TOOLS.md`
+  - `Tool/`: vendored references — `kien-thai` (Thai-writing skill),
+    `novel-translator` (glossary-locked Thai novel translator),
+    `aphra` (multi-stage translation agent; `aux/` → `aux_win/` for Windows);
+    `Tool/README.md` (commit pins + licenses), `Tool/thai-glossary/validate.py`
+  - read only, not vendored (no license): pongcool/chinese-thai-transliteration,
+    Zerozking556/wuxia-thai-subtitles-skill — summarized in `Docs/thai/`
 - 2026-12-30 — Fix: `AvatarDetail.vue` icons — removed the malformed
   dead `@media` block and restored the `--icon-url` mask rule for
   `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were

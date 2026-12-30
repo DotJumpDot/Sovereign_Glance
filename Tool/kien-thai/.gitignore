@@ -1,0 +1,39 @@
+# ACE-managed — do not edit this block.
+# Managed by ACE. See https://github.com/ace-rs/ace
+.agents/agents
+.agents/commands
+.agents/rules
+.agents/skills
+.claude/agents
+.claude/commands
+.claude/rules
+.claude/skills
+.opencode/agents
+.opencode/commands
+.opencode/rules
+.opencode/skills
+.pi/agents
+.pi/commands
+.pi/rules
+.pi/skills
+ace.local.toml
+# end ACE
+# Eval outputs (LLM-generated, regenerable) live under iteration-N/<eval>/.
+# Iteration meta files (feedback.md etc.) at the iteration-N root stay tracked.
+workspace/iteration-*/*/
+workspace/recall-report.md
+workspace/probes/
+
+# Corpus prose may contain third-party copyrighted material. Only the index
+# (corpus/README.md) and resume protocol (corpus/RESUME.md) are tracked.
+corpus/curated/
+corpus/raw/
+
+.venv/
+__pycache__/
+.pytest_cache/
+
+# ACE session trail + agent logs (ace-save, ace-connect, ace-afk).
+/.ace/
+
+.claude
