@@ -5,6 +5,9 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Number tween (Phase 3): `useTweenedNumber` composable
+  (+6 tests) applied to the avatar stats grid (luck, spirit stones, sect
+  contribution, battle strength) with `tabular-nums`.
 - 2026-12-30 — Event stream slide-in + i18n cleanups (Phase 3):
   - `EventStreamList`: row `event-row-in` animation; hardcoded `世界` →
     `common.world`; separator `、` → `common.list_separator`

@@ -36,6 +36,9 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/locales/<lang>/common.json` (all 7) | 2026-12-30 (Phase 3) | add `world`, `list_separator` keys |
 | `src/web/src/components/common/LocaleSwitcher.vue` | 2026-12-30 (Phase 3) | short labels: `tr-TR` → `TR`, `th-TH` → `ไทย` |
 | `src/web/src/__tests__/components/game/panels/EventPanel.test.ts` | 2026-12-30 (Phase 3) | fixtures gain `world` / `list_separator` keys |
+| `src/web/src/composables/useTweenedNumber.ts` | 2026-12-30 (Phase 3) | new — rAF ease-out cubic number tween (`duration` 320 ms, reduced-motion aware, onScopeDispose cancel) |
+| `src/web/src/__tests__/composables/useTweenedNumber.test.ts` | 2026-12-30 (Phase 3) | new — 6 tests (fakes `performance` + rAF locally) |
+| `src/web/src/components/game/panels/info/avatar-detail/AvatarStatsGrid.vue` | 2026-12-30 (Phase 3) | tween `luck`, `magic_stone`, `sect_contribution`, `base_battle_strength`; `tabular-nums` on stat values |
 
 ## Bumping the pin
 

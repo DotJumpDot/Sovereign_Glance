@@ -1,16 +1,31 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import type { ComposerTranslation } from 'vue-i18n'
 import type { AvatarDetail, EffectEntity } from '@/types/core'
 import StatItem from '../components/StatItem.vue'
 import { formatHp } from '@/utils/formatters/number'
 import { formatCultivationText } from '@/utils/cultivationText'
+import { useTweenedNumber } from '@/composables/useTweenedNumber'
 
-defineProps<{
+const props = defineProps<{
   data: AvatarDetail
   formattedRanking: string | null
   formatGenderLabel: (gender: string) => string
   t: ComposerTranslation
 }>()
+
+const tweenedLuck = useTweenedNumber(() => props.data.luck)
+const tweenedMagicStone = useTweenedNumber(() => props.data.magic_stone)
+const tweenedSectContribution = useTweenedNumber(() => props.data.sect_contribution ?? 0)
+const tweenedBattleStrength = useTweenedNumber(() => props.data.base_battle_strength)
+
+// Keep fractional source values intact on first render; snapped while tweening.
+const toDisplayNumber = (value: number) => (Number.isInteger(value) ? value : Math.round(value))
+
+const displayLuck = computed(() => toDisplayNumber(tweenedLuck.value))
+const displayMagicStone = computed(() => toDisplayNumber(tweenedMagicStone.value))
+const displaySectContribution = computed(() => toDisplayNumber(tweenedSectContribution.value))
+const displayBattleStrength = computed(() => toDisplayNumber(tweenedBattleStrength.value))
 
 const emit = defineEmits<{
   (e: 'show-detail', item: EffectEntity | undefined): void
@@ -63,11 +78,11 @@ const emit = defineEmits<{
       :value="data.root"
       :on-click="() => emit('show-detail', data.root_detail)"
     />
-    <StatItem :label="t('game.info_panel.avatar.stats.luck')" :value="data.luck" />
-    <StatItem :label="t('game.info_panel.avatar.stats.magic_stone')" :value="data.magic_stone" />
-    <StatItem :label="t('game.info_panel.avatar.stats.sect_contribution')" :value="data.sect_contribution ?? 0" />
+    <StatItem :label="t('game.info_panel.avatar.stats.luck')" :value="displayLuck" />
+    <StatItem :label="t('game.info_panel.avatar.stats.magic_stone')" :value="displayMagicStone" />
+    <StatItem :label="t('game.info_panel.avatar.stats.sect_contribution')" :value="displaySectContribution" />
     <StatItem :label="t('game.info_panel.avatar.stats.appearance')" :value="data.appearance" />
-    <StatItem :label="t('game.info_panel.avatar.stats.battle_strength')" :value="data.base_battle_strength" />
+    <StatItem :label="t('game.info_panel.avatar.stats.battle_strength')" :value="displayBattleStrength" />
     <StatItem
       v-if="formattedRanking"
       :label="t('game.info_panel.avatar.stats.ranking')"
@@ -86,5 +101,9 @@ const emit = defineEmits<{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
   gap: 8px;
+}
+
+.stats-grid :deep(.stat-item > span) {
+  font-variant-numeric: tabular-nums;
 }
 </style>
