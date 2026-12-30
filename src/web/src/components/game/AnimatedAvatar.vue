@@ -1,11 +1,15 @@
 <script setup lang="ts">
 import { useTextures } from './composables/useTextures'
 import { ref, watch, computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 import { Graphics, Rectangle, type TextStyle } from 'pixi.js'
 import type { AvatarSummary } from '../../types/core'
 import { useSharedTicker } from './composables/useSharedTicker'
 import { avatarIdToColor } from '../../utils/eventHelper'
+import { getCanvasFontFamily } from '../../utils/mapStyles'
 import { useAudio } from '../../composables/useAudio'
+
+const { locale } = useI18n()
 
 const props = defineProps<{
   avatar: AvatarSummary
@@ -110,7 +114,7 @@ const drawFallback = (g: Graphics) => {
 }
 
 const nameStyle = computed<TextStyle>(() => ({
-    fontFamily: '"Microsoft YaHei", sans-serif',
+    fontFamily: getCanvasFontFamily(locale.value),
     fontSize: 56,
     fontWeight: 'bold',
     fill: avatarIdToColor(props.avatar.id),

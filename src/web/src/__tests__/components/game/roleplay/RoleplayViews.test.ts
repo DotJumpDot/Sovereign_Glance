@@ -36,6 +36,10 @@ function createRoleplayI18n() {
             idle: {
               hint: '当前仍在上帝视角观察世界。该角色的动作链结束后，会在这里等待你的下一步操作。',
             },
+            fallback: {
+              avatar_name: '角色',
+              counterpart_name: '对方',
+            },
           },
         },
       },
@@ -197,11 +201,28 @@ describe('Roleplay subviews', () => {
           { type: 'command', created_at: 3, text: '第三条' },
         ],
       },
+      global: { plugins: [createRoleplayI18n()] },
     })
 
     expect(wrapper.text()).not.toContain('第一条')
     expect(wrapper.text()).toContain('第二条')
     expect(wrapper.text()).toContain('第三条')
     expect(wrapper.text()).toContain('阴长生')
+  })
+
+  it('uses localized fallback speaker labels when names are missing', () => {
+    const wrapper = mount(RoleplayInteractionHistory, {
+      props: {
+        items: [
+          { type: 'conversation_player', created_at: 1, text: '你好' },
+          { type: 'conversation_assistant', created_at: 2, text: '你也好' },
+        ],
+      },
+      global: { plugins: [createRoleplayI18n()] },
+    })
+
+    const markers = wrapper.findAll('.roleplay-history__marker').map(marker => marker.text())
+    expect(markers).toContain('角色')
+    expect(markers).toContain('对方')
   })
 })

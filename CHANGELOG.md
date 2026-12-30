@@ -5,6 +5,14 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — UX polish II (Phase 3b):
+  - Thai map labels: `th` is a compact-script locale (long Thai region
+    names no longer truncated at 16 chars), canvas text uses the bundled
+    Noto Sans Thai Variable (map labels + avatar names)
+  - leftover Chinese fallbacks fixed: roleplay history markers use the
+    `game.roleplay.fallback.*` keys, rank text uses `game.ranking.rank`,
+    `current_effects` "none" matches the localized `common.none`
+  - status-bar widgets keyboard-operable (role=button, tabindex, Enter/Space)
 - 2026-12-30 — th-TH locale fully translated (Phase 4b):
   - modules 60 files / 1432 entries (1410 Thai + 22 token-only),
     game_configs_modules 27 files / 1120 entries, web JSON 12 files /

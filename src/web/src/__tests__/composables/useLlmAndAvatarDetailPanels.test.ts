@@ -47,6 +47,7 @@ const i18n = createI18n({
       common: {
         confirm: '确认',
         cancel: '取消',
+        none: '无',
       },
       ui: {
         other: '其他',
@@ -111,6 +112,7 @@ const i18n = createI18n({
       game: {
         ranking: {
           heaven: '天榜',
+          rank: '排名',
         },
         info_panel: {
           avatar: {
@@ -377,6 +379,30 @@ describe('useAvatarDetailPanel helpers', () => {
       realm: 'QI_REFINEMENT',
       sect: '',
     })).toEqual([])
+  })
+
+  it('uses the localized rank label and treats the localized none text as no effects', () => {
+    const enI18n = createI18n({
+      legacy: false,
+      locale: 'en-US',
+      messages: {
+        'en-US': {
+          common: { none: 'None' },
+          game: { ranking: { rank: 'Rank', heaven: 'Heaven (Nascent Soul)' } },
+        },
+      },
+    })
+    const panel = mountComposable(() => useAvatarDetailPanel(
+      () => ({ ...avatarData(), current_effects: 'None', ranking: { type: 'heaven', rank: 2 } }),
+      enI18n.global.t,
+      { value: 'en-US' },
+      { refreshDetail: vi.fn(), select: vi.fn() } as any,
+      () => true,
+      vi.fn(),
+    ))
+
+    expect(panel.formattedRanking.value).toBe('Heaven Rank 2')
+    expect(panel.parsedCurrentEffects.value).toEqual([])
   })
 
   it('groups relations, formats rank, and updates objectives', async () => {

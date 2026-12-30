@@ -44,6 +44,15 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/composables/useTweenedNumber.ts` | 2026-12-30 (Phase 3) | new — rAF ease-out cubic number tween (`duration` 320 ms, reduced-motion aware, onScopeDispose cancel) |
 | `src/web/src/__tests__/composables/useTweenedNumber.test.ts` | 2026-12-30 (Phase 3) | new — 6 tests (fakes `performance` + rAF locally) |
 | `src/web/src/components/game/panels/info/avatar-detail/AvatarStatsGrid.vue` | 2026-12-30 (Phase 3) | tween `luck`, `magic_stone`, `sect_contribution`, `base_battle_strength`; `tabular-nums` on stat values |
+| `src/web/src/utils/mapStyles.ts` | 2026-12-30 (Phase 3b) | `usesCompactMapLabels` treats `th` like zh/ja (no 16-char truncation/wrap of Thai region names); new `getCanvasFontFamily(locale)` → Noto Sans Thai Variable first for `th`, YaHei for the rest |
+| `src/web/src/components/game/AnimatedAvatar.vue` | 2026-12-30 (Phase 3b) | avatar name Pixi text uses `getCanvasFontFamily(locale)` (Thai names render in the bundled Thai webfont) |
+| `src/web/src/components/game/roleplay/RoleplayInteractionHistory.vue` | 2026-12-30 (Phase 3b) | Fix: marker fallbacks `'你'`/`'对方'` → `t('game.roleplay.fallback.avatar_name')` / `t('...counterpart_name')` |
+| `src/web/src/composables/useAvatarDetailPanel.ts` | 2026-12-30 (Phase 3b) | Fix: ranking label uses `t('game.ranking.rank')` instead of hardcoded `Rank`; `current_effects` "none" check also matches localized `t('common.none')` |
+| `src/web/src/components/layout/StatusWidget.vue` | 2026-12-30 (Phase 3b) | triggers are keyboard-operable: `role="button"`, `tabindex="0"`, Enter/Space emit `trigger-click` |
+| `src/web/src/__tests__/utils/mapStyles.test.ts` | 2026-12-30 (Phase 3b) | th compact-script + Thai canvas font tests (9 tests) |
+| `src/web/src/__tests__/components/StatusWidget.test.ts` | 2026-12-30 (Phase 3b) | keyboard-operability test (9 tests) |
+| `src/web/src/__tests__/components/game/roleplay/RoleplayViews.test.ts` | 2026-12-30 (Phase 3b) | i18n plugin for the history mount + localized fallback speaker-label test (8 tests) |
+| `src/web/src/__tests__/composables/useLlmAndAvatarDetailPanels.test.ts` | 2026-12-30 (Phase 3b) | localized rank label + localized "None" effects test (10 tests) |
 
 ## Bumping the pin
 

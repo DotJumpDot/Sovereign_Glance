@@ -108,6 +108,26 @@ describe('StatusWidget', () => {
     expect(wrapper.emitted('trigger-click')?.length).toBe(1)
   })
 
+  it('is keyboard-operable (button role, tabindex, Enter/Space)', async () => {
+    const wrapper = mount(StatusWidget, {
+      props: { ...defaultProps, disablePopover: true },
+      global: {
+        directives: {
+          sound: soundDirective,
+        },
+      },
+    })
+
+    const trigger = wrapper.find('.widget-trigger')
+    expect(trigger.attributes('role')).toBe('button')
+    expect(trigger.attributes('tabindex')).toBe('0')
+
+    await trigger.trigger('keydown', { key: 'Enter' })
+    await trigger.trigger('keydown', { key: ' ' })
+
+    expect(wrapper.emitted('trigger-click')?.length).toBe(2)
+  })
+
   it('skips popover when disablePopover is true', () => {
     const wrapper = mount(StatusWidget, {
       props: {

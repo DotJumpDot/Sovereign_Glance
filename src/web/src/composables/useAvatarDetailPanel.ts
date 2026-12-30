@@ -103,7 +103,7 @@ export function useAvatarDetailPanel(
   const currentEffectsText = computed(() => data().current_effects || data()['当前效果'])
   const currentEffectsLines = computed(() => {
     const text = currentEffectsText.value
-    if (!text || text === '无') return []
+    if (!text || text === '无' || text === t('common.none')) return []
     return text.split('\n')
   })
 
@@ -189,7 +189,7 @@ export function useAvatarDetailPanel(
     if (locale.value.startsWith('ja')) {
       return `${listName}${rank}位`
     }
-    return `${listName} Rank ${rank}`
+    return `${listName} ${t('game.ranking.rank')} ${rank}`
   })
 
   const groupedRelations = computed(() => {

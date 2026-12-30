@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
 
 import type { RoleplayInteractionRecordDTO } from '@/types/api'
+
+const { t } = useI18n()
 
 const props = withDefaults(defineProps<{
   items: RoleplayInteractionRecordDTO[]
@@ -40,8 +43,12 @@ function getMarkerText(item: RoleplayInteractionRecordDTO) {
   if (item.type === 'error') return '!'
   if (item.type === 'choice_prompt') return '?'
   if (item.type === 'choice') return '?'
-  if (item.type === 'conversation_player') return props.playerName || '你'
-  if (item.type === 'conversation_assistant') return props.counterpartName || '对方'
+  if (item.type === 'conversation_player') {
+    return props.playerName || t('game.roleplay.fallback.avatar_name')
+  }
+  if (item.type === 'conversation_assistant') {
+    return props.counterpartName || t('game.roleplay.fallback.counterpart_name')
+  }
   if (item.type === 'conversation_summary') return '#'
   if (item.type === 'local_feedback') return '...'
   return '='

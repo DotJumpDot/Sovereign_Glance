@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
+  getCanvasFontFamily,
   getRegionTextMetrics,
   getRegionTextStyle,
   usesCompactMapLabels
@@ -7,11 +8,20 @@ import {
 
 describe('mapStyles', () => {
   describe('usesCompactMapLabels', () => {
-    it('should treat zh and ja as compact-script locales', () => {
+    it('should treat zh, ja and th as compact-script locales', () => {
       expect(usesCompactMapLabels('zh-CN')).toBe(true)
       expect(usesCompactMapLabels('zh-TW')).toBe(true)
       expect(usesCompactMapLabels('ja-JP')).toBe(true)
+      expect(usesCompactMapLabels('th-TH')).toBe(true)
       expect(usesCompactMapLabels('en-US')).toBe(false)
+    })
+  })
+
+  describe('getCanvasFontFamily', () => {
+    it('puts the bundled Thai webfont first for th-TH and keeps YaHei otherwise', () => {
+      expect(getCanvasFontFamily('th-TH')).toBe('"Noto Sans Thai Variable", "Microsoft YaHei", sans-serif')
+      expect(getCanvasFontFamily('zh-CN')).toBe('"Microsoft YaHei", sans-serif')
+      expect(getCanvasFontFamily('en-US')).toBe('"Microsoft YaHei", sans-serif')
     })
   })
 
@@ -67,6 +77,14 @@ describe('mapStyles', () => {
       const style = getRegionTextStyle('city')
       expect(style.fill).toBe('#ccffcc')
       expect(style.fontSize).toBe(70)
+    })
+
+    it('should use the bundled Thai font for th-TH labels', () => {
+      const style = getRegionTextStyle('sect', 'th-TH')
+      expect(style.fontFamily).toBe('"Noto Sans Thai Variable", "Microsoft YaHei", sans-serif')
+      expect(style.fontSize).toBe(64)
+      expect(style.lineHeight).toBe(68)
+      expect(style.stroke).toEqual({ color: '#000000', width: 5, join: 'round' })
     })
 
     it('should return default style for unknown or empty type', () => {

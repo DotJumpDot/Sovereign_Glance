@@ -23,9 +23,13 @@ const emit = defineEmits(['trigger-click'])
     <span
       v-if="disablePopover"
       class="widget-trigger"
+      role="button"
+      tabindex="0"
       :style="{ color: props.color }"
       :title="props.label"
       @click="emit('trigger-click')"
+      @keydown.enter.prevent="emit('trigger-click')"
+      @keydown.space.prevent="emit('trigger-click')"
       v-sound="'open'"
     >
       <span v-if="props.icon" class="widget-icon" :style="{ '--icon-url': `url(${props.icon})` }" aria-hidden="true"></span>
@@ -36,9 +40,13 @@ const emit = defineEmits(['trigger-click'])
       <template #trigger>
         <span
           class="widget-trigger"
+          role="button"
+          tabindex="0"
           :style="{ color: props.color }"
           :title="props.label"
           @click="emit('trigger-click')"
+          @keydown.enter.prevent="emit('trigger-click')"
+          @keydown.space.prevent="emit('trigger-click')"
           v-sound="'open'"
         >
           <span v-if="props.icon" class="widget-icon" :style="{ '--icon-url': `url(${props.icon})` }" aria-hidden="true"></span>
