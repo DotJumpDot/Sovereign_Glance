@@ -1,5 +1,5 @@
 chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,thai
-练气,練氣,Qi Refinement,練気,Luyện Khí,Qi Arıtma,cultivation,realm,First realm - refining qi,หลอมลมปราณ
+练气,練氣,Qi Refinement,練気,Luyện Khí,Qi Arıtma,cultivation,realm,First realm - refining qi,กลั่นลมปราณ
 筑基,築基,Foundation Establishment,築基,Trúc Cơ,Temel Kurma,cultivation,realm,Building the foundation,สร้างฐานราก
 金丹,金丹,Core Formation,結丹,Kim Đan,Altın Çekirdek,cultivation,realm,Forming the golden core,ก่อแก่นทอง
 元婴,元嬰,Nascent Soul,元嬰,Nguyên Anh,Yeni Doğan Ruh,cultivation,realm,Nascent soul emerges,กำเนิดทารกวิญญาณ
@@ -188,7 +188,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 最大寿元,最大壽元,Max Lifespan,最大寿命,Thọ Nguyên Tối Đa,En Uzun Ömür,effect,,extra_max_lifespan,อายุขัยสูงสุด
 兵器熟练度获取,兵器熟練度獲取,Weapon Proficiency Gain,武器熟練度獲得,Nhận Độ Thuần Thục Binh Khí,Silah Ustalığı Kazancı,effect,,extra_weapon_proficiency_gain,การได้รับความชำนาญอาวุธ
 双修经验,雙修經驗,Dual Cultivation Experience,双修経験,Kinh Nghiệm Song Tu,Çift Yetişim Deneyimi,effect,,extra_dual_cultivation_exp,ประสบการณ์บำเพ็ญคู่
-突破成功率,突破成功率,Breakthrough Success Rate,突破成功率,Tỷ Lệ Đột Phá Thành Công,Atılım Başarısı,effect,,extra_breakthrough_success_rate,อัตราความสำเร็จฝ่าขั้น
+突破成功率,突破成功率,Breakthrough Success Rate,突破成功率,Tỷ Lệ Đột Phá Thành Công,Atılım Başarısı,effect,,extra_breakthrough_success_rate,อัตราความสำเร็จทะลวงขั้น
 奇遇概率,奇遇概率,Fortune Probability,奇遇確率,Xác Suất Kỳ Ngộ,Kısmet İhtimali,effect,,extra_fortune_probability,โอกาสพบวาสนา
 霉运概率,黴運概率,Misfortune Probability,厄運確率,Xác Suất Xui Rủi,Talihsizlik İhtimali,effect,,extra_misfortune_probability,โอกาสเคราะห์ร้าย
 采集获取材料,採集獲取材料,Harvest Material Bonus,採集獲得素材,Thưởng Nguyên Liệu Thu Thập,Toplanan Malzeme,effect,,extra_harvest_materials,โบนัสวัสดุเก็บเกี่ยว
@@ -277,7 +277,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 炼丹师,煉丹師,Alchemist,煉丹師,Luyện Đan Sư,Simyacı,persona,profession,Elixir crafting bonus,นักปรุงโอสถ
 炼器师,煉器師,Artificer,煉器師,Luyện Khí Sư,Hazine Dövücü,persona,profession,Weapon crafting bonus,นักหล่อหลอมสมบัติ
 体修,體修,Body Cultivator,體修,Thể Tu,Beden Yetişimcisi,persona,profession,Physical cultivation,ผู้บำเพ็ญกายา
-道侣,道侶,Dao Companion,道侶,Đạo Lữ,Dao Eşi,relation,,Cultivation partner/spouse,คู่บำเพ็ญเต๋า
+道侣,道侶,Dao Companion,道侶,Đạo Lữ,Dao Eşi,relation,,Cultivation partner/spouse,คู่บำเพ็ญ
 师傅,師傅,Master,師傅,Sư Phụ,Usta,relation,,Teacher in cultivation,อาจารย์
 徒弟,徒弟,Disciple,徒弟,Đồ Đệ,Çırak,relation,,Student of a master,ศิษย์
 父母,父母,Parent,父母,Cha Mẹ,Ebeveyn,relation,,,พ่อแม่
@@ -330,7 +330,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 天魔策,天魔策,Heavenly Demon Strategy,天魔策,Thiên Ma Sách,Göksel İblis Kitabı,technique,superior,Underworld King - Demonic technique,กลยุทธ์มารสวรรค์
 冥河真经,冥河真經,Styx River True Scripture,冥河真經,Minh Hà Chân Kinh,Minghe'nin Gerçek Kitabı,technique,superior,Underworld King - Blood technique,คัมภีร์แท้แม่น้ำนรก
 焚诀,焚訣,Burning Scripture,焚訣,Phần Quyết,Yakma Formülü,technique,superior,Crimson Hook - Fire absorption,วิชาเผา
-道心种魔大法,道心種魔大法,Dao Heart Demon Planting Art,道心種魔大法,Đạo Tâm Chủng Ma Đại Pháp,Dao Gönlüne İblis Ekme Büyük Sanatı,technique,superior,Crimson Hook - Mind control,มหาวิธีหว่านมารในใจเต๋า
+道心种魔大法,道心種魔大法,Dao Heart Demon Planting Art,道心種魔大法,Đạo Tâm Chủng Ma Đại Pháp,Dao Gönlüne İblis Ekme Büyük Sanatı,technique,superior,Crimson Hook - Mind control,มหาวิธีหว่านมารในจิตเต๋า
 大衍决,大衍決,Great Derivation Scripture,大衍決,Đại Diễn Quyết,Büyük Türeyiş Formülü,technique,superior,Crimson Hook - Puppet control,วิชาการคำนวณใหญ่
 大乐赋,大樂賦,Great Bliss Rhapsody,大樂賦,Đại Lạc Phú,Büyük Haz Şiiri,technique,superior,Joy Union - Dual cultivation,บทกวีมหาสุข
 天魔舞,天魔舞,Heavenly Demon Dance,天魔舞,Thiên Ma Vũ,Göksel İblis Dansı,technique,superior,Joy Union - Charm technique,ระบำมารสวรรค์
@@ -403,24 +403,24 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 灵眼之泉,靈眼之泉,Spirit Eye Spring,靈眼之泉,Linh Nhãn Chi Tuyền,Ruh Gözü Pınarı,auxiliary,,Core - Cultivation area,น้ำพุตาวิญญาณ
 万魂幡,萬魂幡,Myriad Soul Banner,萬魂幡,Vạn Hồn Phiên,On Bin Ruh Sancağı,auxiliary,,Nascent - Soul devouring,ธงหมื่นวิญญาณ
 神木王鼎,神木王鼎,Divine Wood King Cauldron,神木王鼎,Thần Mộc Vương Đỉnh,Tanrısal Ağaç Kralının Kazanı,auxiliary,,Nascent - Alchemy,เตาไม้เทพราชา
-破境丹,破境丹,Breakthrough Pill,破境丹,Phá Cảnh Đan,Atılım İksiri,elixir,type,For breaking through bottlenecks,โอสถฝ่าขั้น
+破境丹,破境丹,Breakthrough Pill,破境丹,Phá Cảnh Đan,Atılım İksiri,elixir,type,For breaking through bottlenecks,โอสถทะลวงขั้น
 延寿丹,延壽丹,Longevity Pill,延壽丹,Diên Thọ Đan,Ömür Uzatma İksiri,elixir,type,Extends lifespan,โอสถยืดอายุ
 长生丹,長生丹,Longevity Pill,長生丹,Trường Sinh Đan,Uzun Ömür İksiri,elixir,type,Extends lifespan,โอสถยืนชีวิต
 燃血丹,燃血丹,Blood Burning Pill,燃血丹,Nhiên Huyết Đan,Kan Yakma İksiri,elixir,type,Temporary power boost,โอสถเผาเลือด
 疗伤丹,療傷丹,Healing Pill,療傷丹,Liệu Thương Đan,Yara İksiri,elixir,type,Restores HP,โอสถรักษาบาดแผล
 回春丹,回春丹,Rejuvenation Pill,回春丹,Hồi Xuân Đan,Şifa İksiri,elixir,type,Healing over time,โอสถชุบชีวิต
-练气破境丹,練氣破境丹,Qi Refinement Breakthrough Pill,練氣破境丹,Luyện Khí Phá Cảnh Đan,Qi Arıtma Atılım İksiri,elixir,named,Qi Refinement - Breakthrough,โอสถฝ่าขั้นหลอมลมปราณ
-筑基破境丹,築基破境丹,Foundation Breakthrough Pill,築基破境丹,Trúc Cơ Phá Cảnh Đan,Temel Kurma Atılım İksiri,elixir,named,Foundation - Breakthrough,โอสถฝ่าขั้นสร้างฐานราก
-金丹破境丹,金丹破境丹,Core Formation Breakthrough Pill,金丹破境丹,Kim Đan Phá Cảnh Đan,Altın Çekirdek Atılım İksiri,elixir,named,Core - Breakthrough,โอสถฝ่าขั้นก่อแก่นทอง
-练气长生丹,練氣長生丹,Qi Refinement Longevity Pill,練氣長生丹,Luyện Khí Trường Sinh Đan,Qi Arıtma Uzun Ömür İksiri,elixir,named,Qi Refinement - Lifespan,โอสถยืนชีวิตหลอมลมปราณ
+练气破境丹,練氣破境丹,Qi Refinement Breakthrough Pill,練氣破境丹,Luyện Khí Phá Cảnh Đan,Qi Arıtma Atılım İksiri,elixir,named,Qi Refinement - Breakthrough,โอสถทะลวงขั้นกลั่นลมปราณ
+筑基破境丹,築基破境丹,Foundation Breakthrough Pill,築基破境丹,Trúc Cơ Phá Cảnh Đan,Temel Kurma Atılım İksiri,elixir,named,Foundation - Breakthrough,โอสถทะลวงขั้นสร้างฐานราก
+金丹破境丹,金丹破境丹,Core Formation Breakthrough Pill,金丹破境丹,Kim Đan Phá Cảnh Đan,Altın Çekirdek Atılım İksiri,elixir,named,Core - Breakthrough,โอสถทะลวงขั้นก่อแก่นทอง
+练气长生丹,練氣長生丹,Qi Refinement Longevity Pill,練氣長生丹,Luyện Khí Trường Sinh Đan,Qi Arıtma Uzun Ömür İksiri,elixir,named,Qi Refinement - Lifespan,โอสถยืนชีวิตกลั่นลมปราณ
 筑基长生丹,築基長生丹,Foundation Longevity Pill,築基長生丹,Trúc Cơ Trường Sinh Đan,Temel Kurma Uzun Ömür İksiri,elixir,named,Foundation - Lifespan,โอสถยืนชีวิตสร้างฐานราก
 金丹长生丹,金丹長生丹,Core Formation Longevity Pill,金丹長生丹,Kim Đan Trường Sinh Đan,Altın Çekirdek Uzun Ömür İksiri,elixir,named,Core - Lifespan,โอสถยืนชีวิตก่อแก่นทอง
 元婴长生丹,元嬰長生丹,Nascent Soul Longevity Pill,元嬰長生丹,Nguyên Anh Trường Sinh Đan,Yeni Doğan Ruh Uzun Ömür İksiri,elixir,named,Nascent - Lifespan,โอสถยืนชีวิตกำเนิดทารกวิญญาณ
-练气燃血丹,練氣燃血丹,Qi Refinement Blood Burning Pill,練氣燃血丹,Luyện Khí Nhiên Huyết Đan,Qi Arıtma Kan Yakma İksiri,elixir,named,Qi Refinement - Combat,โอสถเผาเลือดหลอมลมปราณ
+练气燃血丹,練氣燃血丹,Qi Refinement Blood Burning Pill,練氣燃血丹,Luyện Khí Nhiên Huyết Đan,Qi Arıtma Kan Yakma İksiri,elixir,named,Qi Refinement - Combat,โอสถเผาเลือดกลั่นลมปราณ
 筑基燃血丹,築基燃血丹,Foundation Blood Burning Pill,築基燃血丹,Trúc Cơ Nhiên Huyết Đan,Temel Kurma Kan Yakma İksiri,elixir,named,Foundation - Combat,โอสถเผาเลือดสร้างฐานราก
 金丹燃血丹,金丹燃血丹,Core Formation Blood Burning Pill,金丹燃血丹,Kim Đan Nhiên Huyết Đan,Altın Çekirdek Kan Yakma İksiri,elixir,named,Core - Combat,โอสถเผาเลือดก่อแก่นทอง
 元婴燃血丹,元嬰燃血丹,Nascent Soul Blood Burning Pill,元嬰燃血丹,Nguyên Anh Nhiên Huyết Đan,Yeni Doğan Ruh Kan Yakma İksiri,elixir,named,Nascent - Combat,โอสถเผาเลือดกำเนิดทารกวิญญาณ
-练气回春丹,練氣回春丹,Qi Refinement Rejuvenation Pill,練氣回春丹,Luyện Khí Hồi Xuân Đan,Qi Arıtma Şifa İksiri,elixir,named,Qi Refinement - Healing,โอสถชุบชีวิตหลอมลมปราณ
+练气回春丹,練氣回春丹,Qi Refinement Rejuvenation Pill,練氣回春丹,Luyện Khí Hồi Xuân Đan,Qi Arıtma Şifa İksiri,elixir,named,Qi Refinement - Healing,โอสถชุบชีวิตกลั่นลมปราณ
 筑基回春丹,築基回春丹,Foundation Rejuvenation Pill,築基回春丹,Trúc Cơ Hồi Xuân Đan,Temel Kurma Şifa İksiri,elixir,named,Foundation - Healing,โอสถชุบชีวิตสร้างฐานราก
 金丹回春丹,金丹回春丹,Core Formation Rejuvenation Pill,金丹回春丹,Kim Đan Hồi Xuân Đan,Altın Çekirdek Şifa İksiri,elixir,named,Core - Healing,โอสถชุบชีวิตก่อแก่นทอง
 元婴回春丹,元嬰回春丹,Nascent Soul Rejuvenation Pill,元嬰回春丹,Nguyên Anh Hồi Xuân Đan,Yeni Doğan Ruh Şifa İksiri,elixir,named,Nascent - Healing,โอสถชุบชีวิตกำเนิดทารกวิญญาณ
@@ -431,7 +431,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 功法,功法,Cultivation Technique,功法,Công Pháp,Teknik,item,,Also: Art - Manual,วิชาบำเพ็ญ
 辅助装备,輔助裝備,Auxiliary Equipment,補助装備,Trang Bị Phụ Trợ,Yardımcı Ekipman,item,,Accessories,อุปกรณ์เสริม
 吐纳,吐納,Respire,吐納,Thổ Nạp,Qi Soluma,action,solo,Gain experience,ฝึกลมหายใจ
-突破,突破,Breakthrough,突破,Đột Phá,Atılım,action,solo,Advance realm,ฝ่าขั้น
+突破,突破,Breakthrough,突破,Đột Phá,Atılım,action,solo,Advance realm,ทะลวงขั้น
 疗伤,療傷,Self Heal,療傷,Liệu Thương,İyileşme,action,solo,Recover HP,รักษาบาดแผล
 采集,採集,Harvest,採集,Thu Thập,Bitki Toplama,action,solo,Gather plants,เก็บเกี่ยว
 狩猎,狩獵,Hunt,狩猟,Săn Bắn,Avlanma,action,solo,Hunt animals,ล่าสัตว์
@@ -486,7 +486,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 通过考验,通過考驗,Passed Trial,通過考驗,Vượt Qua Khảo Nghiệm,Sınavı Geçti,event,fortune,Find Master,ผ่านการทดสอบ
 偶遇灵矿,偶遇靈礦,Found Spirit Mine,偶遇靈礦,Ngẫu Ngộ Linh Khoáng,Ruh Madeni Buldu,event,fortune,Spirit Stones,บังเอิญพบแร่วิญญาณ
 洞府遗财,洞府遺財,Cave Dwelling Treasure,洞府遺財,Động Phủ Di Tài,Mağarada Kalan Servet,event,fortune,Spirit Stones,ขุมทรัพย์ถ้ำบำเพ็ญ
-击杀妖兽,擊殺妖獸,Slew Monster,擊殺妖獸,Kích Sát Yêu Thú,Canavar Öldürdü,event,fortune,Spirit Stones,สังหารสัตว์ปีศาจ
+击杀妖兽,擊殺妖獸,Slew Monster,擊殺妖獸,Kích Sát Yêu Thú,Canavar Öldürdü,event,fortune,Spirit Stones,สังหารสัตว์อสูร
 交易获利,交易獲利,Profitable Trade,交易獲利,Giao Dịch Đắc Lợi,Ticaretten Kazandı,event,fortune,Spirit Stones,ค้าขายได้กำไร
 赌石得宝,賭石得寶,Won Stone Gambling,賭石得寶,Đổ Thạch Đắc Bảo,Taş Kumarında Hazine Kazandı,event,fortune,Spirit Stones,พนันหินได้สมบัติ
 拾遗藏宝,拾遺藏寶,Found Hidden Treasure,拾遺藏寶,Nhặt Được Tàng Bảo,Saklı Hazine Buldu,event,fortune,Spirit Stones,เก็บได้สมบัติที่ซ่อน
@@ -505,15 +505,15 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 投资失败,投資失敗,Failed Investment,投資失敗,Đầu Tư Thất Bại,Yatırımı Battı,event,misfortune,Loss - Spirit stones,ลงทุนล้มเหลว
 修炼岔气,修煉岔氣,Cultivation Deviation,修煉岔氣,Tẩu Hỏa Sai Khí,Yetişimde Qi'si Saptı,event,misfortune,Injury - Qi went astray,บำเพ็ญผิดทาง
 出门摔伤,出門摔傷,Fell and Got Injured,出門摔傷,Ra Ngoài Trượt Ngã,Yolda Düşüp Yaralandı,event,misfortune,Injury,หกล้มบาดเจ็บ
-妖兽偷袭,妖獸偷襲,Ambushed by Beast,妖獸偷襲,Yêu Thú Tập Kích,Canavar Pususuna Düştü,event,misfortune,Injury,สัตว์ปีศาจซุ่มโจมตี
+妖兽偷袭,妖獸偷襲,Ambushed by Beast,妖獸偷襲,Yêu Thú Tập Kích,Canavar Pususuna Düştü,event,misfortune,Injury,สัตว์อสูรซุ่มโจมตี
 仇家闷棍,仇家悶棍,Ambushed by Enemy,仇家悶棍,Kẻ Thù Đánh Lén,Düşmanı Arkadan Vurdu,event,misfortune,Injury,ถูกศัตรูซุ่มตี
 误触机关,誤觸機關,Triggered Trap,誤觸機關,Lỡ Chạm Cơ Quan,Tuzağı Tetikledi,event,misfortune,Injury,เผลอเหยียบกับดัก
 天降横祸,天降橫禍,Unexpected Disaster,天降橫禍,Thiên Giáng Hoành Họa,Gökten Bela Yağdı,event,misfortune,Injury,เคราะห์ร้ายจากฟ้า
-心魔滋生,心魔滋生,Heart Demon Arose,心魔滋生,Tâm Ma Nảy Sinh,İç Şeytan Uyandı,event,misfortune,Backlash,มารในใจปะทุ
+心魔滋生,心魔滋生,Heart Demon Arose,心魔滋生,Tâm Ma Nảy Sinh,İç Şeytan Uyandı,event,misfortune,Backlash,จิตมารปะทุ
 灵气逆行,靈氣逆行,Qi Reversal,靈氣逆行,Linh Khí Nghịch Hành,Qi Ters Aktı,event,misfortune,Backlash,ลมปราณไหลย้อน
 感悟错乱,感悟錯亂,Confused Insight,感悟錯亂,Cảm Ngộ Hỗn Loạn,Sezgisi Karıştı,event,misfortune,Backlash,เข้าใจผิดเพี้ยน
 急火攻心,急火攻心,Overcome by Rage,急火攻心,Cấp Hỏa Công Tâm,Öfkeden Yüreği Yandı,event,misfortune,Backlash,โกรธจนเลือดพล่าน
-心魔,心魔,Heart Demon Tribulation,心魔,Tâm Ma,İç Şeytan Felaketi,event,tribulation,Inner demon - self-doubt,เคราะห์มารในใจ
+心魔,心魔,Heart Demon Tribulation,心魔,Tâm Ma,İç Şeytan Felaketi,event,tribulation,Inner demon - self-doubt,เคราะห์จิตมาร
 雷劫,雷劫,Thunder Tribulation,雷劫,Lôi Kiếp,Yıldırım Felaketi,event,tribulation,Heavenly lightning,เคราะห์สายฟ้า
 肉身,肉身,Body Tribulation,肉身,Nhục Thân Kiếp,Beden Felaketi,event,tribulation,Physical transformation,เคราะห์กายา
 寻仇,尋仇,Vengeance Tribulation,尋仇,Tầm Thù,İntikam Felaketi,event,tribulation,Past enemies return,เคราะห์การแก้แค้น
@@ -550,7 +550,7 @@ chinese,chinese_tw,english,ja_jp,vietnamese,turkish,category,subcategory,notes,t
 男,男,Male,男,Nam,Erkek,ui,,,ชาย
 女,女,Female,女,Nữ,Kadın,ui,,,หญิง
 宗门,宗門,Sect,宗門,Tông Môn,Tarikat,ui,,,สำนัก
-散修,散修,Rogue Cultivator,散修,Tán Tu,Gezgin Yetişimci,ui,,Independent - no sect,นักบำเพ็ญอิสระ
+散修,散修,Rogue Cultivator,散修,Tán Tu,Gezgin Yetişimci,ui,,Independent - no sect,ผู้บำเพ็ญอิสระ
 灵根,靈根,Spiritual Root,靈根,Linh Căn,Ruhsal Kök,ui,,,รากวิญญาณ
 灵石,靈石,Spirit Stones,霊石,Linh Thạch,Ruh Taşı,ui,,,หินวิญญาณ
 颜值,顏值,Appearance,容姿,Nhan Trị,Görünüş,ui,,,รูปลักษณ์

@@ -5,6 +5,16 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Thai glossary v2 (Phase 2b, research-based):
+  - `src/docs/glossary.csv` `thai` column revised from real Thai xianxia
+    prose (4 thai-novel.com novels + Sanook คัมภีร์วิถีเซียน, ~1.1M chars):
+    กลั่นลมปราณ, ทะลวงขั้น (+ 9 derived rows), จิตมาร (Sanook ch22),
+    สัตว์อสูร, ผู้บำเพ็ญอิสระ, คู่บำเพ็ญ — 17 rows; kept where attested:
+    ขอบเขต, รากวิญญาณ, ผู้บำเพ็ญ, โอสถ, หินวิญญาณ, อายุขัย, ปิดด่าน,
+    สำนัก, ผู้อาวุโส, ศิษย์, ค่ายกล, ยันต์, ช่วงต้น/กลาง/ปลาย
+  - `Docs/thai/TERMS.md`: v1 vs attested counts vs v2 + confidence;
+    `Docs/THAI_STYLE.md` rewritten to v2 (core table, name rules,
+    template policy, register, name-joining gotcha)
 - 2026-12-30 — Number tween (Phase 3): `useTweenedNumber` composable
   (+6 tests) applied to the avatar stats grid (luck, spirit stones, sect
   contribution, battle strength) with `tabular-nums`.

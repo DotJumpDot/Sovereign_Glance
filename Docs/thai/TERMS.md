@@ -1,101 +1,90 @@
 # Terms — evidence vs our glossary
 
 How the Thai column of `src/docs/glossary.csv` was checked against real
-Thai usage. Columns: **v1** = first draft (2026-12-30, direct
-translation); **attested** = what real Thai novels / Thai reference
-docs actually use (source tags below); **v2** = the value chosen after
-research. `—` = no conflicting evidence; `pending` = researcher report
-outstanding when this page was last written.
+Thai usage. **v1** = first draft (2026-12-30, direct translation);
+**v2** = after research (the current CSV). Counts come from a corpus of
+real Thai xianxia prose: 4 novels from thai-novel.com (~1.03 M chars,
+45+45+45+25 ch) + Sanook's published **คัมภีร์วิถีเซียน** (凡人修仙传,
+free ch. 20–30) + one เตาเซียนรวมสมบัติ page — see [SOURCES.md](SOURCES.md).
+"0" in corpus ≠ wrong (some arcs are late-plot / paywalled); titles and
+snippets from readAWrite / KaweBook / inkrealm / thai-novel are cited too.
 
-Source tags: **N** = real Thai novel text (search snippet, 2026-12-30;
-see [SOURCES.md](SOURCES.md) §4) · **NL** = novel-translator
-`langs.js`/`prompts.js` · **WG** = wuxia-thai-subtitles glossary (`references/wuxia-glossary.md`) ·
-**PC** = pongcool transliteration rules · **RS** = researcher report
-(see bottom).
+**Key finding (R1):** each Thai translator keeps a consistent private
+profile — e.g. novel31 `ฝึกปราณ/สร้างฐานราก/ก่อแก่น/ทารกวิญญาณ/ขอบเขต`,
+novel41 `หลอมปราณ/สร้างฐาน/แก่นทอง/วิญญาณทารก`, novel45 `หลอมปราณ/สร้างรากฐาน/แก่นทองคำ/ก่อกำเนิด`,
+novel05 `ฝึกปราณ/สร้างรากฐาน/แก่นปราณทองคำ/ทัณฑ์สวรรค์`, readAWrite–KaweBook–inkrealm
+`ขั้นกลั่นลมปราณ/ขั้นสร้างฐานราก/ขั้นแก่นทองคำ/ทะลวงขั้น`. Mixing profiles
+reads inconsistent, so v2 follows one profile where possible and the
+strongest-attested form elsewhere.
 
 ## Realms & stages
 
-| Chinese | v1 | attested | v2 | conf |
+| Chinese | v1 | attested (corpus count) | v2 | conf |
 |---|---|---|---|---|
-| 练气 Qi Refinement | หลอมลมปราณ | **กลั่นลมปราณ** — N: "ทะลวงขั้น กลั่นลมปราณชั้นสาม!" (inkrealm), "กลั่นลมปราณ 3,000 ปี" (kawebook), "ขั้นกลั่นลมปราณ" (thai-novel) | กลั่นลมปราณ | high |
-| 筑基 | สร้างฐานราก | **สร้างฐานราก** — N: "ขั้นสร้างฐานราก" (99 ปีไร้ปราณ ch.24); WG has "ขั้นสร้างรากฐาน" (variant) | สร้างฐานราก | high |
-| 金丹 | ก่อแก่นทอง | "แก่นทอง" (NL style list); WG: แก่นปราณทอง | see RS | pending |
-| 元婴 | กำเนิดทารกวิญญาณ | WG: วิญญาณก่อกำเนิด | see RS | pending |
-| 前期 / 中期 / 后期 | ช่วงต้น / ช่วงกลาง / ช่วงปลาย | NL prompt: **ขั้นต้น / ขั้นกลาง / ขั้นปลาย** (巅峰 = ขั้นสูงสุด) | ขั้นต้น/กลาง/ปลาย | med |
-| 突破 | ฝ่าขั้น | **ทะลวงขั้น** — N (chapter titles); WG | ทะลวงขั้น | high |
-| 境界 (realm) | ขอบเขต | WG: ขั้นพลัง / ระดับบำเพ็ญ; N: "ระดับขั้นพลัง" | see RS | pending |
-| 修仙 | บำเพ็ญเซียน | **บำเพ็ญเซียน** — N: "โลกบำเพ็ญเซียน"; WG | บำเพ็ญเซียน | high |
-| 修士 | ผู้บำเพ็ญ | ผู้บำเพ็ญ — WG, NL | ผู้บำเพ็ญ | high |
-| 灵气 | ลมปราณ | ลมปราณ (N general); WG: พลังปราณวิญญาณ (灵力=พลังวิญญาณ) | see RS | pending |
-| 灵根 | รากวิญญาณ | รากวิญญาณ — WG | รากวิญญาณ | high |
-| 丹田 | ตันเถียน | ตันเถียน — WG | ตันเถียน | high |
-| 经脉 | เส้นลมปราณ | เส้นลมปราณ — WG | เส้นลมปราณ | high |
-| 天劫 | เคราะห์สวรรค์ | WG: ทัณฑ์สวรรค์ | see RS | pending |
-| 渡劫 | ฝ่าเคราะห์ | WG: ข้ามด่านเคราะห์ | see RS | pending |
-| 心魔 | มารในใจ | WG doesn't list; N? | see RS | pending |
-| 闭关 | ปิดด่าน | WG: เก็บตัวฝึกวิชา / เก็บตัวฝึกตน | see RS | pending |
-| 玄铁 | เหล็กดำ | (metal name, literal fine) | เหล็กดำ | high |
+| 练气 Qi Refinement | หลอมลมปราณ | ฝึกปราณ 242 (nov05/31) · หลอมปราณ 98 (nov41/45) · **กลั่นลมปราณ** on readAWrite/KaweBook/inkrealm titles ("ทะลวงขั้น กลั่นลมปราณชั้นสาม!") | **กลั่นลมปราณ** (widest across works) | med-high |
+| 筑基 Foundation Establishment | สร้างฐานราก | สร้างฐานราก 46 (nov31) · สร้างรากฐาน 42 (nov05/45) · สร้างฐาน 133 (nov41) | **สร้างฐานราก** | high |
+| 金丹 Core Formation | ก่อแก่นทอง | แก่นทอง 41 (nov41/45) · แก่นทองคำ 5 · แก่นปราณทองคำ 2 · ก่อแก่น 20 (verb); แก่นปราณทอง 0 | **ก่อแก่นทอง** (kept — verb pattern matches the other three) | med |
+| 元婴 Nascent Soul | กำเนิดทารกวิญญาณ | วิญญาณทารก 6 (nov41) · ทารกวิญญาณ 1 (nov31) · ขั้นก่อกำเนิด 1 | **กำเนิดทารกวิญญาณ** (kept; contains attested ทารกวิญญาณ) | low-med |
+| 前期 / 中期 / 后期 | ช่วงต้น / ช่วงกลาง / ช่วงปลาย | after realm words: ช่วงปลาย 14, ช่วงกลาง 6, ช่วงต้น 4 (ขั้นต้น/กลาง/ปลาย is mostly for technique/item tiers) | **ช่วงต้น / ช่วงกลาง / ช่วงปลาย** | high |
+| 突破 Breakthrough | ฝ่าขั้น | **ทะลวง** 134 · ทะลวงขั้น 7 · ทะลวงระดับ 8 · ทะลวงขอบเขต 21 · ฝ่าขั้น 0 | **ทะลวงขั้น** (+ derived: 突破成功率, 破境丹 …) | high |
+| 境界 Realm | ขอบเขต | **ขอบเขต 58** (all 4 books: "ทะลวงขอบเขต", "ขอบเขตทารกวิญญาณ") · ระดับการบำเพ็ญ 18 (nov45) · ระดับขั้น/ขั้นพลัง 0 | **ขอบเขต** | high |
+| 修仙 | บำเพ็ญเซียน | บำเพ็ญเซียน 205 · วิถีเซียน 7 ("คัมภีร์วิถีเซียน") | **บำเพ็ญเซียน** | high |
+| 修士 | ผู้บำเพ็ญ | ผู้บำเพ็ญ 517 · นักบำเพ็ญ 9 | **ผู้บำเพ็ญ** | high |
+| 灵根 | รากวิญญาณ | รากวิญญาณ 249 (+Sanook) | **รากวิญญาณ** | high |
+| 丹田 | ตันเถียน | ตันเถียน 64 | **ตันเถียน** | high |
+| 经脉 | เส้นลมปราณ | เส้นลมปราณ 58 (nov45/31/41) · เส้นชีพจร 20 (nov05) | **เส้นลมปราณ** | med-high |
+| 闭关 | ปิดด่าน | ปิดด่าน 17 (3 books: "ปิดด่านบำเพ็ญ") | **ปิดด่าน** | high |
+| 天劫 | เคราะห์สวรรค์ | **ทัณฑ์สวรรค์ 6** (nov05: "กำลังเผชิญทัณฑ์สวรรค์") · เคราะห์สวรรค์ 0 | **ทัณฑ์สวรรค์** | low-med |
+| 渡劫 | ฝ่าเคราะห์ | no direct corpus hit; R1 finding: 渡劫 = เผชิญทัณฑ์สวรรค์ | **เผชิญทัณฑ์สวรรค์** | low-med |
+| 心魔 | มารในใจ | **จิตมาร 4** — Sanook 凡人修仙传 ch22 title "กำเนิดจิตมาร", ch23 "'จิตมาร' ของผู้ฝึกจิต" · others 0 | **จิตมาร** (+ rows 心魔滋生, 心魔 tribulation, 道心种魔大法) | med |
+| 走火入魔 | — | Sanook: "'ธาตุไฟเข้าแทรก' ไม่ใช่ … 'จิตมาร'" → ธาตุไฟเข้าแทรก | (concept) ธาตุไฟเข้าแทรก | med |
+| 寿元 | อายุขัย | อายุขัย 61 (all 5 incl. Sanook) | **อายุขัย** | high |
 
-## Sects, ranks, people
-
-| Chinese | v1 | attested | v2 | conf |
-|---|---|---|---|---|
-| 宗门 / 门派 | สำนัก | สำนัก — N "สำนักกระบี่ชิงหมิง", NL, WG | สำนัก | high |
-| 长老 | ผู้อาวุโส | ผู้อาวุโส — N "ผู้อาวุโสหลี่", WG | ผู้อาวุโส | high |
-| 掌门 | เจ้าสำนัก | เจ้าสำนัก — WG; 门主 = ประมุขสำนัก | เจ้าอาวาส? no — เจ้าสำนัก | high |
-| 弟子 | ศิษย์ | ศิษย์ — WG | ศิษย์ | high |
-| 师父 / 师傅 | อาจารย์ | อาจารย์ — WG | อาจารย์ | high |
-| 师兄 / 师姐 | (not in glossary) | ศิษย์พี่ — WG | template: ศิษย์พี่ | high |
-| 师弟 / 师妹 | (not in glossary) | ศิษย์น้อง — WG | template: ศิษย์น้อง | high |
-| 师尊 | พระอาจารย์ | WG: ท่านอาจารย์ / อาจารย์ผู้สูงส่ง | see RS | pending |
-| 散修 | นักบำเพ็ญอิสระ | — | นักบำเพ็ญอิสระ | med |
-| 正道 / 正派 | ฝ่ายธรรม / สำนักธรรม | WG: ฝ่ายธรรมะ / สำนักฝ่ายธรรมะ; 邪道=ฝ่ายอธรรม | ฝ่ายธรรมะ (?) | pending |
-| 魔教 / 魔道 | ฝ่ายมาร / วิถีมาร | WG: พรรคมาร / นิกายมาร; ไม่Translate 魔道? | see RS | pending |
-
-## Items / creatures / cultivation objects
+## People / organisations / items
 
 | Chinese | v1 | attested | v2 | conf |
 |---|---|---|---|---|
-| 法宝 | สมบัติวิเศษ | NL style: สมบัติวิเศษ; WG: ศาสตราเวท / ของวิเศษ | สมบัติวิเศษ | med |
-| 灵石 | หินวิญญาณ | WG: ศิลาปราณ | see RS | pending |
-| 丹药 | โอสถ | โอสถ — WG | โอสถ | high |
-| 炼丹 | ปรุงโอสถ | ปรุงโอสถ — WG | ปรุงโอสถ | high |
-| 兵器 | อาวุธ | WG: ศาสตราวุธ (兵器) | อาวุธ | med |
-| 剑 / 刀 / 枪 / 棍 | กระบี่ / ดาบ / หอก / ไม้เท้า | WG: กระบี่ / ดาบ / **ทวน** (枪) / **พลอง** (棍) | กระบี่/ดาบ/ทวน/พลอง | med |
-| 暗器 | อาวุธลับ | อาวุธลับ — WG | อาวุธลับ | high |
-| 妖兽 | สัตว์ปีศาจ | — | see RS | pending |
-| 灵兽 | สัตว์วิญญาณ | — | see RS | pending |
-| 妖/魔 races | เผ่าปีศาจ / เผ่ามาร | — | see RS | pending |
-| 秘境 | ดินแดนลับ | WG not listed | see RS | pending |
-| 洞府 | ถ้ำบำเพ็ญ | — | see RS | pending |
-| 阵法 | ค่ายกล | — | see RS | pending |
+| 宗门 / 门派 | สำนัก | สำนัก 823 (incl. "สำนักกระบี่ชิงหมิง") | **สำนัก** | high |
+| 长老 / 掌门 / 弟子 | ผู้อาวุโส / เจ้าสำนัก / ศิษย์ | 234 / 19 / 535 | keep | high |
+| 散修 Rogue Cultivator | นักบำเพ็ญอิสระ | **ผู้บำเพ็ญอิสระ 47** (3 books) | **ผู้บำเพ็ญอิสระ** | high |
+| 道侣 Dao Companion | คู่บำเพ็ญเต๋า | **คู่บำเพ็ญ (17)** ("เป็นคู่บำเพ็ญมรรค") | **คู่บำเพ็ญ** | med |
+| 凡人 | ปุถุชน | ปุถุชน 19 (nov05/31) · คนธรรมดา 45 | ปุถุชน (kept) | med |
+| 灵石 | หินวิญญาณ | **หินวิญญาณ 99** (nov31/45) · ศิลาวิญญาณ 79 (nov41/05) · ศิลาปราณ 0 | **หินวิญญาณ** | med-high |
+| 丹药 | โอสถ | โอสถ 406 (all) | **โอสถ** | high |
+| 炼丹 | ปรุงโอสถ | ปรุงโอสถ 5 (nov41) · ปรุงยา 21 (Sanook) | ปรุงโอสถ (kept) | med |
+| 妖兽 Monster Beast | สัตว์ปีศาจ | **สัตว์อสูร 193** (all 4) · สัตว์ปีศาจ 0 | **สัตว์อสูร** (+ 2 event rows) | high |
+| 灵兽 | สัตว์วิญญาณ | สัตว์วิญญาณ 24 (3 books) | keep | med-high |
+| 阵/阵法 | ค่ายกล | **ค่ายกล 106** (all 4) | keep | high |
+| 符箓 | ยันต์ | **ยันต์ 588** (all 5) | keep | high |
+| 灵草 | สมุนไพรวิญญาณ | **สมุนไพรวิญญาณ 95** (all 4) | keep | high |
+| 灵药 | ยาวิเศษ | ยาวิเศษ 6 (Sanook 4) | keep | med |
+| 法宝 | สมบัติวิเศษ | อาวุธวิเศษ 23 (nov31) · สมบัติวิญญาณ 11 (nov41) · สมบัติล้ำค่า 8 · สมบัติวิเศษ 5 | สมบัติวิเศษ (kept; matches xianxia style note) | low-med |
+| 功法 | วิชาบำเพ็ญ | เคล็ดวิชา 83 · วิชา 348 · วิชาบำเพ็ญ 8 · คัมภีร์ 57 | วิชาบำเพ็ญ (kept) | low-med |
+| 法术 | เวท | เวท 41 (nov31) · คาถา 37 | เวท (kept) | med |
+| 神识 | ญาณสัมผัส | **จิตสัมผัส 5** (nov41/45) · สัมผัสวิญญาณ 6 (nov05) | (concept) **จิตสัมผัส** | med |
+| 灵气 | ลมปราณ | ปราณ 851 · พลังวิญญาณ 203 (灵力) · **ปราณวิญญาณ 142** (nov45: "ปราณวิญญาณแห่งฟ้าดิน") · ลมปราณ 84 (Sanook 10) | (concept) **ปราณวิญญาณ**; 灵力 = พลังวิญญาณ | med |
+| 双修 | บำเพ็ญคู่ | (no corpus hit; 双修 not in these arcs) | kept | low |
 
 ## Other attestations
 
-- **Kinship (NL `LANG_NOTES.zh`)**: 奶奶/祖母=ย่า · 爷爷/祖父=ปู่ ·
+- **Kinship (novel-translator `LANG_NOTES.zh`)**: 奶奶/祖母=ย่า · 爷爷/祖父=ปู่ ·
   外婆/姥姥=ยาย · 外公/姥爷=ตา · 叔=อา · 伯=ลุง · 婶=อาสะใภ้ · 舅=น้า/ลุง ·
   姨=น้า/ป้า · 姑=อา; 皇帝=ฮ่องเต้/จักรพรรดิ; 及笄=พิธีปักปิ่น;
   冠礼=พิธีสวมกวาน.
-- **Narration formulas (NL)**: 話說/且說/卻說 → กล่าวถึง/ฝ่าย ·
+- **Narration formulas (novel-translator)**: 話說/且說/卻說 → กล่าวถึง/ฝ่าย ·
   只見/但見 → เห็นแต่ · 且聽下回分解 → โปรดติดตามตอนต่อไป.
-- **Narration voice (NL)**: wuxia/xianxia — "ใช้ ข้า/เจ้า/ท่าน ตามฐานะ",
+- **Narration voice**: wuxia/xianxia — "ใช้ ข้า/เจ้า/ท่าน ตามฐานะ",
   "วิชา กระบวนท่า ลมปราณ สำนัก ตามแบบนิยายจีนแปลไทย".
-- **Court terms (Dek-D thread, Thai novel usage)**: ชินอ๋อง (亲王) ·
-  จวิ้นอ๋อง (郡王) · เป้ยเล่อ · เป้ยจื่อ · เจิ้งกั๋วกง · ฝู่กั๋วกง ·
-  กู้หลินกงจู่ · กงจู่ · ไท่จื่อ (crown prince) · ฮองเฮา · หวงกุ้ยเฟย ·
-  กุ้ยเฟย · เฟย · ผิน · กุ้ยเหริน · ฉางข้าว · ต้าอิ้ง ·
-  นางกำนัล (กงหนี่ว์/กูกู/มามา) · ยามเหม่า · หนึ่งจั้ง · จวนท่านแม่ทัพ ·
-  โรงเตี๊ยม · เหลาอาหาร.
-- **Name style (PC + NL)**: people names = Mandarin transliteration, connected
-  (no spaces) e.g. 諸葛亮 → จูเก่อเลี่ยง; type words translated (山=เขา, 洞=ถ้ำ,
-  宮=วัง/วิหาร, 樓=หอ); techniques/items/formations = meaning translation.
-  Legacy Teochew/Hokkien forms exist (哪吒=นาจา, 孫悟空=ซุนหงอคง, 關羽=กวนอู,
-  北京=ปักกิ่ง) but the rule form is the default for a modern translated novel.
-  wang syllables → หวัง/วัง.
+- **Court terms (Dek-D thread)**: ชินอ๋อง (亲王) · จวิ้นอ๋อง (郡王) ·
+  เป้ยเล่อ · เป้ยจื่อ · เจิ้งกั๋วกง · ฝู่กั๋วกง · กู้หลินกงจู่ · กงจู่ ·
+  ไท่จื่อ · ฮองเฮา · หวงกุ้ยเฟย · กุ้ยเฟย · เฟย · ผิน · กุ้ยเหริน ·
+  ฉางข้าว · ต้าอิ้ง · นางกำนัล (กงหนี่ว์/กูกู/มามา) · ยามเหม่า · หนึ่งจั้ง ·
+  จวนท่านแม่ทัพ · โรงเตี๊ยม · เหลาอาหาร.
+- **Name style**: see [NAME-TRANSLITERATION.md](NAME-TRANSLITERATION.md).
 
-## Researcher reports
+## Sources of the counts
 
-- `r1-realms.md` — see `.git/zresearch/` (scratch, not committed):
-  realm/stage/core evidence.
-- `r2-items.md` — items/orgs evidence.
-- `r3-names.md` — names/dialogue evidence.
+`.git/zresearch/work/corpus/*.jsonl` (scratch, not committed) — 4 novels
+thai-novel.com + Sanook คัมภีร์วิถีเซียน; reports
+`.git/zresearch/r1-realms.md` (R1), `r2-items.md` (R2), `r3-names.md`
+(R3) once written.
