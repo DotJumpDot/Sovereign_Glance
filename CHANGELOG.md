@@ -9,6 +9,15 @@ themselves follow the style in `AGENTS.md`.
   dead `@media` block and restored the `--icon-url` mask rule for
   `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were
   unstyled; the build CSS warning is gone).
+- 2026-12-30 — UI foundation (Phase 3):
+  - `style.css`: motion tokens + shared `<Transition>` classes
+    (`.motion-fade/-pop/-slide-right/-overlay`), `html[lang="th"]` font
+    stack with bundled Noto Sans Thai variable + `line-height: 1.65`,
+    `prefers-reduced-motion` reset
+  - app identity: `index.html` `lang="zh-CN"` + `./favicon.ico`
+    (`assets/icon.ico`, `vite.svg` removed); `common.app_title` in all
+    7 locales; `applyUiLocale` sets `document.title`
+  - new dependency `@fontsource-variable/noto-sans-thai@6.0.0` (OFL)
 - 2026-12-30 — Thai glossary draft (Phase 2, awaiting owner approval):
   - `src/docs/glossary.csv`: new `thai` column — 567/567 terms (core by
     the orchestrator; the long tail by 7 parallel deepseek-workers);

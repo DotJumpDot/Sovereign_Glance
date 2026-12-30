@@ -29,6 +29,7 @@
     "vitest": "^2.1.8"
   },
   "dependencies": {
+    "@fontsource-variable/noto-sans-thai": "^6.0.0",
     "@vueuse/core": "^14.0.0",
     "naive-ui": "^2.43.2",
     "pinia": "^3.0.4",

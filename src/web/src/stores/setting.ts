@@ -19,6 +19,7 @@ function applyUiLocale(lang: string) {
   }
 
   document.documentElement.lang = getHtmlLang(lang);
+  document.title = i18n.global.t('common.app_title');
 }
 
 function getFallbackWorldSecretOptions() {

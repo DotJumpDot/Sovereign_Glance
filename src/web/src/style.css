@@ -14,6 +14,13 @@
   --panel-bg: rgba(24, 24, 24, 0.96);
   --panel-header-bg: rgba(38, 38, 38, 0.95);
   --panel-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+
+  /* Motion */
+  --motion-fast: 140ms;
+  --motion-normal: 220ms;
+  --motion-slow: 360ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
   
   color: var(--color-text-main);
   background-color: var(--color-bg-dark);
@@ -27,6 +34,16 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+/* Thai typography: tone marks and vowels need a Thai-capable face and more
+   vertical room than the CJK/Latin stack gives. Noto Sans Thai Variable is
+   bundled (OFL, @fontsource) so it ships offline. */
+html[lang="th"] {
+  font-family: "Noto Sans Thai Variable", "Noto Sans Thai", "Leelawadee UI",
+    "Tahoma", "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", system-ui,
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
 }
 
 html,
@@ -80,4 +97,60 @@ a {
 * {
   scrollbar-width: thin;
   scrollbar-color: #444 transparent;
+}
+
+/* Shared enter/leave transitions for <Transition name="motion-..."> */
+.motion-fade-enter-active,
+.motion-fade-leave-active {
+  transition: opacity var(--motion-normal) var(--ease-out);
+}
+
+.motion-fade-enter-from,
+.motion-fade-leave-to {
+  opacity: 0;
+}
+
+.motion-pop-enter-active,
+.motion-pop-leave-active {
+  transition: opacity var(--motion-normal) var(--ease-out),
+    transform var(--motion-normal) var(--ease-out);
+}
+
+.motion-pop-enter-from,
+.motion-pop-leave-to {
+  opacity: 0;
+  transform: translateY(8px) scale(0.98);
+}
+
+.motion-slide-right-enter-active,
+.motion-slide-right-leave-active {
+  transition: opacity var(--motion-normal) var(--ease-out),
+    transform var(--motion-normal) var(--ease-out);
+}
+
+.motion-slide-right-enter-from,
+.motion-slide-right-leave-to {
+  opacity: 0;
+  transform: translateX(16px);
+}
+
+.motion-overlay-enter-active,
+.motion-overlay-leave-active {
+  transition: opacity var(--motion-slow) var(--ease-out);
+}
+
+.motion-overlay-enter-from,
+.motion-overlay-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

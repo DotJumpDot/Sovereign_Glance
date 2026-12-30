@@ -14,6 +14,14 @@ in the same commit, so this page always answers "what is ours?".
 | File | Since | What changed |
 |---|---|---|
 | `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column appended (10th col) — 567/567 terms, draft for owner approval; existing 9 columns untouched |
+| `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset |
+| `src/web/src/main.ts` | 2026-12-30 (Phase 3) | import `@fontsource-variable/noto-sans-thai` before `style.css` |
+| `src/web/index.html` | 2026-12-30 (Phase 3) | `lang` `en` → `zh-CN` (matches default locale); favicon `./vite.svg` → `./favicon.ico` |
+| `src/web/public/favicon.ico` | 2026-12-30 (Phase 3) | new — copied from upstream `assets/icon.ico`; `src/web/public/vite.svg` deleted |
+| `src/web/package.json` + `package-lock.json` | 2026-12-30 (Phase 3) | add `@fontsource-variable/noto-sans-thai@6.0.0` (OFL Thai webfont, bundled) |
+| `src/web/src/locales/<lang>/common.json` (all 7) | 2026-12-30 (Phase 3) | add `app_title` key (localized page title) |
+| `src/web/src/stores/setting.ts` | 2026-12-30 (Phase 3) | `applyUiLocale` also sets `document.title` from `common.app_title` |
+| `src/web/src/components/game/panels/info/AvatarDetail.vue` | 2026-12-30 (Phase 3) | Fix: remove malformed dead `@media` block at the end of `<style>`; restore the `--icon-url` mask rule for `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were unstyled; the build CSS warning is gone) |
 
 ## Bumping the pin
 
