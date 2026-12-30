@@ -11,11 +11,9 @@ in the same commit, so this page always answers "what is ours?".
 
 ## Files changed under `src/`
 
-_None yet — `src/` is byte-identical to the pin._
-
 | File | Since | What changed |
 |---|---|---|
-| | | |
+| `src/docs/glossary.csv` | 2026-12-30 (Phase 2) | new `thai` column appended (10th col) — 567/567 terms, draft for owner approval; existing 9 columns untouched |
 
 ## Bumping the pin
 

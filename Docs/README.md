@@ -9,6 +9,7 @@ lies is worse than no doc. Add new pages here when created.
 | [HOW_TO_RUN.md](HOW_TO_RUN.md) | Prereqs, setup, run, verify |
 | [PLAN_NOTES.md](PLAN_NOTES.md) | Phase plan, version pins, deferred ideas |
 | [CHANGES.md](CHANGES.md) | One line per file modified under `src/` vs the upstream pin |
+| [THAI_STYLE.md](THAI_STYLE.md) | Thai (th-TH) terminology, name style, register — draft awaiting owner approval |
 | [HANDOFF.md](HANDOFF.md) | Where we left off, gotchas, next steps |
 
 House patterns used across our repos (add the ones this project needs):

@@ -5,6 +5,16 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Thai glossary draft (Phase 2, awaiting owner approval):
+  - `src/docs/glossary.csv`: new `thai` column — 567/567 terms (core by
+    the orchestrator; the long tail by 7 parallel deepseek-workers);
+    consistency checks against the core pass 0 issues; the 9 existing
+    columns byte-identical
+  - `Docs/THAI_STYLE.md`: name style (Thai-script transliteration for
+    people/sect proper nouns, meaning translation for
+    techniques/items), core-term table, template language rule,
+    register/pronouns — marked DRAFT for approval
+  - `Docs/CHANGES.md`: first row (`src/docs/glossary.csv`)
 - 2026-12-30 — Setup + baseline (Phase 1b):
   - py 3.11.9 venv at the repo root (`.venv`, git-ignored),
     `pip install -r src/requirements.txt pytest-xdist`; `npm ci` in
