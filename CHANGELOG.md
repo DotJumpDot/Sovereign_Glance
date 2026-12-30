@@ -9,6 +9,9 @@ themselves follow the style in `AGENTS.md`.
   [github.com/DotJumpDot/Sovereign_Glance](https://github.com/DotJumpDot/Sovereign_Glance):
   - root git repo initialized in house style (`git init -b main`); house
     scaffold + `Docs/HANDOFF.md` imported as the first commit
+  - upstream [4thfever/cultivation-world-simulator](https://github.com/4thfever/cultivation-world-simulator)
+    `main` @ `d6a20ae9` (v4.2.1) added as the `src/` subtree with its full
+    history (1,256 commits, merge commit; `git subtree pull` ready)
 - 2026-12-30 — Docs: add `Docs/HANDOFF.md` — first-session handoff written
   before the folder rename to `Sovereign_Glance`: project review findings,
   license verdict (CC BY-NC-SA 4.0), setup and repo-linking plan, open
