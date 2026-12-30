@@ -1,0 +1,19 @@
+# Changelog
+
+One line per meaningful change, newest first. Format:
+`YYYY-MM-DD — what`. A bigger pass may take a short indented bullet
+list under its date line. Entries mirror the commit log; commits
+themselves follow the style in `AGENTS.md`.
+
+- 2026-12-30 — Repo linked to
+  [github.com/DotJumpDot/Sovereign_Glance](https://github.com/DotJumpDot/Sovereign_Glance):
+  - root git repo initialized in house style (`git init -b main`); house
+    scaffold + `Docs/HANDOFF.md` imported as the first commit
+- 2026-12-30 — Docs: add `Docs/HANDOFF.md` — first-session handoff written
+  before the folder rename to `Sovereign_Glance`: project review findings,
+  license verdict (CC BY-NC-SA 4.0), setup and repo-linking plan, open
+  decisions. No code touched, nothing installed.
+- 2026-10-26 — Base project scaffold: README, AGENTS.md (house rules +
+  commit & push style contract), CHANGELOG, `Docs/` starter set (index,
+  architecture, how-to-run, plan notes, handoff), .gitignore; initial
+  commit made in the house style via `git commit -F`.
