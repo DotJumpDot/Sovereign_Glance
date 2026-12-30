@@ -102,51 +102,53 @@ watch(() => uiStore.selectedTarget, (val) => {
 </script>
 
 <template>
-  <div v-if="uiStore.selectedTarget" class="info-panel" ref="panelRef" @wheel.stop>
-    <!-- Header -->
-    <div class="panel-header">
-      <div class="title-group">
-        <div class="main-title">{{ title }}</div>
-        <div 
-          v-if="subTitle" 
-          class="sub-title" 
-          :class="{ 'clickable': hasNicknameReason }"
-          @click="toggleNicknameReason"
-        >
-          {{ subTitle }}
-        </div>
-        
-        <!-- Nickname Reason Popover -->
-        <div v-if="showNicknameReason && hasNicknameReason" class="nickname-reason-popover">
-          <div class="popover-arrow"></div>
-          <div class="popover-content">
-            {{ uiStore.detailData.nickname_reason }}
+  <Transition name="motion-slide-right">
+    <div v-if="uiStore.selectedTarget" class="info-panel" ref="panelRef" @wheel.stop>
+      <!-- Header -->
+      <div class="panel-header">
+        <div class="title-group">
+          <div class="main-title">{{ title }}</div>
+          <div 
+            v-if="subTitle" 
+            class="sub-title" 
+            :class="{ 'clickable': hasNicknameReason }"
+            @click="toggleNicknameReason"
+          >
+            {{ subTitle }}
+          </div>
+          
+          <!-- Nickname Reason Popover -->
+          <div v-if="showNicknameReason && hasNicknameReason" class="nickname-reason-popover">
+            <div class="popover-arrow"></div>
+            <div class="popover-content">
+              {{ uiStore.detailData.nickname_reason }}
+            </div>
           </div>
         </div>
-      </div>
-      <button class="close-btn" :aria-label="t('ui.close')" @click="close">
-        <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
-      </button>
-    </div>
-
-    <!-- Body -->
-    <div class="panel-body">
-      <div v-if="uiStore.isLoadingDetail && !uiStore.detailData" class="state-msg">
-        {{ t('common.loading') }}
-      </div>
-      
-      <div v-else-if="uiStore.detailError" class="state-msg error">
-        {{ uiStore.detailError }}
+        <button class="close-btn" :aria-label="t('ui.close')" @click="close">
+          <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
+        </button>
       </div>
 
-      <div v-else-if="uiStore.detailData && currentComponent" class="content-wrapper">
-        <component 
-          :is="currentComponent" 
-          :data="uiStore.detailData" 
-        />
+      <!-- Body -->
+      <div class="panel-body">
+        <div v-if="uiStore.isLoadingDetail && !uiStore.detailData" class="state-msg">
+          {{ t('common.loading') }}
+        </div>
+        
+        <div v-else-if="uiStore.detailError" class="state-msg error">
+          {{ uiStore.detailError }}
+        </div>
+
+        <div v-else-if="uiStore.detailData && currentComponent" class="content-wrapper">
+          <component 
+            :is="currentComponent" 
+            :data="uiStore.detailData" 
+          />
+        </div>
       </div>
     </div>
-  </div>
+  </Transition>
 </template>
 
 <style scoped>

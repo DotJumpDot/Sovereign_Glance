@@ -288,10 +288,12 @@ watch(sidebarWidth, width => {
           @exit-game="() => handleSplashAction('exit')"
         />
 
-        <LoadingOverlay 
-          v-if="showLoadingOverlay"
-          :status="initStatus"
-        />
+        <Transition name="motion-overlay">
+          <LoadingOverlay 
+            v-if="showLoadingOverlay"
+            :status="initStatus"
+          />
+        </Transition>
       </n-message-provider>
     </n-dialog-provider>
   </n-config-provider>

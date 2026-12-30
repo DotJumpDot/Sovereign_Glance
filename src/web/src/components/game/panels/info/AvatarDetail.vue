@@ -210,16 +210,18 @@ const {
       </AvatarEffectsSection>
     </div>
 
-    <AvatarObjectiveModal
-      v-if="showObjectiveModal"
-      v-model="objectiveContent"
-      :title="t('game.info_panel.avatar.modals.set_long_term')"
-      :placeholder="t('game.info_panel.avatar.modals.placeholder')"
-      :confirm-text="t('common.confirm')"
-      :cancel-text="t('common.cancel')"
-      @confirm="handleSetObjective"
-      @cancel="showObjectiveModal = false"
-    />
+    <Transition name="motion-fade">
+      <AvatarObjectiveModal
+        v-if="showObjectiveModal"
+        v-model="objectiveContent"
+        :title="t('game.info_panel.avatar.modals.set_long_term')"
+        :placeholder="t('game.info_panel.avatar.modals.placeholder')"
+        :confirm-text="t('common.confirm')"
+        :cancel-text="t('common.cancel')"
+        @confirm="handleSetObjective"
+        @cancel="showObjectiveModal = false"
+      />
+    </Transition>
   </div>
 </template>
 

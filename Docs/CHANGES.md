@@ -22,6 +22,14 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/locales/<lang>/common.json` (all 7) | 2026-12-30 (Phase 3) | add `app_title` key (localized page title) |
 | `src/web/src/stores/setting.ts` | 2026-12-30 (Phase 3) | `applyUiLocale` also sets `document.title` from `common.app_title` |
 | `src/web/src/components/game/panels/info/AvatarDetail.vue` | 2026-12-30 (Phase 3) | Fix: remove malformed dead `@media` block at the end of `<style>`; restore the `--icon-url` mask rule for `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were unstyled; the build CSS warning is gone) |
+| `src/web/src/components/SystemMenuShell.vue` | 2026-12-30 (Phase 3) | root overlay wrapped in `<Transition name="motion-overlay">` |
+| `src/web/src/App.vue` | 2026-12-30 (Phase 3) | `<LoadingOverlay>` wrapped in `<Transition name="motion-overlay">` |
+| `src/web/src/components/game/panels/info/InfoPanelContainer.vue` | 2026-12-30 (Phase 3) | `.info-panel` wrapped in `<Transition name="motion-slide-right">` |
+| `src/web/src/components/game/panels/info/components/SecondaryPopup.vue` | 2026-12-30 (Phase 3) | `.secondary-panel` wrapped in `<Transition name="motion-pop">` inside `<Teleport>` |
+| `src/web/src/components/game/panels/info/components/AvatarAdjustPanel.vue` | 2026-12-30 (Phase 3) | `.adjust-panel` wrapped in `<Transition name="motion-pop">` inside `<Teleport>` (inner block re-indented) |
+| `src/web/src/components/game/panels/info/components/AvatarPortraitPanel.vue` | 2026-12-30 (Phase 3) | `.portrait-panel` wrapped in `<Transition name="motion-pop">` inside `<Teleport>` |
+| `src/web/src/components/game/panels/system/LLMConfigPanel.vue` | 2026-12-30 (Phase 3) | `<LlmHelpModal v-if>` wrapped in `<Transition name="motion-fade">` |
+| `src/web/src/components/game/panels/info/AvatarDetail.vue` | 2026-12-30 (Phase 3) | `<AvatarObjectiveModal v-if>` wrapped in `<Transition name="motion-fade">` |
 
 ## Bumping the pin
 

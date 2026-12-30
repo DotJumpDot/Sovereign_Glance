@@ -15,18 +15,20 @@ const { t } = useI18n();
 
 <template>
   <Teleport to="body">
-    <div v-if="item" class="secondary-panel">
-      <div class="sec-header">
-        <span class="sec-title">{{ item.name }}</span>
-        <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
-          <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
-        </button>
+    <Transition name="motion-pop">
+      <div v-if="item" class="secondary-panel">
+        <div class="sec-header">
+          <span class="sec-title">{{ item.name }}</span>
+          <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
+            <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
+          </button>
+        </div>
+        
+        <div class="sec-body">
+          <EntityDetailCard :item="item" :show-name="false" />
+        </div>
       </div>
-      
-      <div class="sec-body">
-        <EntityDetailCard :item="item" :show-name="false" />
-      </div>
-    </div>
+    </Transition>
   </Teleport>
 </template>
 

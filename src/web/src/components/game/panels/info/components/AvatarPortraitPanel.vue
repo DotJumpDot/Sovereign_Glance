@@ -33,53 +33,55 @@ const {
 
 <template>
   <Teleport to="body">
-    <div v-if="visible" class="portrait-panel">
-      <div class="panel-header">
-        <span class="panel-title">{{ t('game.info_panel.avatar.portrait.title') }}</span>
-        <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
-          <span class="icon-mask close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
-        </button>
-      </div>
-
-      <div class="panel-body">
-        <div class="preview-block">
-          <div class="block-title">{{ t('game.info_panel.avatar.portrait.current') }}</div>
-          <div class="avatar-preview">
-            <img v-if="previewUrl" :src="previewUrl" :alt="t('game.info_panel.avatar.portrait.preview_alt')" />
-            <div v-else class="empty-preview">{{ t('game.info_panel.avatar.portrait.empty') }}</div>
-          </div>
+    <Transition name="motion-pop">
+      <div v-if="visible" class="portrait-panel">
+        <div class="panel-header">
+          <span class="panel-title">{{ t('game.info_panel.avatar.portrait.title') }}</span>
+          <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
+            <span class="icon-mask close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
+          </button>
         </div>
 
-        <div class="picker-block">
-          <div class="block-title">{{ t('game.info_panel.avatar.portrait.library') }}</div>
-          <div v-if="isLoading" class="state-text">{{ t('common.loading') }}</div>
-          <div v-else-if="errorText" class="state-text error">{{ errorText }}</div>
-          <div v-else-if="availableAvatars.length" class="avatar-grid">
-            <button
-              v-for="id in availableAvatars"
-              :key="id"
-              class="avatar-option"
-              :class="{ selected: id === selectedPicId }"
-              type="button"
-              @click="selectedPicId = id"
-            >
-              <img :src="getAvatarPortraitUrl(gender, id, realm, race)" :alt="`${t('game.info_panel.avatar.portrait.option_alt')} ${id}`" loading="lazy" />
+        <div class="panel-body">
+          <div class="preview-block">
+            <div class="block-title">{{ t('game.info_panel.avatar.portrait.current') }}</div>
+            <div class="avatar-preview">
+              <img v-if="previewUrl" :src="previewUrl" :alt="t('game.info_panel.avatar.portrait.preview_alt')" />
+              <div v-else class="empty-preview">{{ t('game.info_panel.avatar.portrait.empty') }}</div>
+            </div>
+          </div>
+
+          <div class="picker-block">
+            <div class="block-title">{{ t('game.info_panel.avatar.portrait.library') }}</div>
+            <div v-if="isLoading" class="state-text">{{ t('common.loading') }}</div>
+            <div v-else-if="errorText" class="state-text error">{{ errorText }}</div>
+            <div v-else-if="availableAvatars.length" class="avatar-grid">
+              <button
+                v-for="id in availableAvatars"
+                :key="id"
+                class="avatar-option"
+                :class="{ selected: id === selectedPicId }"
+                type="button"
+                @click="selectedPicId = id"
+              >
+                <img :src="getAvatarPortraitUrl(gender, id, realm, race)" :alt="`${t('game.info_panel.avatar.portrait.option_alt')} ${id}`" loading="lazy" />
+              </button>
+            </div>
+            <div v-else class="state-text">{{ t('game.info_panel.avatar.portrait.empty_library') }}</div>
+          </div>
+
+          <div class="footer">
+            <button class="action-btn primary" :disabled="!selectedPicId || submitLoading" @click="handleApply">
+              <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
+              {{ submitLoading ? t('common.loading') : t('common.confirm') }}
+            </button>
+            <button class="action-btn" :disabled="submitLoading" @click="$emit('close')">
+              {{ t('common.cancel') }}
             </button>
           </div>
-          <div v-else class="state-text">{{ t('game.info_panel.avatar.portrait.empty_library') }}</div>
-        </div>
-
-        <div class="footer">
-          <button class="action-btn primary" :disabled="!selectedPicId || submitLoading" @click="handleApply">
-            <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
-            {{ submitLoading ? t('common.loading') : t('common.confirm') }}
-          </button>
-          <button class="action-btn" :disabled="submitLoading" @click="$emit('close')">
-            {{ t('common.cancel') }}
-          </button>
         </div>
       </div>
-    </div>
+    </Transition>
   </Teleport>
 </template>
 

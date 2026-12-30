@@ -39,42 +39,44 @@ const tabs = computed((): Array<{ key: SystemMenuTab; label: string; disabled: b
 </script>
 
 <template>
-  <div v-if="visible" class="system-menu-overlay">
-    <div class="system-menu">
-      <div class="menu-header">
-        <h2>{{ t('ui.system_menu_title') }}</h2>
-        <button
-          v-if="closable !== false"
-          class="close-btn"
-          @click="emit('close')"
-          v-sound:cancel
-          :aria-label="t('ui.close')"
-        >
-          <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
-        </button>
-      </div>
+  <Transition name="motion-overlay">
+    <div v-if="visible" class="system-menu-overlay">
+      <div class="system-menu">
+        <div class="menu-header">
+          <h2>{{ t('ui.system_menu_title') }}</h2>
+          <button
+            v-if="closable !== false"
+            class="close-btn"
+            @click="emit('close')"
+            v-sound:cancel
+            :aria-label="t('ui.close')"
+          >
+            <span class="close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
+          </button>
+        </div>
 
-      <div class="menu-tabs">
-        <button
-          v-for="tab in tabs"
-          :key="tab.key"
-          :class="{ active: activeTab === tab.key }"
-          :disabled="tab.disabled"
-          @click="emit('tab-change', tab.key)"
-          v-sound:select
-        >
-          <span class="tab-inner">
-            <span class="tab-icon" :style="{ '--icon-url': `url(${tab.icon})` }" aria-hidden="true"></span>
-            <span class="tab-label">{{ tab.label }}</span>
-          </span>
-        </button>
-      </div>
+        <div class="menu-tabs">
+          <button
+            v-for="tab in tabs"
+            :key="tab.key"
+            :class="{ active: activeTab === tab.key }"
+            :disabled="tab.disabled"
+            @click="emit('tab-change', tab.key)"
+            v-sound:select
+          >
+            <span class="tab-inner">
+              <span class="tab-icon" :style="{ '--icon-url': `url(${tab.icon})` }" aria-hidden="true"></span>
+              <span class="tab-label">{{ tab.label }}</span>
+            </span>
+          </button>
+        </div>
 
-      <div class="menu-content">
-        <slot />
+        <div class="menu-content">
+          <slot />
+        </div>
       </div>
     </div>
-  </div>
+  </Transition>
 </template>
 
 <style scoped>

@@ -5,6 +5,11 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — UI transitions (Phase 3):
+  - overlay/panel enter+leave via `<Transition>` + global `.motion-*`
+    classes: SystemMenuShell, LoadingOverlay (App), InfoPanel, the 3
+    Teleport panels (SecondaryPopup, AvatarAdjustPanel,
+    AvatarPortraitPanel), LlmHelpModal, AvatarObjectiveModal
 - 2026-12-30 — Thai research (Phase 2b) — glossary v1 superseded, v2 after this:
   - `Docs/thai/`: knowledge base — `SOURCES.md` (owner links, repos, live
     novel usage evidence), `NAME-TRANSLITERATION.md` (Mandarin→Thai rules:

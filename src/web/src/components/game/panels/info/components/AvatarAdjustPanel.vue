@@ -56,125 +56,127 @@ const {
 
 <template>
   <Teleport to="body">
-    <div v-if="category" class="adjust-panel">
-      <div class="adjust-header">
-        <span class="adjust-title">{{ panelTitle }}</span>
-        <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
-          <span class="icon-mask close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
-        </button>
-      </div>
-
-      <div class="adjust-body">
-        <div class="block">
-          <div class="block-title">{{ t('game.info_panel.avatar.adjust.current') }}</div>
-
-          <div v-if="category === 'personas'" class="persona-summary">
-            <template v-if="currentPersonaSummary.length">
-              <span
-                v-for="persona in currentPersonaSummary"
-                :key="persona.id || persona.name"
-                class="persona-chip"
-                :style="{ borderColor: getEntityColor(persona) }"
-              >
-                {{ persona.name }}
-              </span>
-            </template>
-            <div v-else class="empty-text">{{ t('common.none') }}</div>
-          </div>
-
-          <EntityDetailCard
-            v-else
-            :item="singleSlotCurrentItem"
-            :empty-label="t('common.none')"
-          />
-        </div>
-
-        <div v-if="supportsCustomGeneration" class="block custom-section">
-          <div class="custom-section-header">
-            <div class="custom-section-title">{{ t('game.info_panel.avatar.adjust.custom.title') }}</div>
-          </div>
-          <select v-if="needsRealmForCustomGeneration" v-model="customRealm" class="select-input">
-            <option v-for="option in realmOptions" :key="option.value" :value="option.value">
-              {{ option.label }}
-            </option>
-          </select>
-          <textarea
-            v-model="customPrompt"
-            class="prompt-input"
-            :placeholder="t('game.info_panel.avatar.adjust.custom.prompt_placeholder')"
-          />
-          <button class="apply-btn" :disabled="draftLoading || saveDraftLoading" @click="generateCustomDraft">
-            <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${refreshIcon})` }" aria-hidden="true"></span>
-            {{ draftLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.custom.generate') }}
-          </button>
-          <div v-if="customDraft" class="draft-preview">
-            <div class="draft-name" :style="{ color: getEntityColor(draftPreviewItem) }">
-              {{ draftPreviewItem?.name }}
-            </div>
-            <EntityDetailCard :item="draftPreviewItem" :show-name="false" />
-          </div>
-          <button
-            v-if="customDraft"
-            class="apply-btn secondary"
-            :disabled="saveDraftLoading || draftLoading"
-            @click="saveCustomDraft"
-          >
-            <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
-            {{ saveDraftLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.custom.save') }}
+    <Transition name="motion-pop">
+      <div v-if="category" class="adjust-panel">
+        <div class="adjust-header">
+          <span class="adjust-title">{{ panelTitle }}</span>
+          <button class="close-btn" :aria-label="t('ui.close')" @click="$emit('close')">
+            <span class="icon-mask close-icon" :style="{ '--icon-url': `url(${xIcon})` }" aria-hidden="true"></span>
           </button>
         </div>
 
-        <div class="block grow">
-          <div class="block-title">{{ t('game.info_panel.avatar.adjust.select') }}</div>
-          <label class="search-field">
-            <span class="icon-mask search-icon" :style="{ '--icon-url': `url(${searchIcon})` }" aria-hidden="true"></span>
-            <input
-              v-model="searchText"
-              class="search-input"
-              type="text"
-              :placeholder="t('game.info_panel.avatar.adjust.search_placeholder')"
-            />
-          </label>
+        <div class="adjust-body">
+          <div class="block">
+            <div class="block-title">{{ t('game.info_panel.avatar.adjust.current') }}</div>
 
-          <div v-if="isLoading" class="state-text">{{ t('common.loading') }}</div>
-          <div v-else-if="errorText" class="state-text error">{{ errorText }}</div>
-          <div v-else class="options-list">
-            <button
-              v-for="option in filteredOptions"
-              :key="`${category}-${option.id}-${option.name}`"
-              class="option-row"
-              :class="{
-                selected: category === 'personas' ? isSelectedPersona(option) : false,
-                disabled: submitLoading,
-              }"
-              :disabled="submitLoading"
-              @click="category === 'personas' ? togglePersona(option) : handleSingleSelect(option)"
-            >
-              <div class="option-main">
-                <span class="option-name" :style="{ color: getEntityColor(option) }">{{ option.name }}</span>
+            <div v-if="category === 'personas'" class="persona-summary">
+              <template v-if="currentPersonaSummary.length">
                 <span
-                  v-if="option.grade || option.rarity"
-                  class="option-meta"
-                  :class="getOptionGradeClass(option)"
+                  v-for="persona in currentPersonaSummary"
+                  :key="persona.id || persona.name"
+                  class="persona-chip"
+                  :style="{ borderColor: getEntityColor(persona) }"
                 >
-                  {{ formatEntityGrade(option.grade || option.rarity, t) }}
+                  {{ persona.name }}
                 </span>
-                <span v-if="option.attribute" class="option-meta">{{ formatAttributeLabel(option.attribute, t) }}</span>
-                <span v-if="option.is_custom" class="option-meta custom-tag">{{ t('game.info_panel.avatar.adjust.custom.tag') }}</span>
+              </template>
+              <div v-else class="empty-text">{{ t('common.none') }}</div>
+            </div>
+
+            <EntityDetailCard
+              v-else
+              :item="singleSlotCurrentItem"
+              :empty-label="t('common.none')"
+            />
+          </div>
+
+          <div v-if="supportsCustomGeneration" class="block custom-section">
+            <div class="custom-section-header">
+              <div class="custom-section-title">{{ t('game.info_panel.avatar.adjust.custom.title') }}</div>
+            </div>
+            <select v-if="needsRealmForCustomGeneration" v-model="customRealm" class="select-input">
+              <option v-for="option in realmOptions" :key="option.value" :value="option.value">
+                {{ option.label }}
+              </option>
+            </select>
+            <textarea
+              v-model="customPrompt"
+              class="prompt-input"
+              :placeholder="t('game.info_panel.avatar.adjust.custom.prompt_placeholder')"
+            />
+            <button class="apply-btn" :disabled="draftLoading || saveDraftLoading" @click="generateCustomDraft">
+              <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${refreshIcon})` }" aria-hidden="true"></span>
+              {{ draftLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.custom.generate') }}
+            </button>
+            <div v-if="customDraft" class="draft-preview">
+              <div class="draft-name" :style="{ color: getEntityColor(draftPreviewItem) }">
+                {{ draftPreviewItem?.name }}
               </div>
-              <div v-if="option.desc" class="option-desc">{{ option.desc }}</div>
+              <EntityDetailCard :item="draftPreviewItem" :show-name="false" />
+            </div>
+            <button
+              v-if="customDraft"
+              class="apply-btn secondary"
+              :disabled="saveDraftLoading || draftLoading"
+              @click="saveCustomDraft"
+            >
+              <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
+              {{ saveDraftLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.custom.save') }}
+            </button>
+          </div>
+
+          <div class="block grow">
+            <div class="block-title">{{ t('game.info_panel.avatar.adjust.select') }}</div>
+            <label class="search-field">
+              <span class="icon-mask search-icon" :style="{ '--icon-url': `url(${searchIcon})` }" aria-hidden="true"></span>
+              <input
+                v-model="searchText"
+                class="search-input"
+                type="text"
+                :placeholder="t('game.info_panel.avatar.adjust.search_placeholder')"
+              />
+            </label>
+
+            <div v-if="isLoading" class="state-text">{{ t('common.loading') }}</div>
+            <div v-else-if="errorText" class="state-text error">{{ errorText }}</div>
+            <div v-else class="options-list">
+              <button
+                v-for="option in filteredOptions"
+                :key="`${category}-${option.id}-${option.name}`"
+                class="option-row"
+                :class="{
+                  selected: category === 'personas' ? isSelectedPersona(option) : false,
+                  disabled: submitLoading,
+                }"
+                :disabled="submitLoading"
+                @click="category === 'personas' ? togglePersona(option) : handleSingleSelect(option)"
+              >
+                <div class="option-main">
+                  <span class="option-name" :style="{ color: getEntityColor(option) }">{{ option.name }}</span>
+                  <span
+                    v-if="option.grade || option.rarity"
+                    class="option-meta"
+                    :class="getOptionGradeClass(option)"
+                  >
+                    {{ formatEntityGrade(option.grade || option.rarity, t) }}
+                  </span>
+                  <span v-if="option.attribute" class="option-meta">{{ formatAttributeLabel(option.attribute, t) }}</span>
+                  <span v-if="option.is_custom" class="option-meta custom-tag">{{ t('game.info_panel.avatar.adjust.custom.tag') }}</span>
+                </div>
+                <div v-if="option.desc" class="option-desc">{{ option.desc }}</div>
+              </button>
+            </div>
+          </div>
+
+          <div v-if="category === 'personas'" class="footer">
+            <button class="apply-btn" :disabled="submitLoading" @click="applyPersonas">
+              <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
+              {{ submitLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.apply_personas') }}
             </button>
           </div>
         </div>
-
-        <div v-if="category === 'personas'" class="footer">
-          <button class="apply-btn" :disabled="submitLoading" @click="applyPersonas">
-            <span class="icon-mask button-icon" :style="{ '--icon-url': `url(${checkIcon})` }" aria-hidden="true"></span>
-            {{ submitLoading ? t('common.loading') : t('game.info_panel.avatar.adjust.apply_personas') }}
-          </button>
-        </div>
       </div>
-    </div>
+    </Transition>
   </Teleport>
 </template>
 

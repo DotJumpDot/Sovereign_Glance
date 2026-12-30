@@ -146,7 +146,9 @@ const {
 
     </div>
 
-    <LlmHelpModal v-if="showHelpModal" @close="showHelpModal = false" />
+    <Transition name="motion-fade">
+      <LlmHelpModal v-if="showHelpModal" @close="showHelpModal = false" />
+    </Transition>
   </div>
 </template>
 
