@@ -5,6 +5,10 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Windows one-click launchers: root `start-server.bat`
+  (venv + `npm ci` check, dev server from `src\`) and
+  `llm\start-qwen4-35b-a3b-SC117-Strata-029-131k.bat` (shared
+  `C:\Code\Ai_Model` Strata 0.2.29 131K, port 8080); docs updated.
 - 2026-12-30 — LLM setup errors localized (Phase 3d): connectivity
   checks (`connectivity.py`, `init_runtime.py`) and settings API 500s
   now go through `t()`; +12 msgids in `public_api.po` for all 8 locales

@@ -36,6 +36,20 @@ cd src\web; npm ci
 (esbuild, @parcel/watcher, msw, vue-demi). Harmless: esbuild's platform
 binary is present and the build passes. Nothing needs approving.
 
+## One-click start (Windows)
+
+- **LLM first** (its own window): `llm\start-qwen4-35b-a3b-SC117-Strata-029-131k.bat`
+  — launches the shared `C:\Code\Ai_Model` install (Strata 0.2.29, 131K)
+  on `http://127.0.0.1:8080/v1`, model id `qwen4-35b-a3b-gsq-rco-iq3_xxs`.
+  Ready when the console shows the server listening; stop with Ctrl+C or
+  `C:\Code\Ai_Model\stop-local-qwen4.bat`. Any other 8080 server works as
+  long as its model id matches the saved LLM profile.
+- **Game**: double-click `start-server.bat` in the repo root — checks the
+  venv, runs `npm ci` in `src\web` when `node_modules` is missing, then
+  runs the dev server from `src\` (so the dev data root stays
+  `…-dev\fdb3746e`) and opens `http://localhost:5173`. Close the window
+  or Ctrl+C to stop.
+
 ## Run (dev — the normal way)
 
 ```bash

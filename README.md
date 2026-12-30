@@ -30,6 +30,9 @@ Short version — full instructions for both shells are in
 cd src && python src/server/main.py --dev   # backend + Vite, opens the browser
 ```
 
+Windows one-click: double-click `start-server.bat` (game) — start the
+local model first with `llm\start-qwen4-35b-a3b-SC117-Strata-029-131k.bat`.
+
 Needs an LLM to play. Any OpenAI- or Anthropic-format endpoint is set
 on the in-app Settings page; keys persist to the user data directory,
 never to the repo. `RunConfig.test_mode` runs on rule-based fallbacks
