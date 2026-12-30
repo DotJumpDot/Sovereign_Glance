@@ -5,6 +5,19 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-30 — Setup + baseline (Phase 1b):
+  - py 3.11.9 venv at the repo root (`.venv`, git-ignored),
+    `pip install -r src/requirements.txt pytest-xdist`; `npm ci` in
+    `src/web` (Node 24.19.0 / npm 11.17.0)
+  - baseline before any change: backend 1944 passed / 2 skipped (82 s);
+    frontend tsc clean, 76 files / 590 tests, build OK (1 CSS warning)
+  - `Docs/HOW_TO_RUN.md` (both shells, data-root hash gotcha, LLM
+    settings, verify + baseline), `Docs/ARCHITECTURE.md` (module map,
+    data flow, decisions), `Docs/PLAN_NOTES.md` (phase, pins, baseline)
+  - LLM profile saved to the dev data root: local 8080, OpenAI format,
+    model `qwen4-35b-a3b-gsq-rco-iq3_xxs`, no key, concurrency 4
+  - boot verified in Git Bash + PowerShell: prod build and `--dev`
+    (Vite 5173), `test_mode` game start → `ready`, 9 avatars, events
 - 2026-12-30 — Repo linked to
   [github.com/DotJumpDot/Sovereign_Glance](https://github.com/DotJumpDot/Sovereign_Glance):
   - root git repo initialized in house style (`git init -b main`); house

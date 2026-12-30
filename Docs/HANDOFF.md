@@ -6,9 +6,15 @@
 > assumed to match `Expedition_Gate` — confirm). All paths below are
 > relative to the repo root.
 >
-> **State: review only.** Nothing installed, nothing in `src/` changed,
-> no git repo at the root yet. The only edits this session made are this
-> file, one CHANGELOG line and one PLAN_NOTES line.
+> **State at writing: review only.** Nothing installed, nothing in `src/`
+> changed, no git repo at the root yet. The only edits that session made
+> are this file, one CHANGELOG line and one PLAN_NOTES line.
+>
+> **Update 2026-12-30 (same day, later):** §7–§8 were executed — repo
+> linked to `DotJumpDot/Sovereign_Glance` (full subtree history, pin
+> `d6a20ae9`) and setup verified; decisions 1–3 taken as
+> `Sovereign_Glance`, full history, local 8080. See `CHANGELOG.md` and
+> `Docs/HOW_TO_RUN.md`. Everything below is the original review text.
 >
 > Read next: `AGENTS.md` (house rules + commit style — binding), then
 > `src/AGENTS.md` (upstream's own agent rules and i18n hard constraints).
