@@ -30,11 +30,18 @@
   },
   "dependencies": {
     "@fontsource-variable/noto-sans-thai": "^6.0.0",
+    "@fontsource-variable/noto-serif-thai": "6.0.1",
+    "@fontsource/chakra-petch": "6.0.2",
+    "@fontsource/ibm-plex-sans-thai": "6.0.0",
+    "@fontsource/kanit": "6.0.2",
+    "@fontsource/prompt": "6.0.2",
+    "@fontsource/sarabun": "6.0.2",
     "@vueuse/core": "^14.0.0",
     "naive-ui": "^2.43.2",
     "pinia": "^3.0.4",
     "pixi-viewport": "^6.0.3",
     "pixi.js": "^8.14.2",
+    "thai-break": "1.5.0",
     "vfonts": "^0.0.3",
     "vue-i18n": "^9.14.5",
     "vue3-pixi": "^1.0.0-beta.3"

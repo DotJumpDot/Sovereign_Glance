@@ -5,6 +5,10 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Dependencies for the Thai UI pass: `thai-break@1.5.0`
+  (Apache-2.0 word segmenter) + six OFL Thai typefaces via fontsource
+  (Prompt, Kanit, Sarabun, IBM Plex Sans Thai, Chakra Petch, Noto
+  Serif Thai); used by the next commits.
 - 2026-12-31 — Windows one-click launchers: root `start-server.bat`
   (venv + `npm ci` check, dev server from `src\`) and
   `llm\start-qwen4-35b-a3b-SC117-Strata-029-131k.bat` (shared
