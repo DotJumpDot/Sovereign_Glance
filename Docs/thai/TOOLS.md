@@ -23,6 +23,8 @@ commit, license). This page is the "what to use it for" note.
 | Path | Use |
 |---|---|
 | `Tool/thai-glossary/validate.py` | CI-able check of `src/docs/glossary.csv`: 10 columns, 567 rows, `thai` non-empty, Thai script only (no CJK/Latin/digits) |
+| `Tool/thai-glossary/validate_locale.py` | th-TH vs en-US parity, placeholders, CJK leaks over every locale file |
+| `Tool/thai-glossary/build_domain_words.py` | Regenerates `src/web/src/data/thaiDomainWords.ts` (names + sect/region terms + glossary tokens) for the web line-breaker's custom dictionary — run after editing th-TH name CSVs or the glossary |
 
 ## Practical notes
 

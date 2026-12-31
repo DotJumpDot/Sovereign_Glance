@@ -8,6 +8,7 @@ import { worldApi } from '../api/modules/world';
 import type { AppSettingsDTO, RunConfigDTO } from '../types/api';
 import { logWarn } from '../utils/appError';
 import { DEFAULT_THAI_FONT, applyThaiFont, normalizeThaiFont } from '../utils/thaiFonts';
+import { ensureThaiLineBreaks, stopThaiLineBreaks } from '../utils/thaiLineBreak';
 import { useEventStore } from './event';
 import { useMapStore } from './map';
 import { useSectStore } from './sect';
@@ -21,6 +22,13 @@ function applyUiLocale(lang: string) {
 
   document.documentElement.lang = getHtmlLang(lang);
   document.title = i18n.global.t('common.app_title');
+
+  // Thai needs dictionary-based word boundaries to wrap cleanly
+  if (lang.startsWith('th')) {
+    void ensureThaiLineBreaks();
+  } else {
+    stopThaiLineBreaks();
+  }
 }
 
 function getFallbackWorldSecretOptions() {

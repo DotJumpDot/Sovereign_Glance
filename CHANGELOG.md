@@ -5,6 +5,11 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Thai lines break at word boundaries (Phase 5b): every Thai
+  text node gets zero-width break opportunities from the `thai-break`
+  segmenter (Chrome's built-in dictionary cut words like ครึ่|ง, เริ่ม|ต้น);
+  a custom dictionary of 1,094 names + 620 game terms keeps transliterated
+  names and sect names whole; active only while the UI is Thai.
 - 2026-12-31 — Thai font picker (Phase 5a): Settings → แบบอักษรไทย with
   7 bundled OFL faces (Noto Sans Thai, Prompt — the Maki Launcher face,
   Kanit, Sarabun, IBM Plex Sans Thai, Chakra Petch, Noto Serif Thai), a
