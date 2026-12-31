@@ -106,16 +106,24 @@ def is_yao_avatar(avatar: object | None) -> bool:
     return get_avatar_race(avatar).is_yao
 
 
+# Yao take their race as surname (狐小白); the keys resolve per content locale
+RACE_SURNAME_KEYS = {
+    "fox": "RACE_SURNAME_FOX",
+    "wolf": "RACE_SURNAME_WOLF",
+    "bird": "RACE_SURNAME_BIRD",
+    "snake": "RACE_SURNAME_SNAKE",
+    "turtle": "RACE_SURNAME_TURTLE",
+}
+RACE_SURNAME_FALLBACK = {"fox": "狐", "wolf": "狼", "bird": "鸟", "snake": "蛇", "turtle": "龟"}
+
+
 def get_race_surname(race: Race | str | None) -> str:
     race_obj = race if isinstance(race, Race) else get_race(str(race or HUMAN_RACE_ID))
-    mapping = {
-        "fox": "狐",
-        "wolf": "狼",
-        "bird": "鸟",
-        "snake": "蛇",
-        "turtle": "龟",
-    }
-    return mapping.get(race_obj.id, "")
+    key = RACE_SURNAME_KEYS.get(race_obj.id)
+    if not key:
+        return ""
+    surname = t(key)
+    return surname if surname != key else RACE_SURNAME_FALLBACK[race_obj.id]
 
 
 def is_cross_race(avatar_a: object | None, avatar_b: object | None) -> bool:

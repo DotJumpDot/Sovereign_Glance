@@ -2828,6 +2828,402 @@ msgstr "山脈が密集し、洞府や宗門の配置がより険しく感じら
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "中型"
 
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "東南平原"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr "九州南東で最も緩やかな内陸部であり、沃野と用水路、海風がともにこの開けた地を広げている。"
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "西陲流沙"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr "西の辺境の荒漠と海風が交わる地で、黄砂、塩の浜、砕石が並び立つ。"
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "北境霜原"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr "高寒地帯が内陸へ延びる寒原で、氷風が一年中絶えない。"
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "東海遠潮"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr "東部の海面は広大で、潮汐と航路が交錯し広い海区をなしている。"
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "天河湾口"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr "河と海が交わる緩やかな流れの地域で、水勢は穏やかで舟の往来に適している。"
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "東嶺山脈"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr "東部に連なる山脈は、起伏する稜線となって山と海を隔てている。"
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "中州草野"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr "広大な草原と低い丘が織りなし、凡俗と宗門が最も共に暮らしやすい地帯である。"
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "青雲林海"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr "林木は連綿と続き雲海のように広がり、風が渡るたび緑の波が幾重にも重なる。"
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "南疆辺城"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr "南疆の雨林の縁にある交易の城で、薬材、獣骨、遠行の商人がここで集散する。"
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "南嶺静海涯"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr "山嶺が海に迫る絶壁の宗門で、海霧が稜線を伝って湧き上がり、殿閣は潮音の中に半ば隠れている。"
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "東嶺浮空島"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr "東嶺山脈の上空に浮かぶ浮島群で、雲橋と飛舟が幾層もの高台を結んでいる。"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "中海孤洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr "広い海面に浮かぶ中規模の島地で、四方はすべて深い青の海域である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "北海沙島"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr "北側の浅海にある砂質の島洲で、礁浜とゴビ色の砂丘が交錯し、波が絶えず岸線を書き換える。"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "西側雨島"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr "西側海域にある湿熱の大島で、雨林が海岸すれすれに生い茂り、古藤と潮霧が陸地を深く包み込む。"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "北寒氷島"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr "北部の寒流に囲まれた氷島で、海風が砕けた雪を巻き上げ氷岸と凍原を吹き抜ける。"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "無垠海国"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr "海域そのものが主体となり、船路と潮流こそがここの地表の織り目である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "潮汐航道"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr "浅深が交わる所にできた航路の海面で、島と島を結ぶ天然の道である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "東海岩島"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr "東部の海面に隆起する岩の島で、峭壁、礁岸、稜線が互いに密着している。"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "寒潮雪島"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr "北海の寒潮が積み上げた雪峰の島で、氷崖が海の光を映し、遠目には浮かぶ白い稜線のようである。"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "中海緑洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr "島群の中央にあるやや緩やかな草木の島地で、諸島の間では珍しい開けた足場である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "青木内湾"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr "湾に抱かれた林の島で、木陰と湿った山風が重なり、木行の霊気が蓄積するのに適している。"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "赤礁火島"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr "西部島嶼の火山島で、赤い岩礁が海面へ突き出し、熱い霧がしばしば裂け目から湧き出る。"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "海田洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr "中部島嶼では珍しい肥沃な砂州で、淡水と海風がともに養い一面の田畑を生んでいる。"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "暗潮毒湾"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr "南西島嶼の縁にある毒沢の湾で、腐水、暗潮、湿熱の瘴気が混じり合っている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "南礁群山"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr "南側の島々の間に起伏する山礁の帯で、陸路は短く、いたるところで海峡に断たれている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "竹影群洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr "中南海面に散らばる竹林の小洲で、竹の影が水面に映り、風の音はしばしば潮音に呑み込まれる。"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "北霧荒島"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr "北部の孤島にある寒荒の地で、海霧と凍土がここをひときわ静かにしている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "西海礫洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr "西北の砂島の隣にある礫の洲で、風化した岩砂と塩殻が海岸を覆い尽くしている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "蓬莱外島"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr "主島群から遠く離れた孤島で、海に散った砕けた玉のようである。"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "東海金府"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr "東海岩島の奥にある金行の洞府で、海風は洞に入ると清い剣鳴りに変わる。"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "青木湾洞天"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr "青木内湾にある木行の洞天で、湿った林気と海の生気がここで凝集する。"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "北海玄水境"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr "北海の奥深くにある水行の秘境で、暗流に囲まれ、礁洞にはしばしば碧い光が浮かぶ。"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "寒潮玄宮"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr "寒潮雪島にある土行の玄宮で、氷岩と厚い土が共鳴し、洞壁は玉のようである。"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "中海城"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr "諸島の中央にある港城で、船渠、橋市、浮き桟橋が幾重にも広がり、群島の往来の要となっている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "海田城"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr "海田洲の縁に建つ農貿の城で、淡水の井戸、塩倉、穀物市場が隣り合っている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "沙礁城"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr "北海沙島にある礁岸の城で、隊商はもう砂路を歩かず、潮汐と帆船でたどり着く。"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "寒湾城"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr "北寒氷島にある避風の城で、氷岸の港と温かい石畳の街路が行き交う水系修士を守っている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "攬月港"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr "東南外島の臨海の月港で、夜には海面が月を鏡のように映し、遠航の修士が停泊して潮を眺める地である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "絶雲岩"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr "東海岩島の峭壁の宗門で、雲橋が海崖に沿って伸び、足元は巻き上がる波濤である。"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "千機礁谷"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr "中海孤洲の機関の谷で、礁洞、石橋、隠し扉が島全体を迷宮に変えている。"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "南礁回音谷"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr "南礁群山の回音谷で、海風が岩孔を通ると長い琴の音を引き出す。"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "東海迷蹤天"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr "東海岩島の折り重なる山門で、海霧が出入りし、山道と海路を見誤らせることが多い。"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "東林聖賢洲"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr "東部の林島にある碑林書院で、講堂は海に面して建ち、潮音と読誦の声が互いに応え合う。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "山口平野"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr "群山の間では珍しい平らな盆地で、河谷がここでわずかに開け、辺境の人の集まる所となっている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "西麓黄土帯"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr "西側山麓の乾いた黄土と砕石の斜面で、風砂が山口から吹き込みはするが、広大な沙漠ではない。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "南嶺密林"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr "南部山麓の湿熱な密林で、雨霧が山の勢いに沿って巻きつき消えない。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "北境雪脊"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr "高寒の雪線が稜線に沿って広がり、冷風は平地まで斜面に切り分けてしまう。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "東境狭海"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr "東側の山崖に沿って延びる狭い海で、海岸はごく狭く、しばしば群峰に押されて途切れがちな港になる。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "峡河奔流"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr "山を貫く急流の河で、水音が峡壁に響き、多くの道が河谷に沿って伸びている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "断嶺群峰"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr "山勢の最も硬い骨格の地で、峰々が互いに押し合い幾重もの断嶺をなしている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "寒玉高峰"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr "年中雪に覆われた高峰地帯で、見晴らしは開けるが、越えるのは最も難しい。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "林谷夾道"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr "山林と峡谷が並び行き、曲がりくねった隠れた山間の通路を形づくっている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "火山前庭"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr "火山の外縁の移行帯で、岩の熱と冷たい風がここで肌を合わせている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "谷地良田"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr "山谷の間で川の水に養われた田畑で、面積は大きくないが辺境では貴重な穀倉である。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "南麓毒沢"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr "南麓の林の奥にある湿地で、冷たい山水と腐植土が混じり合い危険な泥沼となる。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "万山腹地"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr "群山が重なる核心地帯で、道は狭く峰は密に、地勢はきわめて険しい。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "紫竹山坳"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr "山あいの紫竹の幽境で、竹林は岩壁に張り付いて生え、風が渡ると音はひときわ清く冷たい。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "東北凍原"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr "山脈の東北側の凍土高原で、寒風は雪線を越えてここに長く居座る。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "西嶺砕星坡"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr "西嶺外縁の砕石の斜面で、隕鉄の伝説と風化した岩層がここを一歩も進みにくくしている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "東海遺嶼"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr "東境狭海の外にある遺世の小島で、山と海の境から剥がれ落ちた欠片のようである。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "西嶺金府"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr "西嶺の断峰の奥にある金行の洞府で、剣鳴りがしばしば石壁の間を往復して響く。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "峡河玄水境"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr "峡河の曲がり目にある水行の秘境で、急流が石壁を切り裂き、深潭の霊気は冷気に凝っている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "西嶺駅城"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr "西麓の山口に建つ辺境の駅城で、鉱隊、猟師、遠行の修士がここで補給する。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "峡河城"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr "峡河の下流に座す水路の城で、山の幸と霊材が急流に沿ってここへ集まる。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "南麓浮空島"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr "南麓毒沢の上空に懸かる浮空島群で、雲橋と飛舟で下の瘴気を避けている。"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "南山迷蹤天"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr "南部群山の折り重なる山門で、山径と陣法が互いに重なり、方角を見分けるのはきわめて難しい。"
+
 msgid ", defended {region}"
 msgstr "、{region} を守り切った"
 
@@ -3429,6 +3825,21 @@ msgstr ""
 "{name}、異名: {nickname}、種族: {race}、境界: {realm}、関係: {relation}、宗門: {sect}、属性: "
 "{alignment}、外見: {appearance}、チート: {goldfinger}、功法: {technique}、武器: "
 "{weapon}、補助装備: {aux}、HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "狐"
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "狼"
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "鳥"
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "蛇"
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "亀"
 
 msgid "apprentice"
 msgstr "弟子"

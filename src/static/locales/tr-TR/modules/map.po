@@ -98,3 +98,399 @@ msgstr "Sıra sıra dağlar. Mağaralar ve tarikatlar daha sarp yerlere düşer.
 
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "Orta"
+
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "Güneydoğu Ovaları"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr "Dokuz Eyalet'in güneydoğusundaki en yumuşak iç bölgedir; verimli tarlalar, sulama kanalları ve deniz meltemi bu açık toprağı birlikte yayar."
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "Batı Sınırı Kumları"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr "Batı sınırının çölü ile deniz melteminin buluştuğu yerdir; sarı kum, tuz düzlükleri ve kırık taşlar bir arada durur."
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "Kuzey Sınırı Kırağı Ovası"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr "Yüksek soğuk kuşağın iç kesimlere uzandığı kırağı ovasıdır; buz rüzgârı yıl boyunca hiç dinmez."
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "Doğu Denizi Uzak Gelgitleri"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr "Doğudaki deniz yüzeyi engindir; gelgitler ve gemi yolları burada açık bir deniz bölgesi örer."
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "Gök Nehri Koy Ağzı"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr "Nehrin denize kavuştuğu yavaş akıntılı yerdir; suyun hâli yumuşak, kayık gidip gelmesi kolaydır."
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "Doğu Sırtı Dağları"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr "Doğuya uzanan sıradağdır; inişli çıkışlı bir sırt gibi dağı denizden ayırır."
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "Orta Eyalet Otlakları"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr "Geniş otlaklar alçak tepelerle iç içedir; ölümlülerle tarikatların bir arada yaşamasına en elverişli bölgedir."
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "Mavi Bulut Ormanı"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr "Ağaçlar bulut denizi gibi yayılarak kesintisiz uzanır; rüzgâr geçince kat kat yeşil dalgalar kabarır."
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "Güney Sınırı Serhat Kenti"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr "Güney sınırı yağmur ormanlarının kıyısındaki ticaret kentidir; şifalı otlar, hayvan kemikleri ve uzak yollardan gelen tüccarlar burada toplanıp dağılır."
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "Güney Sırtı Sessiz Deniz Yarı"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr "Sırtların denize dayandığı yerdeki sarp uçurum tarikatıdır; deniz sisi sırt boyunca yükselir, salonlar dalga sesinin içinde yarı gizlenir."
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "Doğu Sırtı Yüzen Adaları"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr "Doğu Sırtı Dağları'nın üzerindeki yüzen adalar topluluğudur; bulut köprüleri ve uçan kayıklar kat kat yüksek sekiyi birbirine bağlar."
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "Orta Deniz Yalnız Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr "Engin deniz yüzeyinde yüzen orta büyüklükte bir ada toprağıdır; dört yanı derin mavi denizdir."
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "Kuzey Denizi Kum Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr "Kuzeydeki sığ denizdeki kumlu ada toprağıdır; resif düzlükleriyle Gobi renkli kum tepeleri iç içedir, dalgalar kıyı çizgisini durmadan yeniden yazar."
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "Batı Yağmur Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr "Batıdaki deniz bölgesinin sıcak ve nemli büyük adasıdır; yağmur ormanı kıyıya yapışık büyür, eski sarmaşıklar ve gelgit sisi karayı derinden sarar."
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "Kuzey Soğuk Buz Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr "Kuzeyin soğuk akıntılarının çevrelediği buz adasıdır; deniz rüzgârı kırık karı buz kıyısı ve tundradan savurup geçirir."
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "Uçsuz Deniz Ülkesi"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr "Denizin kendisi burada ana gövdedir; gemi yolları ve akıntılar buranın yer yüzeyi dokusudur."
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "Gelgit Geçidi"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr "Derinle sığın karıştığı yerde oluşan gemi yolu denizidir; adayla ada arasındaki doğal yoldur."
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "Doğu Denizi Kaya Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr "Doğu denizinden yükselen kaya dağı adasıdır; uçurumlar, resif kıyıları ve sırtlar birbirine sımsıkı yaslanır."
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "Soğuk Dalga Kar Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr "Kuzeyin soğuk dalgalarının yığdığı karlı zirve adasıdır; buz uçurumları deniz ışığını yansıtır, uzaktan yüzen ak bir sırt gibi görünür."
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "Orta Deniz Vahası"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr "Ada topluluğunun ortasındaki daha yumuşak, otlu ağaçlı ada toprağıdır; adalar arasında seyrek görülen açık bir konaklama yeridir."
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "Qingmu İç Körfezi"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr "Körfezin kucakladığı ormanlık adadır; ağaç gölgesiyle nemli dağ rüzgârı iç içe geçer, Ağaç elementli Qi'nin birikmesine elverişlidir."
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "Kızıl Resif Ateş Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr "Batı ada zincirindeki yanardağ adasıdır; kızıl kayalıklar denize uzanır, sıcak buğu sık sık çatlaklardan dışarı sızar."
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "Deniz Tarlası Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr "Orta ada zincirinde seyrek görülen verimli taşkın düzlüğüdür; tatlı su ve deniz meltemi birlikte parça parça tarlaları besler."
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "Karanlık Akıntı Zehir Körfezi"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr "Güneybatı ada zincirinin kıyısındaki zehirli bataklık körfezidir; çürük su, karanlık akıntı ve sıcak nemli zehirli buğu birbirine karışır."
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "Güney Resif Dağları"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr "Güneydeki adalar arasında inişli çıkışlı dağ resifi kuşağıdır; kara yolları kısadır ama her yerde boğazlarla kesilir."
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "Bambu Gölgesi Adaları"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr "Orta-güney deniz yüzeyine dağılmış küçük bambu adacıklarıdır; bambu gölgesi suya vurur, rüzgârın sesi çoğu zaman dalga sesine karışıp kaybolur."
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "Kuzey Sisi Issız Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr "Kuzeydeki tek başına adanın soğuk ve ıssız toprağıdır; deniz sisi ve donmuş toprak burayı olağanüstü sessiz kılar."
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "Batı Denizi Çakıl Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr "Kuzeybatıdaki kum adasının yanındaki çakıl adasıdır; yıpranmış kaya kumu ve tuz kabuğu kıyıyı baştan başa kaplar."
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "Penglai Dış Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr "Ana ada topluluğundan uzak tek başına adadır; denize saçılmış bir yeşim kırıntısı gibidir."
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "Doğu Denizi Altın Konağı"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr "Doğu Denizi Kaya Adası'nın derinindeki Metal elementli inziva mağarasıdır; deniz rüzgârı mağaraya girince berrak kılıç tınısına dönüşür."
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "Qingmu Koyu Mağarası"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr "Qingmu İç Körfezi'ndeki Ağaç elementli mağara cennetidir; nemli orman havası ve denizin yaşam gücü burada toplanır."
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "Kuzey Denizi Kara Su Diyarı"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr "Kuzey Denizi'nin derinindeki Su elementli gizli diyardır; karanlık akıntılar çevreler, resif mağaralarında sık sık yeşim yeşili ışık belirir."
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "Soğuk Dalga Gizemli Sarayı"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr "Soğuk Dalga Kar Adası'ndaki Toprak elementli gizemli saraydır; buz kayasıyla kalın toprak birlikte tınlar, mağara duvarları yeşim gibidir."
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "Orta Deniz Kenti"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr "Adaların ortasındaki liman kentidir; tersaneler, köprü çarşıları ve yüzen iskeleler kat kat açılır, adalar arası ulaşımın merkezidir."
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "Deniz Tarlası Kenti"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr "Deniz Tarlası Adası'nın kıyısına kurulmuş tarım ticaret kentidir; tatlı su kuyuları, tuz ambarları ve tahıl pazarı yan yanadır."
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "Kum Resifi Kenti"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr "Kuzey Denizi Kum Adası'ndaki resif kıyısı kentidir; kervanlar artık kum yolundan geçmez, gelgit ve yelkenliyle ulaşır."
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "Soğuk Körfez Kenti"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr "Kuzey Soğuk Buz Adası'ndaki rüzgâr sığınaklı kenttir; buz kıyısı limanı ve sıcak taş sokaklar gelip geçen Su elementli yetişimcileri korur."
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "Ay Kucaklayan Liman"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr "Güneydoğu dış adalarındaki denize bakan ay limanıdır; gece deniz yüzeyi ayı ayna gibi yansıtır, uzak yol yetişimcileri demir atıp gelgit seyreder."
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "Bulut Kesen Kaya"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr "Doğu Denizi Kaya Adası'nın uçurum tarikatıdır; bulut köprüleri deniz uçurumu boyunca uzanır, ayağının altında kabaran dalgalar vardır."
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "Bin Düzenek Resif Vadisi"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr "Orta Deniz Yalnız Adası'ndaki düzenek vadisidir; resif mağaraları, taş köprüler ve gizli kapılar bütün küçük adayı labirente çevirir."
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "Güney Resif Yankı Vadisi"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr "Güney Resif Dağları'ndaki yankı vadisidir; deniz rüzgârı kaya deliklerinden geçerken uzun uzun qin sesi sürükler."
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "Doğu Denizi Kayıp İz Göğü"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr "Doğu Denizi Kaya Adası'ndaki katlanmış dağ kapısıdır; deniz sisi içeri girip çıkar, insanları sık sık dağ yoluyla deniz yolunu karıştırır."
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "Doğu Ormanı Bilge Adası"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr "Doğu orman adasındaki dikilitaş ormanı akademisidir; ders salonları denize bakacak biçimde kurulmuştur, dalga sesiyle okuma sesi birbirine karşılık verir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "Dağ Geçidi Düzlüğü"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr "Dağlar arasında seyrek görülen düzlüktür; nehir vadisi burada biraz açılır, sınır halkının toplandığı yerdir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "Batı Eteği Sarı Toprak Kuşağı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr "Batı eteğindeki kuru sarı toprak ve çakıl yamaçlardır; kum fırtınası dağ geçidinden içeri dolar ama burası engin bir çöl değildir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "Güney Sırtı Sık Ormanı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr "Güney dağlarının eteğindeki sıcak nemli sık ormandır; yağmur sisi dağın biçimini izleyerek dolaşır, dağılmaz."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "Kuzey Sınırı Kar Sırtı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr "Yüksek soğuk kar çizgisi sırt boyunca yayılır; soğuk rüzgâr düzlükleri bile yamaca çevirir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "Doğu Sınırı Dar Denizi"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr "Doğuda dağ uçurumuna yapışarak uzanan dar denizdir; kıyısı çok dardır, çoğu zaman dağlar tarafından kesintili koylara sıkıştırılır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "Kanyon Nehri Akıntısı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr "Dağları delip geçen hızlı nehirdir; su sesi kanyon duvarları arasında yankılanır, birçok yol nehir vadisi boyunca uzanır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "Kırık Sırt Dorukları"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr "Dağın en katı iskelet bölgesidir; zirveler birbirini sıkıştırır, kat kat kırık sırtlar oluşturur."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "Soğuk Yeşim Yüce Doruğu"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr "Yıl boyu karla örtülü yüksek zirve bölgesidir; görüş alanı geniştir ama geçmesi de en zordur."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "Orman Vadisi Geçidi"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr "Dağ ormanı ile kanyon yan yana uzanır, kıvrımlı ve gizli bir dağ yolu oluşturur."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "Yanardağ Avlusu"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr "Yanardağın dış kenarındaki geçiş kuşağıdır; kayanın sıcağı ile soğuk rüzgâr burada göğüs göğüse çarpışır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "Vadi Tarlaları"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr "Vadide nehir suyunun beslediği tarlalardır; alanı büyük değildir ama sınırın seyrek tahıl ambarıdır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "Güney Eteği Zehir Bataklığı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr "Güney eteğindeki ormanın derinindeki sulak alandır; soğuk dağ suyu ile çürük toprak birleşip tehlikeli bataklığa dönüşür."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "On Bin Dağ İçi"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr "Dağların üst üste yığıldığı çekirdek bölgedir; yollar dar, zirveler sık, arazi son derece sarptır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "Mor Bambu Dağ Çukuru"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr "Dağ çukurundaki mor bambu inziva yurdudur; bambu ormanı kaya duvarına yapışık büyür, rüzgâr geçince ses olağanüstü serin ve berrak olur."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "Kuzeydoğu Tundrası"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr "Sıradağların kuzeydoğu yanındaki donmuş yayladır; soğuk rüzgâr kar çizgisini aştıktan sonra burada uzun süre yerleşir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "Batı Sırtı Kırık Yıldız Yamacı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr "Batı Sırtı'nın dış kıyısındaki çakıl yamacıdır; göktaşı demiri efsaneleri ve yıpranmış kaya katmanları burada adım atmayı güçleştirir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "Doğu Denizi Kayıp Adacığı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr "Doğu Sınırı Dar Denizi'nin ötesindeki tek başına küçük adadır; dağla denizin birleştiği yerden kopmuş bir kırıntı gibidir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "Batı Sırtı Altın Konağı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr "Batı Sırtı'nın kırık zirvelerinin derinindeki Metal elementli inziva mağarasıdır; kılıç tınısı sık sık taş duvarlar arasında gidip gelir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "Kanyon Nehri Kara Su Diyarı"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr "Kanyon Nehri'nin döndüğü yerdeki Su elementli gizli diyardır; hızlı akıntı kaya duvarını yarar, derin göletteki Qi soğuğa dönüşür."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "Batı Sırtı Menzil Kenti"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr "Batı eteğindeki geçitte kurulmuş sınır menzil kentidir; maden ekipleri, avcılar ve uzak yol yetişimcileri burada iaşe alır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "Kanyon Nehri Kenti"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr "Kanyon Nehri'nin aşağı akışında oturan su yolu kentidir; dağ ürünleri ve ruhsal malzemeler hızlı akıntı boyunca buraya toplanır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "Güney Eteği Yüzen Adaları"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr "Güney Eteği Zehir Bataklığı'nın üzerine asılmış yüzen adalar topluluğudur; bulut köprüleri ve uçan kayıklarla aşağıdaki zehirli buğudan kaçınır."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "Güney Dağları Kayıp İz Göğü"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr "Güney dağlarındaki katlanmış dağ kapısıdır; dağ patikası ile dizilimler iç içe geçer, yönü seçmek son derece zordur."

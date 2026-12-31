@@ -5,6 +5,7 @@ from src.classes.environment.sect_region import SectRegion
 from src.utils.df import game_configs, get_str, get_int, get_float
 from src.classes.essence import EssenceType
 from src.classes.core.sect import sects_by_id  # 直接导入已加载的宗门数据
+from src.i18n import t
 from src.run.map_presets import resolve_map_source_file
 from src.run.map_source import (
     MapSource,
@@ -30,6 +31,29 @@ def load_cultivation_world_map(map_id: str | None = None) -> Map:
     )
 
 
+def _localized_override(map_id: str | None, region_id: int, field: str, fallback: str) -> str:
+    """
+    Map presets override region names/descriptions in Chinese; the catalog
+    holds MAP_REGION_<MAP>_<ID>_<FIELD> entries (modules/map.po) per locale.
+    """
+    key = f"MAP_REGION_{str(map_id or 'classic').upper()}_{region_id}_{field.upper()}"
+    text = t(key)
+    return text if text != key else fallback
+
+
+def _localized_overrides(
+    map_id: str | None, overrides: dict[int, dict[str, object]]
+) -> dict[int, dict[str, object]]:
+    return {
+        region_id: {
+            **override,
+            "name": _localized_override(map_id, region_id, "name", str(override.get("name") or "")),
+            "desc": _localized_override(map_id, region_id, "desc", str(override.get("desc") or "")),
+        }
+        for region_id, override in overrides.items()
+    }
+
+
 def build_map_from_source(
     source: MapSource,
     *,
@@ -41,26 +65,25 @@ def build_map_from_source(
         source.region_rows,
         wilderness_tile=source.wilderness_tile,
     )
+    resolved_map_id = map_id or source.map_id
+    region_overrides = _localized_overrides(
+        resolved_map_id,
+        {region_id: override.to_dict() for region_id, override in source.region_overrides.items()},
+    )
     game_map = build_map_from_rows(
         tile_rows,
         source.region_rows,
-        map_id=map_id or source.map_id,
+        map_id=resolved_map_id,
         map_name=map_name,
         preset_version=preset_version if preset_version is not None else source.version,
-        region_overrides={
-            region_id: override.to_dict()
-            for region_id, override in source.region_overrides.items()
-        },
+        region_overrides=region_overrides,
     )
     game_map.wilderness_tile = source.wilderness_tile
     game_map.landmarks = {
         region_id: landmark.to_dict()
         for region_id, landmark in source.landmarks.items()
     }
-    game_map.region_overrides = {
-        region_id: override.to_dict()
-        for region_id, override in source.region_overrides.items()
-    }
+    game_map.region_overrides = region_overrides
     game_map.map_source = map_source_to_dict(source)
     return game_map
 

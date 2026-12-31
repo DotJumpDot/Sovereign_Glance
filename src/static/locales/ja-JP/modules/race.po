@@ -29,3 +29,23 @@ msgstr "妖族の来歴制約: この人物は{race}であり、出自は山林�
 
 msgid "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
 msgstr "{name}、異名: {nickname}、種族: {race}、境界: {realm}、関係: {relation}、宗門: {sect}、属性: {alignment}、外見: {appearance}、チート: {goldfinger}、功法: {technique}、武器: {weapon}、補助装備: {aux}、HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "狐"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "狼"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "鳥"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "蛇"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "亀"
+

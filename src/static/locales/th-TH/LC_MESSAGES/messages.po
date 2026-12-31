@@ -2955,6 +2955,522 @@ msgstr "เทือกเขาหนาแน่นทำให้ถ้ำบ
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "กลาง"
 
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "ที่ราบตะวันออกเฉียงใต้"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr ""
+"ผืนดินตอนในอันราบเรียบที่สุดทางตะวันออกเฉียงใต้ของจิ่วโจว ทุ่งอุดมสมบูรณ์ "
+"คลองชลประทานและลมทะเลร่วมกันแผ่คลี่ออกเป็นผืนดินโล่งกว้างนี้"
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "ทะเลทรายสุดแดนตะวันตก"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr ""
+"ที่ซึ่งทะเลทรายชายแดนตะวันตกรวมกับลมทะเล ทรายเหลือง "
+"แปลงเกลือและเศษหินอยู่ร่วมกัน"
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "ทุ่งน้ำค้างแข็งแดนเหนือ"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr ""
+"ทุ่งน้ำค้างแข็งที่เขตหนาวสูงทอดลึกเข้ามาในแผ่นดิน "
+"ลมน้ำแข็งพัดไม่หยุดหย่อนตลอดปี"
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "กระแสไกลทะเลตะวันออก"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr ""
+"ผืนทะเลทางตะวันออกกว้างใหญ่ "
+"น้ำขึ้นน้ำลงกับเส้นทางเดินเรือสานกันเป็นผืนทะเลกว้างโล่ง"
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "ปากอ่าวแม่น้ำสวรรค์"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr ""
+"บริเวณน้ำไหลเอื่อยที่แม่น้ำบรรจบทะเล กระแสน้ำอ่อนโยน เรือพายไปมาได้สะดวก"
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "เทือกเขาตะวันออก"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr ""
+"เทือกเขายาวต่อเนื่องทางตะวันออก "
+"ทอดตัวเป็นแนวสันเขาสูงต่ำแบ่งขุนเขาออกจากทะเล"
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "ทุ่งหญ้าจงโจว"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr ""
+"ทุ่งหญ้ากว้างใหญ่สลับกับเนินเตี้ย ๆ "
+"เป็นแถบที่เหมาะที่สุดสำหรับให้ปุถุชนและสำนักอยู่ร่วมกัน"
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "ป่าดงชิงอวิ๋น"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr ""
+"ต้นไม้ทอดต่อเนื่องราวทะเลเมฆที่แผ่คลี่ "
+"เมื่อลมพัดผ่านก็ซัดเป็นคลื่นเขียวซ้อนกันเป็นชั้น ๆ"
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "เมืองชายแดนใต้"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr ""
+"เมืองการค้าที่ชายขอบป่าฝนแดนใต้ สมุนไพร "
+"กระดูกสัตว์และพ่อค้าเดินทางไกลต่างมาชุมนุมและกระจายสินค้ากันที่นี่"
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "ชายผาทะเลเงียบเทือกเขาใต้"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr ""
+"สำนักบนหน้าผาสูงชันที่เทือกเขาจรดทะเล หมอกทะเลลอยขึ้นตามสันเขา "
+"หมู่ตำหนักแฝงกายอยู่ครึ่งหนึ่งในเสียงคลื่น"
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "เกาะลอยฟ้าเทือกเขาตะวันออก"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr ""
+"หมู่เกาะลอยฟ้าเหนือเทือกเขาตะวันออก "
+"สะพานเมฆกับเรือบินเชื่อมต่อแท่นสูงเป็นชั้น ๆ เข้าด้วยกัน"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "เกาะเดี่ยวทะเลกลาง"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr "เกาะขนาดกลางที่ลอยอยู่บนผืนทะเลกว้าง รอบด้านล้วนเป็นผืนน้ำสีครามเข้ม"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "เกาะทรายทะเลเหนือ"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr ""
+"เกาะทรายในทะเลตื้นทางเหนือ แนวหินโสโครกสลับกับเนินทรายสีเทาราวทะเลทรายกรวด "
+"คลื่นทะเลจึงเขียนแนวชายฝั่งใหม่ไม่หยุดหย่อน"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "เกาะฝนฝั่งตะวันตก"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr ""
+"เกาะใหญ่ร้อนชื้นในทะเลฝั่งตะวันตก ป่าฝนขึ้นติดชายฝั่ง "
+"เถาโบราณกับหมอกคลื่นห่อหุ้มผืนดินไว้ลึก"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "เกาะน้ำแข็งเขตหนาวเหนือ"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr ""
+"เกาะน้ำแข็งที่กระแสหนาวทางเหนือล้อมรอบ "
+"ลมทะเลพัดเกล็ดหิมะพาดผ่านชายฝั่งน้ำแข็งและทุ่งเยือกแข็ง"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "อาณาจักรทะเลไร้ขอบ"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr ""
+"ตัวผืนทะเลเองกลายเป็นเนื้อหลัก "
+"เส้นทางเรือและกระแสน้ำต่างหากคือลวดลายพื้นผิวของที่นี่"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "เส้นทางน้ำขึ้นน้ำลง"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr ""
+"ผืนน้ำเส้นทางเดินเรือที่เกิดตรงรอยต่อระหว่างน้ำลึกกับน้ำตื้น "
+"คือเส้นทางธรรมชาติระหว่างเกาะกับเกาะ"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "เกาะหินทะเลตะวันออก"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr ""
+"เกาะหินภูเขาที่ผุดขึ้นจากผืนทะเลทางตะวันออก หน้าผาสูงชัน "
+"ชายหินโสโครกและสันเขาอัดแน่นติดกัน"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "เกาะหิมะคลื่นหนาว"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr ""
+"เกาะยอดเขาหิมะที่คลื่นหนาวทะเลเหนือซัดทับถมขึ้นมา หน้าผาน้ำแข็งสะท้อนแสงทะเล"
+" มองไกลราวสันเขาสีขาวที่ลอยอยู่"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "ดินแดนอุดมกลางทะเล"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr ""
+"เกาะไม้หญ้าที่ค่อนข้างราบเรียบกลางหมู่เกาะ "
+"เป็นที่พักเปิดโล่งที่หาได้ยากในบรรดาเกาะทั้งหลาย"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "อ่าวในชิงมู่"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr ""
+"เกาะป่าที่อ่าวโอบล้อมไว้ ร่มไม้กับลมเขาชื้น ๆ ซ้อนทับกัน "
+"เหมาะแก่การสะสมปราณวิญญาณธาตุไม้"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "เกาะไฟแนวหินแดง"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr ""
+"เกาะภูเขาไฟในแนวเกาะทางตะวันตก แนวหินสีชาดยื่นล้ำลงสู่ทะเล "
+"ไอร้อนมักพวยพุ่งจากรอยแยก"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "เกาะทุ่งนาทะเล"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr ""
+"ผืนดินอุดมที่หาได้ยากในแนวเกาะตอนกลาง "
+"น้ำจืดกับลมทะเลร่วมกันหล่อเลี้ยงทุ่งนาเป็นผืน ๆ"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "อ่าวพิษกระแสมืด"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr ""
+"อ่าวบึงพิษริมขอบแนวเกาะตะวันตกเฉียงใต้ น้ำเน่า "
+"กระแสมืดและไอพิษร้อนชื้นคลุกเคล้ากัน"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "หมู่เขาแนวหินใต้"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr ""
+"แถบภูเขาหินโสโครกที่ทอดตัวเป็นลูกคลื่นระหว่างเกาะทางใต้ ทางบกสั้น ๆ "
+"แต่ถูกช่องแคบตัดขาดทุกช่วง"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "หมู่เกาะเงาไผ่"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr ""
+"เกาะไผ่น้อย ๆ กระจายอยู่บนผืนทะเลกลางตอนใต้ เงาไผ่สะท้อนผิวน้ำ "
+"เสียงลมมักถูกเสียงคลื่นกลบหาย"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "เกาะร้างหมอกเหนือ"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr ""
+"ผืนดินหนาวร้างบนเกาะโดดเดี่ยวทางเหนือ "
+"หมอกทะเลกับดินเยือกแข็งทำให้ที่นี่เงียบสงัดเป็นพิเศษ"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "เกาะกรวดทะเลตะวันตก"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr ""
+"เกาะกรวดข้างเกาะทรายทางตะวันตกเฉียงเหนือ "
+"ทรายหินผุกร่อนและเปลือกเกลือคลุมชายฝั่งเต็มผืน"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "เกาะนอกเผิงไหล"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr ""
+"เกาะโดดเดี่ยวห่างไกลจากหมู่เกาะหลัก ราวเศษหยกที่หล่นกระจัดกระจายอยู่บนทะเล"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "วังทองทะเลตะวันออก"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr ""
+"ถ้ำบำเพ็ญเพียรธาตุทองในส่วนลึกของเกาะหินทะเลตะวันออก "
+"ลมทะเลที่พัดเข้าถ้ำกลายเป็นเสียงกระบี่กังวานใส"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "ถ้ำสวรรค์อ่าวชิงมู่"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr ""
+"ถ้ำสวรรค์ธาตุไม้ในอ่าวในชิงมู่ ไอป่าชื้น ๆ "
+"กับพลังชีวิตจากทะเลมาชุมนุมกันที่นี่"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "แดนเสวียนสุ่ยทะเลเหนือ"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr ""
+"ดินแดนลับธาตุน้ำในส่วนลึกของทะเลเหนือ กระแสมืดล้อมรอบ "
+"ถ้ำหินโสโครกมักปรากฏแสงเขียวอมฟ้าให้เห็นบ่อย ๆ"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "วังลึกลับคลื่นหนาว"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr ""
+"วังลึกลับธาตุดินในเกาะหิมะคลื่นหนาว หินน้ำแข็งกับดินหนาร่วมก้องกังวาน "
+"ผนังถ้ำราวหยก"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "เมืองทะเลกลาง"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr ""
+"เมืองท่ากลางหมู่เกาะ อู่เรือ ตลาดสะพานและท่าเรือลอยน้ำเรียงตัวออกเป็นชั้น ๆ "
+"เป็นศูนย์กลางการไปมาของหมู่เกาะ"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "เมืองทุ่งนาทะเล"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr ""
+"เมืองค้าขายของชาวไร่ที่สร้างอยู่ริมเกาะทุ่งนาทะเล บ่อน้ำจืด "
+"ยุ้งเกลือและตลาดข้าวอยู่ติดกัน"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "เมืองแนวหินทราย"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr ""
+"เมืองชายหินโสโครกบนเกาะทรายทะเลเหนือ "
+"กองคาราวานไม่เดินทางทางบกผ่านทรายอีกต่อไป "
+"แต่มาถึงด้วยเรือตามกระแสน้ำขึ้นน้ำลง"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "เมืองอ่าวหนาว"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr ""
+"เมืองหลบลมบนเกาะน้ำแข็งเขตหนาวเหนือ ท่าเรือชายน้ำแข็งกับตรอกหินอุ่น ๆ "
+"คอยคุ้มครองผู้บำเพ็ญธาตุน้ำที่สัญจรไปมา"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "ท่าเรือหลานเยว่"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr ""
+"ท่าเรือจันทร์ริมทะเลบนเกาะนอกทางตะวันออกเฉียงใต้ "
+"ยามค่ำผืนทะเลสะท้อนจันทร์ราวกระจก "
+"เป็นที่จอดเรือชมคลื่นของผู้บำเพ็ญเดินทางไกล"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "หินเจวี่ยหยุน"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr ""
+"สำนักหน้าผาของเกาะหินทะเลตะวันออก สะพานเมฆทอดตัวไปตามหน้าผาทะเล "
+"เบื้องล่างคือคลื่นที่ม้วนกลิ้ง"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "หุบเขาพันกลไกแนวหิน"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr ""
+"หุบเขากลไกบนเกาะเดี่ยวทะเลกลาง ถ้ำหินโสโครก "
+"สะพานหินและประตูลับเปลี่ยนเกาะเล็กทั้งเกาะให้เป็นเขาวงกต"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "หุบเขาสะท้อนเสียงแนวหินใต้"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr ""
+"หุบเขาสะท้อนเสียงในหมู่เขาแนวหินใต้ "
+"ยามลมทะเลลอดช่องหินก็ลากเสียงพิณยาวยาวออกมา"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "ฟ้าเขาวงกตทะเลตะวันออก"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr ""
+"ประตูสำนักพับซ้อนบนเกาะหินทะเลตะวันออก หมอกทะเลไหลเข้าออกอยู่ระหว่างนั้น "
+"มักทำให้คนหลงผิดว่าทางใดเป็นทางเขา ทางใดเป็นทางน้ำ"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "เกาะปราชญ์ป่าตะวันออก"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr ""
+"สำนักศึกษาป่าศิลาจารึกบนเกาะป่าทางตะวันออก หอบรรยายสร้างชิดทะเล "
+"เสียงคลื่นกับเสียงท่องตำรารับส่งกัน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "แอ่งราบปากเขา"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr ""
+"แอ่งราบที่หาได้ยากระหว่างหมู่เขา หุบเขาแม่น้ำกางออกเล็กน้อยตรงนี้ "
+"เป็นที่รวมผู้คนของชายแดน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "แถบดินเหลืองตีนเขาตะวันตก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr ""
+"ดินเหลืองแห้งกับเนินหินร่วนที่ตีนเขาฝั่งตะวันตก ลมทรายพัดทะลุปากเขามา "
+"แต่ที่นี่ไม่ใช่ทะเลทรายกว้างใหญ่"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "ป่าทึบเทือกเขาใต้"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr "ป่าทึบร้อนชื้นที่ตีนเขาทางใต้ ฝนหมอกเลาะตามรูปเขาวนเวียนไม่จางหาย"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "สันเขาหิมะแดนเหนือ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr "เส้นหิมะเขตหนาวสูงแผ่ไปตามสันเขา ลมหนาวยังตัดผืนราบให้กลายเป็นลาดชัน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "ทะเลแคบแดนตะวันออก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr ""
+"ทะเลแคบที่ทอดเลียบหน้าผาฝั่งตะวันออก ชายฝั่งแคบนัก "
+"มักถูกหมู่เขาบีบจนเป็นอ่าวที่ขาดเป็นช่วง ๆ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "แม่น้ำหุบเขาไหลเชี่ยว"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr ""
+"แม่น้ำเชี่ยวที่ไหลทะลุผ่านภูเขา เสียงน้ำก้องกังวานระหว่างผนังหุบเขา "
+"หลายเส้นทางทอดไปตามหุบเขาแม่น้ำ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "หมู่ยอดเขาทิวเขาขาด"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr ""
+"เขตโครงกระดูกเขาที่แข็งที่สุด ยอดเขาบีบอัดกันจนเกิดเป็นสันเขาขาดเป็นชั้น ๆ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "ยอดเขาสูงหยกเย็น"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr ""
+"เขตยอดเขาสูงที่หิมะปกคลุมตลอดปี ทัศนียภาพเปิดกว้าง "
+"แต่ก็ยากแก่การข้ามผ่านที่สุด"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "เส้นทางหุบเขาป่า"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr ""
+"ป่าเขากับหุบเขาดิ่งทอดขนานกัน "
+"กลายเป็นช่องทางระหว่างเขาที่คดเคี้ยวและซ่อนเร้น"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "ลานหน้าภูเขาไฟ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr "แถบเปลี่ยนผ่านที่ขอบนอกภูเขาไฟ ความร้อนในหินกับลมหนาวปะทะกันซึ่งหน้า"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "ทุ่งนาอุดมหุบเขา"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr ""
+"ทุ่งนาที่น้ำในหุบเขาหล่อเลี้ยงขึ้นมา พื้นที่ไม่ใหญ่โต "
+"แต่เป็นยุ้งข้าวที่หาได้ยากของชายแดน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "บึงพิษตีนเขาใต้"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr ""
+"บึงชื้นลึกในป่าที่ตีนเขาทางใต้ น้ำเขาหนาวกับดินผุทับถมกันเป็นหนองโคลนอันตราย"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "ใจกลางเทือกเขานับหมื่น"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr "ใจกลางที่หมู่เขาซ้อนทับกัน ทางแคบ ยอดเขาหนาแน่น พื้นที่อันตรายยิ่งนัก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "แอ่งเขาไผ่ม่วง"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr ""
+"ดินแดนลับไผ่ม่วงในแอ่งเขา ป่าไผ่ขึ้นติดผนังหิน "
+"ยามลมพัดผ่านเสียงก็เย็นเฉียบเป็นพิเศษ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "ทุ่งเยือกแข็งตะวันออกเฉียงเหนือ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr ""
+"ที่ราบสูงดินเยือกแข็งด้านตะวันออกเฉียงเหนือของเทือกเขา "
+"ลมหนาวข้ามเส้นหิมะมาแล้วก็ยึดครองที่นี่อยู่นาน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "เนินดาวแตกเทือกเขาตะวันตก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr ""
+"ลาดเศษหินที่ขอบนอกเทือกเขาตะวันตก "
+"ตำนานเหล็กอุกกาบาตกับชั้นหินผุกร่อนทำให้ที่นี่เดินไปสักก้าวยังยาก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "เกาะโดดเดี่ยวทะเลตะวันออก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr ""
+"เกาะเล็กโดดเดี่ยวหลังทะเลแคบแดนตะวันออก "
+"ราวเศษชิ้นที่ลอกหลุดไปจากรอยต่อของภูเขากับทะเล"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "วังทองเทือกเขาตะวันตก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr ""
+"ถ้ำบำเพ็ญเพียรธาตุทองในส่วนลึกของยอดเขาหักเทือกเขาตะวันตก "
+"เสียงกระบี่ก้องกลับไปมาอยู่เสมอระหว่างผนังหิน"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "แดนเสวียนสุ่ยแม่น้ำหุบเขา"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr ""
+"ดินแดนลับธาตุน้ำตรงจุดที่แม่น้ำหุบเขาเปลี่ยนทาง กระแสเชี่ยวผ่าผนังหิน "
+"วังน้ำลึกมีปราณวิญญาณกลั่นเป็นความเย็น"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "เมืองด่านเทือกเขาตะวันตก"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr ""
+"เมืองด่านชายแดนที่สร้างตรงปากเขาตีนเขาฝั่งตะวันตก คณะขุดแร่ "
+"นายพรานและผู้บำเพ็ญเดินทางไกลต่างมาเติมเสบียงที่นี่"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "เมืองแม่น้ำหุบเขา"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr ""
+"เมืองทางน้ำที่ตั้งอยู่ปลายน้ำของแม่น้ำหุบเขา "
+"ของป่ากับวัสดุวิญญาณไหลตามกระแสเชี่ยวมารวมที่นี่"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "เกาะลอยฟ้าตีนเขาใต้"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr ""
+"หมู่เกาะลอยฟ้าที่แขวนอยู่เหนือบึงพิษตีนเขาใต้ "
+"ใช้สะพานเมฆกับเรือบินหลบเลี่ยงไอพิษเบื้องล่าง"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "ฟ้าเขาวงกตเทือกเขาใต้"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr ""
+"ประตูสำนักพับซ้อนในหมู่เขาทางใต้ เส้นทางเขาและค่ายกลซ้อนเข้าหากัน "
+"ยากยิ่งที่จะบอกทิศทาง"
+
 msgid ", defended {region}"
 msgstr ", ป้องกัน {region} ไว้ได้"
 
@@ -3600,6 +4116,21 @@ msgstr ""
 "ความสัมพันธ์: {relation}, สำนัก: {sect}, ฝ่าย: {alignment}, รูปลักษณ์: "
 "{appearance}, พรสวรรค์พิเศษ: {goldfinger}, เคล็ดวิชา: {technique}, อาวุธ: "
 "{weapon}, อุปกรณ์เสริม: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "จิ้งจอก"
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "หมาป่า"
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "นก"
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "งู"
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "เต่า"
 
 msgid "apprentice"
 msgstr "ศิษย์"

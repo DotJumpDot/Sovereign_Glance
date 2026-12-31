@@ -48,10 +48,18 @@ or future additions.
 8. **Tests** — from `src/`:
    `pytest tests/test_frontend_locales.py tests/test_backend_locales.py
    tests/test_i18n_modules.py tests/test_language.py
-   tests/test_csv_loading.py` (92 passed) + full
-   `pytest -m "not docker" -n auto --dist loadfile` (2045 passed,
-   2 skipped); `cd web && npm run type-check && npm run test &&
-   npm run build` (77 files / 599 tests, tsc clean, build ok).
+   tests/test_csv_loading.py tests/test_locale_leaks.py` (2026-12-31:
+   96 passed) + full `pytest -m "not docker" -n auto --dist loadfile`
+   (2051 passed, 2 skipped); `cd web && npm run type-check && npm run
+   test && npm run build` (80 files / 622 tests, tsc clean, build ok).
+9. **Content that bypassed the catalog** (added 2026-12-31): the three
+   map presets carry `region_overrides` in Chinese in `map.json` — they
+   resolve through `MAP_REGION_<MAP>_<ID>_{NAME,DESC}` in
+   `modules/map.po` (132 entries per locale); yao surnames through
+   `RACE_SURNAME_*` in `modules/race.po`; save-file `game_time` through
+   `date_format_year_month`. `tests/test_locale_leaks.py` guards all
+   three. When upstream adds a preset override, add the keys to all 8
+   `map.po` files and rebuild.
 
 ## Hard rules that tests enforce
 

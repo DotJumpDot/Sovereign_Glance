@@ -84,6 +84,13 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/composables/useRegionDetailPanel.ts`, `useCreateAvatarPanel.ts` | 2026-12-31 (Phase 5c) | `、` / `（）` hardcoded punctuation → `common.list_separator` / ASCII parentheses
 | `src/web/src/locales/<lang>/common.json` (all 8) | 2026-12-31 (Phase 5c) | +`colon`, `quote_open`, `quote_close` (zh `：` `「」`, th `: ` `“”`, fr ` : ` `« »` …)
 | `src/web/src/__tests__/components/game/RoleplayDock.test.ts`, `__tests__/components/game/panels/DynastyOverviewModal.test.ts`, `__tests__/components/game/panels/info/AvatarDetail.test.ts`, `__tests__/composables/useDetailPanelComposables.test.ts` | 2026-12-31 (Phase 5c) | follow the dock height (236/286) and the catalog punctuation fixtures
+| `src/src/classes/race.py` | 2026-12-31 (Phase 5d) | yao surnames go through the catalog: `RACE_SURNAME_{FOX,WOLF,BIRD,SNAKE,TURTLE}` keys (was hardcoded `狐 狼 鸟 蛇 龟`, so Thai games showed `蛇ซี`); falls back to the Chinese when a catalog lacks the key |
+| `src/static/locales/<lang>/modules/race.po` (all 8) | 2026-12-31 (Phase 5d) | +5 `RACE_SURNAME_*` msgids (th `จิ้งจอก หมาป่า นก งู เต่า`, en `Fox Wolf Bird Snake Turtle` …) |
+| `src/src/run/load_map.py` | 2026-12-31 (Phase 5d) | map-preset `region_overrides` (66 names + 66 descriptions in the 3 presets, Chinese only) resolve through `MAP_REGION_<MAP>_<ID>_{NAME,DESC}` in `build_map_from_source`, so region objects and `/api/v1/query/world/map` follow the content locale; the raw Chinese stays the fallback |
+| `src/static/locales/<lang>/modules/map.po` (all 8) | 2026-12-31 (Phase 5d) | +132 `MAP_REGION_*` msgids per locale (names + descriptions of every preset override; th follows the glossary — ที่ราบตะวันออกเฉียงใต้, ทุ่งหญ้าจงโจว, ถ้ำบำเพ็ญเพียรธาตุทอง …) |
+| `src/static/locales/<lang>/LC_MESSAGES/messages.{po,mo}` (all 8) | 2026-12-31 (Phase 5d) | rebuilt with `tools/i18n/build_mo.py` for the race + map entries |
+| `src/src/sim/save/sections/save_sections.py` | 2026-12-31 (Phase 5d) | save metadata `game_time` uses `date_format_year_month` instead of hardcoded `年…月` (Thai list showed `150年1月`) |
+| `src/tests/test_locale_leaks.py` (new) | 2026-12-31 (Phase 5d) | 4 tests: yao surname per locale + missing-key fallback, every preset override translated and CJK-free in th/en/vi/fr/tr, save date format
 
 ## Bumping the pin
 

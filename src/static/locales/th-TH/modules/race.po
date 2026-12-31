@@ -44,3 +44,23 @@ msgstr ""
 "ความสัมพันธ์: {relation}, สำนัก: {sect}, ฝ่าย: {alignment}, รูปลักษณ์: "
 "{appearance}, พรสวรรค์พิเศษ: {goldfinger}, เคล็ดวิชา: {technique}, อาวุธ: "
 "{weapon}, อุปกรณ์เสริม: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "จิ้งจอก"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "หมาป่า"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "นก"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "งู"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "เต่า"
+

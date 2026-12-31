@@ -29,3 +29,23 @@ msgstr "Yao backstory constraint: this character is {race}. Their origin should 
 
 msgid "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
 msgstr "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Fox"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Wolf"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Bird"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Snake"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Turtle"
+

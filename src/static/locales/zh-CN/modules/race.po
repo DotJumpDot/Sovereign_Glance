@@ -29,3 +29,23 @@ msgstr "妖族身世约束：此角色是{race}，出身应来自山林、荒野
 
 msgid "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
 msgstr "{name}，绰号：{nickname}，种族：{race}，境界：{realm}，关系：{relation}，宗门：{sect}，阵营：{alignment}，外貌：{appearance}，金手指：{goldfinger}，功法：{technique}，武器：{weapon}，辅助装备：{aux}，HP：{hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "狐"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "狼"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "鸟"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "蛇"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "龟"
+

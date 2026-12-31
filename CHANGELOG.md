@@ -5,6 +5,12 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Content leaks fixed (Phase 5d): yao surnames, the 66
+  map-preset region names/descriptions and the save-file game time were
+  hardcoded Chinese and leaked into every non-Chinese locale
+  (`蛇ซี`, `东南平原` on the Thai map, `150年1月` in the save list); all
+  three now go through the catalog (+137 msgids × 8 locales, Thai per the
+  glossary), with `tests/test_locale_leaks.py` guarding them.
 - 2026-12-31 — Thai-responsive layouts (Phase 5c): the Chinese-tuned
   layouts now flex for Thai — new-game form (200px labels, 720px panel),
   status bar wraps instead of colliding, event-panel filters wrap,

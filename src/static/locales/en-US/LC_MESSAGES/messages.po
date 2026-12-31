@@ -3004,6 +3004,539 @@ msgstr "Dense mountain ranges make caves and sect grounds feel more perilous."
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "Medium"
 
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "Southeastern Plains"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr ""
+"The gentlest heartland in the southeast of the Nine Provinces, where fertile"
+" fields, river channels, and sea breezes spread this open land together."
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "Western Frontier Quicksand"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr ""
+"Where the western frontier desert meets the sea wind, yellow sand, salt "
+"flats, and loose stone lie side by side."
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "Northern Frost Plain"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr ""
+"A cold plain reaching inland from the alpine zone, with icy winds that never"
+" rest through the year."
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "Eastern Sea Far Tides"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr ""
+"The eastern waters stretch vast, their tides and sea lanes weaving an open "
+"expanse of ocean."
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "Tianhe Bay Mouth"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr ""
+"A slow-water reach where river meets sea, gentle enough for boats to come "
+"and go with ease."
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "Eastern Ridge Mountains"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr ""
+"A long mountain range in the east, rising like a rolling spine that parts "
+"the mountains from the sea."
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "Zhongzhou Grasslands"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr ""
+"Broad grasslands interweave with low hills, the land best suited for mortals"
+" and sects to dwell side by side."
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "Azure Cloud Forest Sea"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr ""
+"Endless trees spread like a sea of clouds, rolling in layers of green waves "
+"whenever the wind passes."
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "Southern Border Town"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr ""
+"A trade town at the edge of the southern rainforests, where herbs, beast "
+"bones, and far-traveled merchants gather and disperse."
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "Southern Ridge Silent Sea Cliff"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr ""
+"A sect on the sheer cliffs where the ridges meet the sea, sea mist climbing "
+"the ridgelines while its halls lie half-hidden in the sound of the tides."
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "Eastern Ridge Floating Isles"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr ""
+"A cluster of floating isles above the Eastern Ridge Mountains, linked tier "
+"upon tier by cloud bridges and flying boats."
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "Central Sea Lone Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr ""
+"A mid-sized island adrift on the wide sea, ringed on every side by deep blue"
+" waters."
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "Northern Sea Sand Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr ""
+"A sandy island in the shallow northern waters, where reef flats and Gobi-"
+"hued dunes interlock and the waves keep redrawing the shoreline."
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "Western Rain Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr ""
+"A hot, damp island in the western sea, its rainforest growing right to the "
+"shore, where ancient vines and tidal mist wrap the land deep."
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "Northern Cold Ice Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr ""
+"An ice island ringed by northern cold currents, sea wind sweeping broken "
+"snow across frozen shores and tundra."
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "Boundless Sea Kingdom"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr ""
+"The sea itself is the land here, and shipping lanes and currents are its "
+"only terrain."
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "Tidal Sea Lane"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr ""
+"A sea lane formed where the deep and shallow waters meet, the natural road "
+"between island and island."
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "Eastern Sea Rock Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr ""
+"A rocky island heaved up from the eastern sea, its cliffs, reef shores, and "
+"ridgelines pressed tight together."
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "Cold Tide Snow Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr ""
+"A snow-peaked island piled up by the northern cold tides, its ice cliffs "
+"catching the sea light like a floating white ridge seen from afar."
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "Central Sea Oasis"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr ""
+"A gentler, green isle in the middle of the island chain, a rare open "
+"foothold among the isles."
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "Qingmu Inner Bay"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr ""
+"A forested island cradled in a bay, where shade and damp mountain wind "
+"overlap, well suited for Wood-element qi to gather."
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "Crimson Reef Fire Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr ""
+"A volcanic island in the western chain, its crimson reefs reaching into the "
+"sea and hot mist often rising from the cracks."
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "Sea Field Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr ""
+"A rare stretch of fertile flats in the central chain, where fresh water and "
+"sea wind together nurture broad fields."
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "Dark Tide Poison Bay"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr ""
+"A poisoned bay at the edge of the southwestern chain, where foul water, dark"
+" undercurrents, and hot, damp miasma mingle."
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "Southern Reef Mountains"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr ""
+"A rolling belt of mountain reefs among the southern islands, its land routes"
+" short and cut off at every turn by straits."
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "Bamboo Shadow Isles"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr ""
+"Little bamboo islets scattered across the central-southern sea, their "
+"shadows mirrored in the water while the wind's voice is swallowed by the "
+"tides."
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "Northern Mist Barren Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr ""
+"A cold, barren waste on a lone northern island, where sea mist and frozen "
+"ground settle it into uncommon silence."
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "Western Sea Gravel Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr ""
+"A gravel islet beside the northwestern sand isle, its shore paved with "
+"weathered grit and salt crust."
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "Penglai Outer Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr ""
+"A lone island far from the main chain, like a shard of jade scattered upon "
+"the sea."
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "Eastern Sea Gold Mansion"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr ""
+"A Gold-element cave dwelling deep in the Eastern Sea Rock Isle, where sea "
+"wind turns to ringing sword-song as it enters the cave."
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "Qingmu Bay Grotto-Heaven"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr ""
+"A Wood-element grotto-heaven in Qingmu Inner Bay, where damp forest air and "
+"the sea's vitality gather together."
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "Northern Sea Xuanshui Realm"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr ""
+"A Water-element secret realm deep in the northern sea, ringed by dark "
+"currents, where jade-green light often surfaces in the reef caves."
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "Cold Tide Mystic Palace"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr ""
+"An Earth-element mystic palace in the Cold Tide Snow Isle, where ice rock "
+"and thick earth resonate and the cave walls gleam like jade."
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "Central Sea City"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr ""
+"A port city at the center of the isles, its docks, bridge markets, and "
+"floating wharves unfolding in layers as the hub of all traffic among the "
+"islands."
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "Sea Field City"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr ""
+"A farm-trade town built on the rim of Sea Field Isle, where freshwater "
+"wells, salt storehouses, and grain markets stand side by side."
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "Sand Reef City"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr ""
+"A reef-shore town on the Northern Sea Sand Isle, where caravans no longer "
+"cross the sands but arrive by tide and sail."
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "Cold Bay City"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr ""
+"A sheltered town on the Northern Cold Ice Isle, whose frozen-shore harbor "
+"and warm-stone lanes protect the Water-element cultivators who pass through."
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "Lanyue Port"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr ""
+"A sea-facing moon harbor on the outer southeastern isles, where the sea "
+"mirrors the moon like glass at night and far-voyaging cultivators anchor to "
+"watch the tide."
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "Jueyun Crag"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr ""
+"A cliffside sect on the Eastern Sea Rock Isle, its cloud bridges strung "
+"along the sea cliff with rolling breakers right below."
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "Thousand Mechanisms Reef Valley"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr ""
+"A valley of mechanisms on the Central Sea Lone Isle, where reef caves, stone"
+" bridges, and hidden doors turn the whole island into a maze."
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "Southern Reef Echo Valley"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr ""
+"An echoing valley in the Southern Reef Mountains, where sea wind through the"
+" rock holes drags out long zither-like notes."
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "Eastern Sea Maze Heaven"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr ""
+"A folded mountain gate on the Eastern Sea Rock Isle, where sea mist drifts "
+"in and out and often makes travelers mistake the mountain path for the sea "
+"road."
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "Eastern Forest Sage Isle"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr ""
+"A stele-forest academy on the eastern forest isle, its lecture halls built "
+"facing the sea, where tide-song and recitation answer one another."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "Mountain Pass Basin"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr ""
+"A rare flat basin among the mountains, where the river valley opens a little"
+" and the frontier's people gather."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "Western Foot Loess Belt"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr ""
+"Dry loess and scree slopes at the western mountain foot, where windblown "
+"sand pours in through the passes though no open desert lies beyond."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "Southern Ridge Deep Forest"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr ""
+"A hot, damp forest at the foot of the southern mountains, rain mist coiling "
+"along the slopes and never lifting."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "Northern Frontier Snow Ridge"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr ""
+"The alpine snowline spreads along the ridge, and cold wind cuts even the "
+"flat ground into slope."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "Eastern Frontier Narrow Sea"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr ""
+"A narrow sea hugging the cliffs on the east, its shore so tight that the "
+"peaks pinch it into broken coves."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "Gorge River Torrent"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr ""
+"A swift river cutting through the mountains, its roar echoing between gorge "
+"walls, with many roads following its valley."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "Broken Ridge Peaks"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr ""
+"The hardest backbone of the range, where peaks crowd against each other into"
+" layer upon layer of broken ridges."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "Cold Jade High Peak"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr ""
+"A high peak region under snow all year, wide in view yet the hardest of all "
+"to cross."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "Forest Valley Pass"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr ""
+"Mountain woods and gorges run side by side, forming a winding, hidden "
+"passage through the mountains."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "Volcano Forecourt"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr ""
+"A transition zone on the volcano's outer rim, where hot rock and cold wind "
+"clash at close quarters."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "Valley Farmlands"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr ""
+"Fields fed by river water in the mountain valley, small in area yet a rare "
+"granary on the frontier."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "Southern Foot Poison Marsh"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr ""
+"A wetland deep in the southern foot's woods, where cold mountain water and "
+"rotting soil mix into a treacherous bog."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "Myriad Mountains Hinterland"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr ""
+"The core of range upon range of mountains, where paths are narrow, peaks "
+"crowd thick, and the terrain is perilous in the extreme."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "Purple Bamboo Mountain Hollow"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr ""
+"A secluded purple bamboo hollow, its groves clinging to the rock walls, the "
+"wind through them unusually clear and cold."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "Northeast Tundra"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr ""
+"A frozen plateau on the northeastern side of the range, where winter wind "
+"crosses the snowline and settles in for long stays."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "Western Ridge Shattered Star Slope"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr ""
+"A scree slope on the outer edge of the Western Ridge, where legends of "
+"meteoric iron and weathered rock layers make every step a struggle."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "Eastern Sea Lost Islet"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr ""
+"A lone islet beyond the Eastern Frontier Narrow Sea, like a flake peeled "
+"away from the border where mountains meet the sea."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "Western Ridge Gold Mansion"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr ""
+"A Gold-element cave dwelling deep in the broken peaks of the Western Ridge, "
+"where sword-song rings back and forth across the stone walls."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "Gorge River Xuanshui Realm"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr ""
+"A Water-element secret realm at the bend of the Gorge River, where rapids "
+"split the rock walls and the deep pools chill the qi to frost."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "Western Ridge Relay City"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr ""
+"A frontier relay town built at the pass of the western foothills, where "
+"mining crews, hunters, and far-traveling cultivators all resupply."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "Gorge River City"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr ""
+"A river town at the lower reaches of the Gorge River, where mountain goods "
+"and spirit materials flow in along the rapids."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "Southern Foot Floating Isles"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr ""
+"Floating isles hanging above the Southern Foot Poison Marsh, using cloud "
+"bridges and flying boats to stay clear of the miasma below."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "Southern Mountains Maze Heaven"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr ""
+"A folded mountain gate in the southern ranges, where mountain paths and "
+"formations nest inside one another until direction is nearly impossible to "
+"tell."
+
 msgid ", defended {region}"
 msgstr ", defended {region}"
 
@@ -3659,6 +4192,21 @@ msgstr ""
 "{relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, "
 "Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, "
 "Auxiliary: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Fox"
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Wolf"
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Bird"
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Snake"
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Turtle"
 
 msgid "apprentice"
 msgstr "Apprentice"

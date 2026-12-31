@@ -45,3 +45,23 @@ msgstr ""
 "Tarikat: {sect}, Taraf: {alignment}, Görünüş: {appearance}, Altın Parmak: "
 "{goldfinger}, Teknik: {technique}, Silah: {weapon}, Yardımcı: {aux}, Can: "
 "{hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Tilki"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Kurt"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Kuş"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Yılan"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Kaplumbağa"
+

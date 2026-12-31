@@ -3094,6 +3094,557 @@ msgstr ""
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "Moyen"
 
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "Plaines du Sud-Est"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr ""
+"Le cœur le plus doux du sud-est des Neuf Provinces, où champs fertiles, "
+"canaux et brises marines déploient ensemble cette terre ouverte."
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "Sables Mouvants de la Frontière Ouest"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr ""
+"Là où le désert de la frontière ouest rejoint le vent de mer, sable jaune, "
+"plages de sel et pierres éparses se côtoient."
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "Plaine de Givre du Nord"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr ""
+"Une plaine froide qui s'étend des hauteurs alpines vers l'intérieur, où les "
+"vents de glace ne cessent jamais de l'année."
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "Marées Lointaines de la Mer de l'Est"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr ""
+"Les eaux orientales s'étendent à perte de vue, leurs marées et leurs routes "
+"maritimes tissant une vaste étendue d'océan."
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "Embouchure de la Baie du Fleuve Céleste"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr ""
+"Un cours d'eau paisible où le fleuve rejoint la mer, assez doux pour que les"
+" barques aillent et viennent aisément."
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "Chaîne des Crêtes de l'Est"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr ""
+"Une longue chaîne de montagnes à l'est, tel une échine ondoyante qui sépare "
+"les monts de la mer."
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "Prairies de Zhongzhou"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr ""
+"De vastes prairies mêlées de collines basses, la terre la plus propice à la "
+"cohabitation des mortels et des sectes."
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "Mer Forestière de Qingyun"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr ""
+"Des arbres sans fin s'étendent comme une mer de nuages, roulant en vagues "
+"vertes superposées chaque fois que le vent passe."
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "Ville Frontière du Sud"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr ""
+"Une ville marchande à la lisière des forêts tropicales du Sud, où herbes "
+"médicinales, os de bêtes et marchands venus de loin se rassemblent et se "
+"dispersent."
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "Falaise de la Mer Silencieuse des Crêtes du Sud"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr ""
+"Une secte sur les falaises abruptes où les crêtes rejoignent la mer, la "
+"brume marine montant le long des arêtes tandis que ses salles restent à demi"
+" cachées dans le bruit des marées."
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "Îles Flottantes des Crêtes de l'Est"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr ""
+"Un chapelet d'îles flottantes au-dessus de la chaîne de l'Est, reliées étage"
+" par étage par des ponts de nuages et des bateaux volants."
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "Île Solitaire de la Mer Centrale"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr ""
+"Une île de taille moyenne à la dérive sur la vaste mer, entourée de toutes "
+"parts d'eaux bleu profond."
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "Île de Sable de la Mer du Nord"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr ""
+"Une île sableuse dans les eaux peu profondes du nord, où plates-formes de "
+"récifs et dunes couleur Gobi s'entrelacent tandis que les vagues redessinent"
+" sans cesse le rivage."
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "Île des Pluies de l'Ouest"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr ""
+"Une grande île chaude et humide de la mer occidentale, sa forêt tropicale "
+"poussant jusqu'au rivage, où lianes anciennes et brume des marées "
+"enveloppent profondément la terre."
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "Île de Glace du Froid Boréal"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr ""
+"Une île de glace ceinte des courants froids du nord, le vent marin balayant "
+"la neige brisée sur les côtes gelées et la toundra."
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "Royaume de la Mer Infinie"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr ""
+"La mer elle-même est ici la terre ferme, et les routes maritimes comme les "
+"courants en sont le seul relief."
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "Chenal des Marées"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr ""
+"Un chenal né là où les eaux profondes et peu profondes se rencontrent, la "
+"route naturelle entre les îles."
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "Île Rocheuse de la Mer de l'Est"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr ""
+"Une île de roche soulevée de la mer orientale, dont falaises, rivages de "
+"récifs et arêtes se pressent étroitement."
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "Île de Neige des Marées Froides"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr ""
+"Une île aux cimes enneigées amassée par les marées froides du nord, ses "
+"falaises de glace reflétant la lumière marine comme une arête blanche "
+"flottant au loin."
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "Oasis de la Mer Centrale"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr ""
+"Une île de verdure plus douce au milieu de l'archipel, un rare point d'appui"
+" ouvert parmi les îles."
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "Baie Intérieure de Qingmu"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr ""
+"Une île forestière blottie dans une baie, où ombrage et vent de montagne "
+"humide se superposent, propice à l'accumulation du qi de l'élément Bois."
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "Île de Feu du Récif Pourpre"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr ""
+"Une île volcanique de la chaîne occidentale, ses récifs pourpres s'avançant "
+"dans la mer et une brume brûlante s'échappant souvent des fissures."
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "Île des Champs Marins"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr ""
+"Une rare étendue de terres fertiles dans la chaîne centrale, où l'eau douce "
+"et le vent marin nourrissent ensemble de larges champs."
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "Baie Empoisonnée des Courants Sombres"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr ""
+"Une baie marécageuse empoisonnée au bord de la chaîne du sud-ouest, où eaux "
+"fétides, courants sombres et miasmes chauds et humides se mêlent."
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "Montagnes des Récifs du Sud"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr ""
+"Une bande ondoyante de monts et de récifs entre les îles du sud, dont les "
+"routes terrestres, toutes brèves, sont coupées à chaque pas par des "
+"détroits."
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "Archipel des Ombres de Bambou"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr ""
+"De petits îlots de bambous dispersés sur la mer du centre-sud, leurs ombres "
+"mirées dans l'eau tandis que la voix du vent est engloutie par les marées."
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "Île Désolée des Brumes du Nord"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr ""
+"Une étendue froide et déserte sur une île solitaire du nord, où brume marine"
+" et sol gelé l'enveloppent d'un silence singulier."
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "Île de Gravier de la Mer de l'Ouest"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr ""
+"Un îlot de gravier près de l'île de sable du nord-ouest, son rivage pavé de "
+"sable altéré et de croûtes de sel."
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "Île Extérieure de Penglai"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr ""
+"Une île solitaire loin de l'archipel principal, tel un éclat de jade "
+"éparpillé sur la mer."
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "Palais d'Or de la Mer de l'Est"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr ""
+"Une demeure souterraine de l'élément Métal au fond de l'Île Rocheuse de la "
+"Mer de l'Est, où le vent marin se change en un clair chant d'épée dès qu'il "
+"entre dans la grotte."
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "Grotte-Ciel de la Baie de Qingmu"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr ""
+"Une grotte-ciel de l'élément Bois dans la Baie Intérieure de Qingmu, où "
+"l'air humide des bois et la vitalité de la mer se concentrent."
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "Royaume Xuanshui de la Mer du Nord"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr ""
+"Un domaine secret de l'élément Eau au fond de la mer du Nord, ceint de "
+"courants sombres, où une lueur verte surgit souvent dans les grottes des "
+"récifs."
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "Palais Mystique des Marées Froides"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr ""
+"Un palais mystique de l'élément Terre dans l'Île de Neige des Marées "
+"Froides, où roche de glace et terre épaisse résonnent et les parois de la "
+"grotte luisent comme du jade."
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "Cité de la Mer Centrale"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr ""
+"Une cité portuaire au centre des îles, ses cales, marchés-ponts et quais "
+"flottants se déployant par étages comme le carrefour de tous les échanges de"
+" l'archipel."
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "Cité des Champs Marins"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr ""
+"Une ville agricole et marchande bâtie au bord de l'Île des Champs Marins, où"
+" puits d'eau douce, entrepôts de sel et marchés aux grains se côtoient."
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "Cité du Récif de Sable"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr ""
+"Une ville de rivage au récif sur l'Île de Sable de la Mer du Nord, où les "
+"caravanes ne traversent plus les sables mais arrivent au gré des marées et à"
+" la voile."
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "Cité de la Baie Froide"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr ""
+"Une ville abritée sur l'Île de Glace du Froid Boréal, dont le port de côte "
+"gelée et les ruelles de pierre chaude protègent les cultivateurs de "
+"l'élément Eau qui passent."
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "Port Lanyue"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr ""
+"Un port lunaire face à la mer sur les îles extérieures du sud-est, où la mer"
+" reflète la lune comme un miroir la nuit et où les cultivateurs au long "
+"cours jettent l'ancre pour contempler les marées."
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "Rocher de Jueyun"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr ""
+"Une secte à flanc de falaise sur l'Île Rocheuse de la Mer de l'Est, ses "
+"ponts de nuages tendus le long du rivage abrupt avec les lames qui roulent "
+"juste en dessous."
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "Vallée des Mille Mécanismes du Récif"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr ""
+"Une vallée de mécanismes sur l'Île Solitaire de la Mer Centrale, où grottes "
+"de récifs, ponts de pierre et portes dérobées transforment l'île entière en "
+"labyrinthe."
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "Vallée des Échos des Récifs du Sud"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr ""
+"Une vallée d'échos dans les Montagnes des Récifs du Sud, où le vent marin à "
+"travers les trous de la roche tire de longues notes de cithare."
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "Ciel du Labyrinthe de la Mer de l'Est"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr ""
+"Une porte de montagne repliée sur l'Île Rocheuse de la Mer de l'Est, où la "
+"brume marine entre et sort et fait souvent confondre le chemin des monts "
+"avec la route de la mer."
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "Île des Sages de la Forêt de l'Est"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr ""
+"Une académie de forêt de stèles sur l'île forestière de l'est, ses salles de"
+" cours tournées vers la mer, où le chant des marées et celui des récitations"
+" se répondent."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "Bassin du Col"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr ""
+"Un bassin plat rare parmi les montagnes, où la vallée de la rivière "
+"s'élargit un peu, lieu de rassemblement des gens de la frontière."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "Ceinture de Lœss du Pied Ouest"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr ""
+"Pentes de lœss sec et d'éboulis au pied occidental de la montagne, où le "
+"sable porté par le vent s'engouffre par les cols sans être pour autant un "
+"vaste désert."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "Forêt Dense des Crêtes du Sud"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr ""
+"Une forêt chaude et humide au pied des monts du sud, où pluie et brume "
+"s'enroulent le long des pentes sans jamais se lever."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "Crête Enneigée de la Frontière Nord"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr ""
+"La ligne de neige alpine s'étend le long de la crête, et le vent froid "
+"découpe même les terrains plats en pentes."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "Mer Étroite de la Frontière Est"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr ""
+"Une mer étroite longeant les falaises à l'est, dont le rivage si resserré "
+"est souvent pincé par les pics en criques discontinues."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "Torrent du Fleuve des Gorges"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr ""
+"Une rivière rapide qui coupe à travers les monts, son grondement résonnant "
+"entre les parois de la gorge, avec de nombreuses routes suivant sa vallée."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "Pics des Crêtes Brisées"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr ""
+"La charpente la plus dure de la chaîne, où les pics se pressent les uns "
+"contre les autres en couches de crêtes brisées."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "Haut Pic de Jade Froid"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr ""
+"Une région de hauts pics sous la neige toute l'année, vaste de vue mais la "
+"plus difficile à franchir."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "Passage de la Vallée Forestière"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr ""
+"Bois de montagne et gorges vont de pair, formant un passage tortueux et "
+"caché à travers les monts."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "Parvis du Volcan"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr ""
+"Une zone de transition au bord extérieur du volcan, où chaleur de la roche "
+"et vent froid s'affrontent corps à corps."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "Terres Fertiles de la Vallée"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr ""
+"Des champs nourris par l'eau de la rivière dans la vallée, de petite surface"
+" mais grenier rare pour la frontière."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "Marais Empoisonné du Pied Sud"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr ""
+"Une zone humide au fond des bois du pied sud, où l'eau froide des monts et "
+"l'humus se mêlent en un bourbier dangereux."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "Cœur des Dix Mille Montagnes"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr ""
+"Le centre où les chaînes se superposent, avec des chemins étroits, des pics "
+"serrés et un relief extrêmement périlleux."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "Creux de Montagne des Bambous Pourpres"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr ""
+"Un recoin retiré de bambous pourpres dans un creux de montagne, les bosquets"
+" collés aux parois rocheuses, le vent y étant d'une clarté froide toute "
+"particulière."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "Toundra du Nord-Est"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr ""
+"Un plateau gelé du côté nord-est de la chaîne, où le vent froid franchit la "
+"ligne de neige et s'installe longuement."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "Pente des Étoiles Brisées des Crêtes de l'Ouest"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr ""
+"Une pente d'éboulis au bord extérieur des Crêtes de l'Ouest, où légendes de "
+"fer météorique et couches de roche altérée rendent chaque pas pénible."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "Îlot Perdu de la Mer de l'Est"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr ""
+"Un petit îlot solitaire au-delà de la Mer Étroite de la Frontière Est, tel "
+"un éclat détaché de la limite où les monts rencontrent la mer."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "Palais d'Or des Crêtes de l'Ouest"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr ""
+"Une demeure souterraine de l'élément Métal au fond des pics brisés des "
+"Crêtes de l'Ouest, où le chant des épées résonne sans cesse entre les parois"
+" de pierre."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "Royaume Xuanshui du Fleuve des Gorges"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr ""
+"Un domaine secret de l'élément Eau au tournant du Fleuve des Gorges, où les "
+"rapides fendent la paroi rocheuse et où le qi des bassins profonds se fige "
+"en froid."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "Cité-Relais des Crêtes de l'Ouest"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr ""
+"Une ville-relais de frontière bâtie au col du pied occidental, où équipes "
+"minières, chasseurs et cultivateurs voyageurs viennent tous se ravitailler."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "Cité du Fleuve des Gorges"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr ""
+"Une ville fluviale au cours inférieur du Fleuve des Gorges, où produits des "
+"monts et matériaux spirituels affluent le long des rapides."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "Îles Flottantes du Pied Sud"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr ""
+"Des îles flottantes suspendues au-dessus du Marais Empoisonné du Pied Sud, "
+"utilisant ponts de nuages et bateaux volants pour éviter les miasmes en "
+"dessous."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "Ciel du Labyrinthe des Montagnes du Sud"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr ""
+"Une porte de montagne repliée dans les chaînes du sud, où sentiers et "
+"formations s'emboîtent jusqu'à rendre le sens de l'orientation presque "
+"impossible."
+
 msgid ", defended {region}"
 msgstr ", a défendu {region}"
 
@@ -3766,6 +4317,21 @@ msgstr ""
 "{relation}, Secte : {sect}, Alignement : {alignment}, Apparence : "
 "{appearance}, Doigt d'or : {goldfinger}, Technique : {technique}, Arme : "
 "{weapon}, Auxiliaire : {aux}, PV : {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Renard"
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Loup"
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Oiseau"
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Serpent"
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Tortue"
 
 msgid "apprentice"
 msgstr "Apprenti"

@@ -3006,6 +3006,532 @@ msgstr "Núi non dày đặc, động phủ và tông môn phân bố hiểm tr�
 msgid "MAP_PRESET_SIZE_MEDIUM"
 msgstr "Trung bình"
 
+msgid "MAP_REGION_CLASSIC_101_NAME"
+msgstr "Đông Nam Bình Nguyên"
+
+msgid "MAP_REGION_CLASSIC_101_DESC"
+msgstr ""
+"Vùng đất lòng chảo bằng phẳng nhất phía đông nam Cửu Châu, đồng ruộng màu "
+"mỡ, sông ngòi và gió biển cùng nhau trải rộng mảnh đất khoáng đạt này."
+
+msgid "MAP_REGION_CLASSIC_102_NAME"
+msgstr "Tây Thùy Lưu Sa"
+
+msgid "MAP_REGION_CLASSIC_102_DESC"
+msgstr ""
+"Nơi hoang mạc miền tây biên thùy gặp gió biển, cát vàng, bãi muối và đá vụn "
+"cùng tồn tại."
+
+msgid "MAP_REGION_CLASSIC_104_NAME"
+msgstr "Bắc Cảnh Sương Nguyên"
+
+msgid "MAP_REGION_CLASSIC_104_DESC"
+msgstr ""
+"Sương nguyên lạnh giá từ vùng cao hàn ăn sâu vào nội lục, gió băng thổi "
+"không ngừng suốt năm."
+
+msgid "MAP_REGION_CLASSIC_105_NAME"
+msgstr "Đông Hải Viễn Triều"
+
+msgid "MAP_REGION_CLASSIC_105_DESC"
+msgstr ""
+"Mặt biển phía đông rộng lớn, thủy triều và hàng đạo giao thoa thành vùng "
+"biển khoáng đạt."
+
+msgid "MAP_REGION_CLASSIC_106_NAME"
+msgstr "Thiên Hà Loan Khẩu"
+
+msgid "MAP_REGION_CLASSIC_106_DESC"
+msgstr ""
+"Vùng nước chảy chậm nơi sông gặp biển, dòng nước hiền hòa, thuận tiện cho "
+"thuyền bè qua lại."
+
+msgid "MAP_REGION_CLASSIC_107_NAME"
+msgstr "Đông Lĩnh Sơn Mạch"
+
+msgid "MAP_REGION_CLASSIC_107_DESC"
+msgstr ""
+"Dãy núi trải dài phía đông, tựa một đường sống núi nhấp nhô ngăn cách núi "
+"với biển."
+
+msgid "MAP_REGION_CLASSIC_109_NAME"
+msgstr "Trung Châu Thảo Dã"
+
+msgid "MAP_REGION_CLASSIC_109_DESC"
+msgstr ""
+"Thảo nguyên rộng lớn đan xen đồi thấp, là vùng thích hợp nhất cho phàm nhân "
+"và tông môn cùng chung sống."
+
+msgid "MAP_REGION_CLASSIC_110_NAME"
+msgstr "Thanh Vân Lâm Hải"
+
+msgid "MAP_REGION_CLASSIC_110_DESC"
+msgstr ""
+"Cây rừng trải dài không dứt như biển mây, khi gió qua lại cuộn lên từng lớp "
+"sóng xanh."
+
+msgid "MAP_REGION_CLASSIC_302_NAME"
+msgstr "Nam Cương Biên Thành"
+
+msgid "MAP_REGION_CLASSIC_302_DESC"
+msgstr ""
+"Thành thương mại nơi rìa rừng mưa Nam Cương, dược liệu, xương thú và thương "
+"khách đường xa tụ họp nơi đây."
+
+msgid "MAP_REGION_CLASSIC_403_NAME"
+msgstr "Nam Lĩnh Tĩnh Hải Nhai"
+
+msgid "MAP_REGION_CLASSIC_403_DESC"
+msgstr ""
+"Tông môn trên vách đá dựng nơi núi giáp biển, sương biển dâng theo sống núi,"
+" điện các nửa khuất trong tiếng sóng."
+
+msgid "MAP_REGION_CLASSIC_409_NAME"
+msgstr "Đông Lĩnh Phù Không Đảo"
+
+msgid "MAP_REGION_CLASSIC_409_DESC"
+msgstr ""
+"Quần đảo lơ lửng trên không phía trên Đông Lĩnh Sơn Mạch, cầu mây và phi chu"
+" nối liền từng tầng đài cao."
+
+msgid "MAP_REGION_ISLAND_SEAS_101_NAME"
+msgstr "Trung Hải Cô Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_101_DESC"
+msgstr ""
+"Đảo cỡ trung bình trôi nổi trên mặt biển rộng, bốn bề đều là biển xanh thẳm."
+
+msgid "MAP_REGION_ISLAND_SEAS_102_NAME"
+msgstr "Bắc Hải Sa Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_102_DESC"
+msgstr ""
+"Đảo cát giữa vùng biển nông phía bắc, bãi đá ngầm và đồi cát sắc Gobi đan "
+"xen, sóng biển không ngừng vẽ lại bờ."
+
+msgid "MAP_REGION_ISLAND_SEAS_103_NAME"
+msgstr "Tây Trắc Vũ Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_103_DESC"
+msgstr ""
+"Đảo lớn nóng ẩm ở vùng biển phía tây, rừng mưa mọc sát bờ, dây leo cổ và "
+"sương triều bao bọc đất liền thật sâu."
+
+msgid "MAP_REGION_ISLAND_SEAS_104_NAME"
+msgstr "Bắc Hàn Băng Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_104_DESC"
+msgstr ""
+"Đảo băng bao quanh bởi hải lưu lạnh phương bắc, gió biển cuốn tuyết vụn quét"
+" qua bờ băng và đài nguyên."
+
+msgid "MAP_REGION_ISLAND_SEAS_105_NAME"
+msgstr "Vô Ngần Hải Quốc"
+
+msgid "MAP_REGION_ISLAND_SEAS_105_DESC"
+msgstr ""
+"Biển cả tự thân trở thành lục địa, hải lộ và dòng chảy mới là vân lý bề mặt "
+"của nơi đây."
+
+msgid "MAP_REGION_ISLAND_SEAS_106_NAME"
+msgstr "Triều Tịch Hải Đạo"
+
+msgid "MAP_REGION_ISLAND_SEAS_106_DESC"
+msgstr ""
+"Mặt biển hàng hải hình thành nơi tiếp giáp nông sâu, là đường đi tự nhiên "
+"giữa các đảo."
+
+msgid "MAP_REGION_ISLAND_SEAS_107_NAME"
+msgstr "Đông Hải Nham Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_107_DESC"
+msgstr ""
+"Đảo núi đá nhô lên giữa mặt biển phía đông, vách đá, bờ ngầm và sống núi áp "
+"sát nhau."
+
+msgid "MAP_REGION_ISLAND_SEAS_108_NAME"
+msgstr "Hàn Triều Tuyết Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_108_DESC"
+msgstr ""
+"Đảo đỉnh tuyết do hàn triều Bắc Hải dồn đắp, vách băng phản chiếu ánh biển, "
+"nhìn xa tựa sống núi trắng trôi nổi."
+
+msgid "MAP_REGION_ISLAND_SEAS_109_NAME"
+msgstr "Trung Hải Lục Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_109_DESC"
+msgstr ""
+"Đảo cây cỏ tương đối bằng phẳng giữa quần đảo, là chỗ dừng chân khoáng đạt "
+"hiếm có giữa các đảo."
+
+msgid "MAP_REGION_ISLAND_SEAS_110_NAME"
+msgstr "Thanh Mộc Nội Loan"
+
+msgid "MAP_REGION_ISLAND_SEAS_110_DESC"
+msgstr ""
+"Đảo rừng được vịnh bao quanh, bóng râm và gió núi ẩm đan xen, thích hợp cho "
+"linh khí Mộc hành tích tụ."
+
+msgid "MAP_REGION_ISLAND_SEAS_111_NAME"
+msgstr "Xích Tiêu Hỏa Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_111_DESC"
+msgstr ""
+"Đảo núi lửa trong chuỗi đảo phía tây, đá ngầm đỏ thắm vươn ra mặt biển, "
+"sương nóng thường bốc lên từ các khe nứt."
+
+msgid "MAP_REGION_ISLAND_SEAS_112_NAME"
+msgstr "Hải Điền Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_112_DESC"
+msgstr ""
+"Bãi đất phì nhiêu hiếm thấy trên chuỗi đảo trung bộ, nước ngọt và gió biển "
+"cùng nuôi dưỡng những cánh đồng trải dài."
+
+msgid "MAP_REGION_ISLAND_SEAS_113_NAME"
+msgstr "Ám Triều Độc Loan"
+
+msgid "MAP_REGION_ISLAND_SEAS_113_DESC"
+msgstr ""
+"Vịnh độc trạch nơi rìa chuỗi đảo tây nam, nước thối, ám triều và chướng khí "
+"nóng ẩm hòa lẫn vào nhau."
+
+msgid "MAP_REGION_ISLAND_SEAS_114_NAME"
+msgstr "Nam Tiêu Quần Sơn"
+
+msgid "MAP_REGION_ISLAND_SEAS_114_DESC"
+msgstr ""
+"Dải núi đá ngầm nhấp nhô giữa các đảo phía nam, đường bộ ngắn ngủi nhưng "
+"khắp nơi bị eo biển cắt đứt."
+
+msgid "MAP_REGION_ISLAND_SEAS_115_NAME"
+msgstr "Trúc Ảnh Quần Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_115_DESC"
+msgstr ""
+"Những đảo trúc nhỏ rải rác trên mặt Trung Nam Hải, bóng trúc soi nước, tiếng"
+" gió thường bị tiếng triều nuốt chửng."
+
+msgid "MAP_REGION_ISLAND_SEAS_116_NAME"
+msgstr "Bắc Vụ Hoang Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_116_DESC"
+msgstr ""
+"Hoang địa lạnh lẽo trên hòn đảo cô lập phương bắc, sương biển và đất đóng "
+"băng khiến nơi này vô cùng tĩnh mịch."
+
+msgid "MAP_REGION_ISLAND_SEAS_117_NAME"
+msgstr "Tây Hải Lịch Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_117_DESC"
+msgstr ""
+"Đảo sỏi đá bên cạnh sa đảo tây bắc, cát đá phong hóa và lớp muối phủ kín bờ "
+"biển."
+
+msgid "MAP_REGION_ISLAND_SEAS_118_NAME"
+msgstr "Bồng Lai Ngoại Đảo"
+
+msgid "MAP_REGION_ISLAND_SEAS_118_DESC"
+msgstr ""
+"Đảo cô lập xa quần đảo chính, như một mảnh ngọc vụn rơi trên mặt biển."
+
+msgid "MAP_REGION_ISLAND_SEAS_201_NAME"
+msgstr "Đông Hải Kim Phủ"
+
+msgid "MAP_REGION_ISLAND_SEAS_201_DESC"
+msgstr ""
+"Kim hành động phủ sâu trong Đông Hải Nham Đảo, gió biển vào hang hóa thành "
+"tiếng kiếm ngân trong trẻo."
+
+msgid "MAP_REGION_ISLAND_SEAS_202_NAME"
+msgstr "Thanh Mộc Loan Động Thiên"
+
+msgid "MAP_REGION_ISLAND_SEAS_202_DESC"
+msgstr ""
+"Mộc hành động thiên trong Thanh Mộc Nội Loan, khí rừng ẩm ướt và sinh cơ nơi"
+" biển cả tụ lại nơi đây."
+
+msgid "MAP_REGION_ISLAND_SEAS_203_NAME"
+msgstr "Bắc Hải Huyền Thủy Cảnh"
+
+msgid "MAP_REGION_ISLAND_SEAS_203_DESC"
+msgstr ""
+"Thủy hành bí cảnh sâu trong Bắc Hải, ám lưu bao quanh, trong động đá ngầm "
+"thường hiện lên ánh sáng xanh biếc."
+
+msgid "MAP_REGION_ISLAND_SEAS_205_NAME"
+msgstr "Hàn Triều Huyền Cung"
+
+msgid "MAP_REGION_ISLAND_SEAS_205_DESC"
+msgstr ""
+"Thổ hành huyền cung trong Hàn Triều Tuyết Đảo, băng nham và hậu thổ cộng "
+"minh, vách hang như ngọc."
+
+msgid "MAP_REGION_ISLAND_SEAS_301_NAME"
+msgstr "Trung Hải Thành"
+
+msgid "MAP_REGION_ISLAND_SEAS_301_DESC"
+msgstr ""
+"Thành cảng giữa các đảo, ụ tàu, chợ cầu và bến nổi trải mở từng lớp, là đầu "
+"mối giao thương của quần đảo."
+
+msgid "MAP_REGION_ISLAND_SEAS_302_NAME"
+msgstr "Hải Điền Thành"
+
+msgid "MAP_REGION_ISLAND_SEAS_302_DESC"
+msgstr ""
+"Thành nông thương xây bên rìa Hải Điền Châu, giếng nước ngọt, kho muối và "
+"chợ lương thực ở liền nhau."
+
+msgid "MAP_REGION_ISLAND_SEAS_303_NAME"
+msgstr "Sa Tiêu Thành"
+
+msgid "MAP_REGION_ISLAND_SEAS_303_DESC"
+msgstr ""
+"Thành bờ đá ngầm trên Bắc Hải Sa Đảo, thương đội không còn đi đường cát mà "
+"đến bằng thủy triều và thuyền buồm."
+
+msgid "MAP_REGION_ISLAND_SEAS_304_NAME"
+msgstr "Hàn Loan Thành"
+
+msgid "MAP_REGION_ISLAND_SEAS_304_DESC"
+msgstr ""
+"Thành tránh gió trên Bắc Hàn Băng Đảo, cảng bờ băng và phố đá ấm áp che chở "
+"tu sĩ hệ Thủy qua lại."
+
+msgid "MAP_REGION_ISLAND_SEAS_305_NAME"
+msgstr "Lãm Nguyệt Cảng"
+
+msgid "MAP_REGION_ISLAND_SEAS_305_DESC"
+msgstr ""
+"Cảng trăng ven biển trên ngoại đảo đông nam, đêm về mặt biển soi trăng như "
+"gương, là nơi tu sĩ viễn hành neo thuyền ngắm triều."
+
+msgid "MAP_REGION_ISLAND_SEAS_401_NAME"
+msgstr "Tuyệt Vân Nham"
+
+msgid "MAP_REGION_ISLAND_SEAS_401_DESC"
+msgstr ""
+"Tông môn vách đá trên Đông Hải Nham Đảo, cầu mây trải theo vách biển, dưới "
+"chân là sóng cuộn."
+
+msgid "MAP_REGION_ISLAND_SEAS_405_NAME"
+msgstr "Thiên Cơ Tiêu Cốc"
+
+msgid "MAP_REGION_ISLAND_SEAS_405_DESC"
+msgstr ""
+"Cốc cơ quan trên Trung Hải Cô Châu, động đá ngầm, cầu đá và cửa kín biến cả "
+"hòn đảo nhỏ thành mê cung."
+
+msgid "MAP_REGION_ISLAND_SEAS_410_NAME"
+msgstr "Nam Tiêu Hồi Âm Cốc"
+
+msgid "MAP_REGION_ISLAND_SEAS_410_DESC"
+msgstr ""
+"Hồi âm cốc trong Nam Tiêu Quần Sơn, gió biển qua lỗ đá kéo dài tiếng đàn "
+"ngân mãi."
+
+msgid "MAP_REGION_ISLAND_SEAS_411_NAME"
+msgstr "Đông Hải Mê Tung Thiên"
+
+msgid "MAP_REGION_ISLAND_SEAS_411_DESC"
+msgstr ""
+"Sơn môn gấp lớp trên Đông Hải Nham Đảo, sương biển ra vào nơi ấy, thường "
+"khiến người ta nhầm đường núi với đường biển."
+
+msgid "MAP_REGION_ISLAND_SEAS_413_NAME"
+msgstr "Đông Lâm Thánh Hiền Châu"
+
+msgid "MAP_REGION_ISLAND_SEAS_413_DESC"
+msgstr ""
+"Thư viện bia rừng trên đảo rừng phía đông, giảng đường xây sát biển, tiếng "
+"triều và tiếng tụng đọc họa theo nhau."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_NAME"
+msgstr "Sơn Khẩu Bình Địa"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_101_DESC"
+msgstr ""
+"Khoảng đất bằng hiếm thấy giữa núi non, thung lũng sông hơi mở rộng nơi đây,"
+" là chỗ tụ tập dân cư nơi biên thùy."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_NAME"
+msgstr "Tây Lộc Hoàng Thổ Đái"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_102_DESC"
+msgstr ""
+"Đất vàng khô và dốc đá vụn nơi chân núi phía tây, gió cát thổi vào theo sơn "
+"khẩu nhưng không phải đại mạc mênh mông."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_NAME"
+msgstr "Nam Lĩnh Mật Lâm"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_103_DESC"
+msgstr ""
+"Rừng rậm nóng ẩm dưới chân núi phía nam, mưa sương uốn quanh theo thế núi "
+"không tan."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_NAME"
+msgstr "Bắc Cảnh Tuyết Tích"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_104_DESC"
+msgstr ""
+"Tuyết tuyến cao hàn trải dọc sống núi, gió lạnh cắt cả đất bằng thành sườn "
+"dốc."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_NAME"
+msgstr "Đông Cảnh Hiệp Hải"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_105_DESC"
+msgstr ""
+"Biển hẹp trải dọc vách núi phía đông, bờ biển rất hẹp, thường bị quần phong "
+"ép thành vũng cảng đứt đoạn."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_NAME"
+msgstr "Hiệp Hà Bôn Lưu"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_106_DESC"
+msgstr ""
+"Sông xiết xuyên núi mà qua, tiếng nước vang giữa vách hẻm, nhiều con đường "
+"đều mở dọc theo thung lũng sông."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_NAME"
+msgstr "Đoạn Lĩnh Quần Phong"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_107_DESC"
+msgstr ""
+"Vùng xương sống cứng nhất của thế núi, các đỉnh chen ép nhau tạo thành từng "
+"lớp lĩnh đứt."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_NAME"
+msgstr "Hàn Ngọc Cao Phong"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_108_DESC"
+msgstr ""
+"Vùng cao phong tuyết phủ quanh năm, tầm nhìn khoáng đạt nhưng cũng khó vượt "
+"qua nhất."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_NAME"
+msgstr "Lâm Cốc Giáp Đạo"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_110_DESC"
+msgstr ""
+"Rừng núi và hẻm núi song hành, tạo thành một con đường núi quanh co và ẩn "
+"kín."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_NAME"
+msgstr "Hỏa Sơn Tiền Đình"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_111_DESC"
+msgstr ""
+"Dải chuyển tiếp nơi ngoại duyên núi lửa, nhiệt đá và gió lạnh chạm trán nhau"
+" nơi đây."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_NAME"
+msgstr "Cốc Địa Lương Điền"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_112_DESC"
+msgstr ""
+"Những ruộng đất được nước sông nuôi dưỡng giữa thung lũng, diện tích không "
+"lớn nhưng là kho lương hiếm có của biên thùy."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_NAME"
+msgstr "Nam Lộc Độc Trạch"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_113_DESC"
+msgstr ""
+"Đầm lầy sâu trong rừng ở chân núi phía nam, nước núi lạnh và đất mùn hòa "
+"thành bãi bùn nguy hiểm."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_NAME"
+msgstr "Vạn Sơn Nội Địa"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_114_DESC"
+msgstr ""
+"Vùng lõi nơi núi non trùng điệp, đường hẹp, đỉnh dày, địa thế cực kỳ hiểm "
+"trở."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_NAME"
+msgstr "Tử Trúc Sơn Ao"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_115_DESC"
+msgstr ""
+"Tử trúc u cảnh trong lòng núi, rừng trúc mọc sát vách đá, gió qua tiếng "
+"thanh lạnh lạ thường."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_NAME"
+msgstr "Đông Bắc Đống Nguyên"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_116_DESC"
+msgstr ""
+"Cao nguyên đất đóng băng phía đông bắc dãy núi, gió lạnh vượt tuyết tuyến "
+"rồi ở lì nơi đây rất lâu."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_NAME"
+msgstr "Tây Lĩnh Toái Tinh Pha"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_117_DESC"
+msgstr ""
+"Sườn dốc đá vụn nơi ngoại duyên Tây Lĩnh, truyền thuyết vẫn thạch và tầng đá"
+" phong hóa khiến mỗi bước đi đều khó nhọc."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_NAME"
+msgstr "Đông Hải Di Tự"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_118_DESC"
+msgstr ""
+"Một hòn đảo nhỏ lẻ loi ngoài Đông Cảnh Hiệp Hải, như mảnh vụn bong ra từ chỗ"
+" núi biển giao nhau."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_NAME"
+msgstr "Tây Lĩnh Kim Phủ"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_201_DESC"
+msgstr ""
+"Kim hành động phủ sâu trong đoạn phong Tây Lĩnh, tiếng kiếm ngân thường vọng"
+" qua lại giữa vách đá."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_NAME"
+msgstr "Hiệp Hà Huyền Thủy Cảnh"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_203_DESC"
+msgstr ""
+"Thủy hành bí cảnh nơi Hiệp Hà chuyển hướng, dòng xiết chẻ vách đá, đầm sâu "
+"linh khí ngưng lạnh."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_NAME"
+msgstr "Tây Lĩnh Dịch Thành"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_302_DESC"
+msgstr ""
+"Thành dịch biên thùy xây nơi sơn khẩu phía tây, đoàn mỏ, thợ săn và tu sĩ lữ"
+" hành đều tiếp tế tại đây."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_NAME"
+msgstr "Hiệp Hà Thành"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_304_DESC"
+msgstr ""
+"Thành đường thủy nằm ở hạ du Hiệp Hà, sơn hàng và linh tài theo dòng xiết "
+"hội về đây."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_NAME"
+msgstr "Nam Lộc Phù Không Đảo"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_409_DESC"
+msgstr ""
+"Quần thể đảo lơ lửng trên không phía trên Nam Lộc Độc Trạch, dùng cầu mây và"
+" phi chu tránh chướng khí bên dưới."
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_NAME"
+msgstr "Nam Sơn Mê Tung Thiên"
+
+msgid "MAP_REGION_MOUNTAIN_FRONTIER_411_DESC"
+msgstr ""
+"Sơn môn gấp lớp trong quần sơn phía nam, đường núi và trận pháp lồng vào "
+"nhau, rất khó phân biệt phương hướng."
+
 msgid ", defended {region}"
 msgstr ", cố thủ được {region}"
 
@@ -3662,6 +4188,21 @@ msgstr ""
 "hệ: {relation}, Tông môn: {sect}, Lập trường: {alignment}, Ngoại hình: "
 "{appearance}, Kim thủ chỉ: {goldfinger}, Công pháp: {technique}, Vũ khí: "
 "{weapon}, Trang bị phụ trợ: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Hồ"
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Lang"
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Điểu"
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Xà"
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Quy"
 
 msgid "apprentice"
 msgstr "Đồ Đệ"

@@ -29,3 +29,23 @@ msgstr "Ràng buộc xuất thân yêu tộc: nhân vật này là {race}. Xuấ
 
 msgid "{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: {relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, HP: {hp}"
 msgstr "{name}, Biệt danh: {nickname}, Chủng tộc: {race}, Cảnh giới: {realm}, Quan hệ: {relation}, Tông môn: {sect}, Lập trường: {alignment}, Ngoại hình: {appearance}, Kim thủ chỉ: {goldfinger}, Công pháp: {technique}, Vũ khí: {weapon}, Trang bị phụ trợ: {aux}, HP: {hp}"
+
+msgid "RACE_SURNAME_FOX"
+msgstr "Hồ"
+
+
+msgid "RACE_SURNAME_WOLF"
+msgstr "Lang"
+
+
+msgid "RACE_SURNAME_BIRD"
+msgstr "Điểu"
+
+
+msgid "RACE_SURNAME_SNAKE"
+msgstr "Xà"
+
+
+msgid "RACE_SURNAME_TURTLE"
+msgstr "Quy"
+
