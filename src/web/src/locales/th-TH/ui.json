@@ -27,6 +27,8 @@
   "confirm": "ยืนยัน",
   "cancel": "ยกเลิก",
   "language_accessible_label": "ภาษา",
+  "thai_font": "แบบอักษรไทย",
+  "thai_font_desc": "ฟอนต์ที่ใช้แสดงข้อความภาษาไทยทั้งหมด",
   "saved_secret_keep_empty": "ตรวจพบคีย์ที่บันทึกไว้ เว้นว่างไว้เพื่อคงค่าเดิม",
   "llm_config_required_notice": "ยังไม่ได้ตั้งค่า LLM กรุณาตั้งค่าให้เสร็จก่อน",
   "system_status_fetch_failed": "ไม่สามารถดึงสถานะระบบได้",

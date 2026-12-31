@@ -27,6 +27,8 @@
   "confirm": "確認",
   "cancel": "キャンセル",
   "language_accessible_label": "言語",
+  "thai_font": "タイ語フォント",
+  "thai_font_desc": "タイ語のテキストすべてに使うフォント",
   "saved_secret_keep_empty": "保存済みのキーがあります。変更しない場合は空欄のままにしてください",
   "llm_config_required_notice": "LLM がまだ設定されていません。先に設定を完了してください。",
   "system_status_fetch_failed": "システム状態の取得に失敗しました",

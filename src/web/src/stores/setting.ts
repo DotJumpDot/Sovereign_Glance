@@ -7,6 +7,7 @@ import { systemApi } from '../api/modules/system';
 import { worldApi } from '../api/modules/world';
 import type { AppSettingsDTO, RunConfigDTO } from '../types/api';
 import { logWarn } from '../utils/appError';
+import { DEFAULT_THAI_FONT, applyThaiFont, normalizeThaiFont } from '../utils/thaiFonts';
 import { useEventStore } from './event';
 import { useMapStore } from './map';
 import { useSectStore } from './sect';
@@ -45,6 +46,7 @@ export const useSettingStore = defineStore('setting', () => {
   const loading = ref(false);
 
   const locale = ref<AppLocale>(defaultLocale);
+  const thaiFont = ref(DEFAULT_THAI_FONT);
   const sfxVolume = ref(0.5);
   const bgmVolume = ref(0.5);
   const isAutoSave = ref(false);
@@ -66,6 +68,8 @@ export const useSettingStore = defineStore('setting', () => {
 
   function applySettings(settings: AppSettingsDTO) {
     locale.value = settings.ui.locale;
+    void applyThaiFont(settings.ui.thai_font);
+    thaiFont.value = normalizeThaiFont(settings.ui.thai_font);
     bgmVolume.value = settings.ui.audio.bgm_volume;
     sfxVolume.value = settings.ui.audio.sfx_volume;
     isAutoSave.value = settings.simulation.auto_save_enabled;
@@ -200,6 +204,22 @@ export const useSettingStore = defineStore('setting', () => {
     }
   }
 
+  async function setThaiFont(id: string) {
+    const next = normalizeThaiFont(id);
+    const previous = thaiFont.value;
+    thaiFont.value = next;
+    void applyThaiFont(next);
+
+    try {
+      const settings = await systemApi.patchSettings({ ui: { thai_font: next } });
+      applySettings(settings);
+    } catch (e) {
+      thaiFont.value = previous;
+      void applyThaiFont(previous);
+      logWarn('SettingStore set thai font', e);
+    }
+  }
+
   async function setAutoSave(enabled: boolean) {
     const previous = isAutoSave.value;
     isAutoSave.value = enabled;
@@ -248,6 +268,7 @@ export const useSettingStore = defineStore('setting', () => {
     loading,
     isReady,
     locale,
+    thaiFont,
     sfxVolume,
     bgmVolume,
     isAutoSave,
@@ -261,6 +282,7 @@ export const useSettingStore = defineStore('setting', () => {
     setLocale,
     setSfxVolume,
     setBgmVolume,
+    setThaiFont,
     setAutoSave,
     updateNewGameDraft,
     saveNewGameDefaults,

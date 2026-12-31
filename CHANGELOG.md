@@ -5,6 +5,13 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Thai font picker (Phase 5a): Settings → แบบอักษรไทย with
+  7 bundled OFL faces (Noto Sans Thai, Prompt — the Maki Launcher face,
+  Kanit, Sarabun, IBM Plex Sans Thai, Chakra Petch, Noto Serif Thai), a
+  live preview per option, `ui.thai_font` persisted in settings.json,
+  Pixi canvas text follows the choice; fixed Naive UI's preflight pinning
+  `body` to `v-sans, system-ui` — the UI had been rendering Thai in the
+  Windows system font all along.
 - 2026-12-31 — Dependencies for the Thai UI pass: `thai-break@1.5.0`
   (Apache-2.0 word segmenter) + six OFL Thai typefaces via fontsource
   (Prompt, Kanit, Sarabun, IBM Plex Sans Thai, Chakra Petch, Noto

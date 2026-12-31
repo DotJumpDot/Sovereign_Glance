@@ -19,13 +19,13 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/locales/th-TH/` (new) | 2026-12-30 (Phase 4) | 12 JSON files, keys = en-US — 916 strings (897 Thai + 19 token-only: `HP`, preset names, `{value}` …) |
 | `src/src/i18n/locale_registry.py` | 2026-12-30 (Phase 4) | `uses_space_separated_names`: `th` connected like zh/ja/ko |
 | `src/tests/test_language.py` | 2026-12-30 (Phase 4) | +`test_space_separated_names_by_locale` |
-| `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset |
-| `src/web/src/main.ts` | 2026-12-30 (Phase 3) | import `@fontsource-variable/noto-sans-thai` before `style.css` |
+| `src/web/src/style.css` | 2026-12-30 (Phase 3) | motion tokens (`--motion-fast/normal/slow`, `--ease-out/in-out`), shared `<Transition>` classes (`.motion-fade`, `.motion-pop`, `.motion-slide-right`, `.motion-overlay`), `html[lang="th"]` font stack + `line-height: 1.65`, global `prefers-reduced-motion` reset ; **2026-12-31 (Phase 5a):** font plumbing — `--thai-font` / `--app-font-family`, `html[data-thai-font=…]` rules per face, `html body { font-family: var(--app-font-family) }` (Naive UI's static preflight pins `body` to `v-sans, system-ui` and was overriding the Thai stack), `.font-option*` picker styles |
+| `src/web/src/main.ts` | 2026-12-30 (Phase 3) | import `@fontsource-variable/noto-sans-thai` before `style.css` ; **2026-12-31 (Phase 5a):** imports `./fonts.css` (all bundled faces) instead of the single Noto import |
 | `src/web/index.html` | 2026-12-30 (Phase 3) | `lang` `en` → `zh-CN` (matches default locale); favicon `./vite.svg` → `./favicon.ico` |
 | `src/web/public/favicon.ico` | 2026-12-30 (Phase 3) | new — copied from upstream `assets/icon.ico`; `src/web/public/vite.svg` deleted |
 | `src/web/package.json` + `package-lock.json` | 2026-12-30 (Phase 3) | add `@fontsource-variable/noto-sans-thai@6.0.0` (OFL Thai webfont, bundled); **2026-12-31 (Phase 5):** add `thai-break@1.5.0` (Apache-2.0 Thai word segmenter + 175 KB DAWG dictionary) and six OFL Thai faces for the Settings font picker — `@fontsource/prompt`, `kanit`, `sarabun`, `chakra-petch` @6.0.2, `ibm-plex-sans-thai` @6.0.0, `@fontsource-variable/noto-serif-thai` @6.0.1 |
 | `src/web/src/locales/<lang>/common.json` (all 7) | 2026-12-30 (Phase 3) | add `app_title` key (localized page title) |
-| `src/web/src/stores/setting.ts` | 2026-12-30 (Phase 3) | `applyUiLocale` also sets `document.title` from `common.app_title` |
+| `src/web/src/stores/setting.ts` | 2026-12-30 (Phase 3) | `applyUiLocale` also sets `document.title` from `common.app_title` ; **2026-12-31 (Phase 5a):** `thaiFont` state + `setThaiFont` (patches `ui.thai_font`, rolls back on error), `applyThaiFont` on every `applySettings` |
 | `src/web/src/components/game/panels/info/AvatarDetail.vue` | 2026-12-30 (Phase 3) | Fix: remove malformed dead `@media` block at the end of `<style>`; restore the `--icon-url` mask rule for `.adjust-icon`, `.section-title-icon`, `.inline-icon` (7 icons were unstyled; the build CSS warning is gone) |
 | `src/web/src/components/SystemMenuShell.vue` | 2026-12-30 (Phase 3) | root overlay wrapped in `<Transition name="motion-overlay">` |
 | `src/web/src/App.vue` | 2026-12-30 (Phase 3) | `<LoadingOverlay>` wrapped in `<Transition name="motion-overlay">` |
@@ -44,7 +44,7 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/composables/useTweenedNumber.ts` | 2026-12-30 (Phase 3) | new — rAF ease-out cubic number tween (`duration` 320 ms, reduced-motion aware, onScopeDispose cancel) |
 | `src/web/src/__tests__/composables/useTweenedNumber.test.ts` | 2026-12-30 (Phase 3) | new — 6 tests (fakes `performance` + rAF locally) |
 | `src/web/src/components/game/panels/info/avatar-detail/AvatarStatsGrid.vue` | 2026-12-30 (Phase 3) | tween `luck`, `magic_stone`, `sect_contribution`, `base_battle_strength`; `tabular-nums` on stat values |
-| `src/web/src/utils/mapStyles.ts` | 2026-12-30 (Phase 3b) | `usesCompactMapLabels` treats `th` like zh/ja (no 16-char truncation/wrap of Thai region names); new `getCanvasFontFamily(locale)` → Noto Sans Thai Variable first for `th`, YaHei for the rest |
+| `src/web/src/utils/mapStyles.ts` | 2026-12-30 (Phase 3b) | `usesCompactMapLabels` treats `th` like zh/ja (no 16-char truncation/wrap of Thai region names); new `getCanvasFontFamily(locale)` → Noto Sans Thai Variable first for `th`, YaHei for the rest ; **2026-12-31 (Phase 5a):** `getCanvasFontFamily` follows the selected Thai face (reads `currentThaiFont` / `thaiFontLoadEpoch`) |
 | `src/web/src/components/game/AnimatedAvatar.vue` | 2026-12-30 (Phase 3b) | avatar name Pixi text uses `getCanvasFontFamily(locale)` (Thai names render in the bundled Thai webfont) |
 | `src/web/src/components/game/roleplay/RoleplayInteractionHistory.vue` | 2026-12-30 (Phase 3b) | Fix: marker fallbacks `'你'`/`'对方'` → `t('game.roleplay.fallback.avatar_name')` / `t('...counterpart_name')` |
 | `src/web/src/composables/useAvatarDetailPanel.ts` | 2026-12-30 (Phase 3b) | Fix: ranking label uses `t('game.ranking.rank')` instead of hardcoded `Rank`; `current_effects` "none" check also matches localized `t('common.none')` |
@@ -54,12 +54,22 @@ in the same commit, so this page always answers "what is ours?".
 | `src/web/src/__tests__/components/game/roleplay/RoleplayViews.test.ts` | 2026-12-30 (Phase 3b) | i18n plugin for the history mount + localized fallback speaker-label test (8 tests) |
 | `src/web/src/__tests__/composables/useLlmAndAvatarDetailPanels.test.ts` | 2026-12-30 (Phase 3b) | localized rank label + localized "None" effects test (10 tests) |
 | `src/web/src/composables/useGameControl.ts` | 2026-12-30 (Phase 3c) | Space toggles pause/resume (only when initialized, menu closed, target is not an input/textarea/select/button/link/contenteditable, no modifier/repeat; `preventDefault`); Escape unchanged |
-| `src/web/src/App.vue` | 2026-12-30 (Phase 3c) | pause button `aria-label` + `aria-keyshortcuts="Space"`; menu button gets `title`/`aria-label` (`ui.system_menu`); pause indicator `role="status" aria-live="polite"` + pulsing dot on `.pause-text::before` (`pause-pulse` keyframes) |
+| `src/web/src/App.vue` | 2026-12-30 (Phase 3c) | pause button `aria-label` + `aria-keyshortcuts="Space"`; menu button gets `title`/`aria-label` (`ui.system_menu`); pause indicator `role="status" aria-live="polite"` + pulsing dot on `.pause-text::before` (`pause-pulse` keyframes) ; **2026-12-31 (Phase 5a):** `themeOverrides.common.fontFamily = var(--app-font-family)` so Naive UI components use the app stack |
 | `src/web/src/__tests__/composables/useGameControl.test.ts` | 2026-12-30 (Phase 3c) | +2 Space shortcut tests (10 total) |
 | `src/src/utils/llm/connectivity.py` | 2026-12-30 (Phase 3d) | LLM connectivity errors via `t()`: six `LLM configuration incomplete: …` validation strings + `Normal/Fast model connection failed: {error}` (was hardcoded Chinese) |
 | `src/src/server/init_runtime.py` | 2026-12-30 (Phase 3d) | init-time LLM connectivity errors via `t()` (incomplete Base URL / normal model / API Key, `Connection failed: {error}`, Normal/Fast model failure, `Connectivity check error: {error}`) |
 | `src/src/server/api/settings.py` | 2026-12-30 (Phase 3d) | HTTP 500 details `Test failed: {error}` / `Save failed: {error}` via `t()` |
 | `src/static/locales/<lang>/modules/public_api.po` (all 8) | 2026-12-30 (Phase 3d) | +12 LLM connectivity error msgids per locale (zh-CN keeps the exact previous Chinese strings, zh-TW/en-US/vi-VN/ja-JP/fr-FR/tr-TR/th-TH translated); `LC_MESSAGES/messages.{po,mo}` rebuilt for all 8 |
+| `src/web/src/fonts.css` (new) | 2026-12-31 (Phase 5a) | `@font-face` imports of the bundled faces: Noto Sans Thai Variable, Noto Serif Thai Variable, Prompt/Kanit/Sarabun/IBM Plex Sans Thai/Chakra Petch (thai + latin subsets, weights 400–700) — all OFL-1.1 |
+| `src/web/src/utils/thaiFonts.ts` (new) | 2026-12-31 (Phase 5a) | `THAI_FONTS` registry (7 ids → families), `normalizeThaiFont`, `applyThaiFont` (sets `html[data-thai-font]`, awaits `document.fonts.load`, bumps `thaiFontLoadEpoch`) |
+| `src/web/src/components/settings/SettingsPanel.vue` | 2026-12-31 (Phase 5a) | new **Thai font** row (`n-select`, each option drawn in its own face with a Thai sample); slider rows shrink-wrap their labels (no more overlap); panel 760px wide under `:lang(th)` |
+| `src/web/src/assets/icons/ui/lucide/type.svg` (new) | 2026-12-31 (Phase 5a) | Lucide `type` icon for the font row |
+| `src/web/src/locales/<lang>/ui.json` (all 8) | 2026-12-31 (Phase 5a) | +`thai_font`, `thai_font_desc` |
+| `src/web/src/types/api.ts` | 2026-12-31 (Phase 5a) | `UISettingsDTO.thai_font?` + patch type |
+| `src/src/config/settings_schema.py` | 2026-12-31 (Phase 5a) | `UISettings.thai_font` (default `noto-sans-thai`, pattern `^[a-z0-9-]{1,40}$`) + patch field |
+| `src/src/config/settings_service.py` | 2026-12-31 (Phase 5a) | `patch_settings` applies `ui.thai_font` |
+| `src/tests/test_settings_service.py` | 2026-12-31 (Phase 5a) | +2 tests: thai_font patch keeps other ui fields / old settings.json falls back to the default; malformed ids rejected |
+| `src/web/src/__tests__/utils/thaiFonts.test.ts` (new), `__tests__/components/SettingsPanel.test.ts` (new), `__tests__/stores/setting.test.ts` | 2026-12-31 (Phase 5a) | font registry, `<html>` data attribute + canvas stack, picker options + `setThaiFont`, store save/fallback — +8 tests
 
 ## Bumping the pin
 

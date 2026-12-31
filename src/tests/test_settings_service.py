@@ -8,7 +8,7 @@ from unittest.mock import AsyncMock
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
-from src.config import AppSettingsPatch, LLMSettingsUpdate, get_data_paths, get_settings_service
+from src.config import AppSettings, AppSettingsPatch, LLMSettingsUpdate, get_data_paths, get_settings_service
 from src.config import settings_service as settings_service_module
 from src.i18n.locale_registry import get_default_locale, get_fallback_locale
 
@@ -253,6 +253,28 @@ def test_patch_settings_syncs_content_locale_with_ui_locale():
 
     assert updated.ui.locale == fallback_locale
     assert updated.new_game_defaults.content_locale == fallback_locale
+
+
+def test_patch_settings_updates_thai_font_and_keeps_other_ui_fields():
+    service = get_settings_service()
+    service.patch_settings(AppSettingsPatch(ui={"audio": {"bgm_volume": 0.3}}))
+
+    updated = service.patch_settings(AppSettingsPatch(ui={"thai_font": "prompt"}))
+
+    assert updated.ui.thai_font == "prompt"
+    assert updated.ui.audio.bgm_volume == 0.3
+    assert service.get_settings().ui.thai_font == "prompt"
+    # settings written before the field existed fall back to the default face
+    payload = json.loads(get_data_paths().settings_file.read_text(encoding="utf-8"))
+    del payload["ui"]["thai_font"]
+    assert AppSettings(**payload).ui.thai_font == "noto-sans-thai"
+
+
+def test_patch_settings_rejects_malformed_thai_font():
+    with pytest.raises(ValidationError):
+        AppSettingsPatch(ui={"thai_font": "Prompt; color: red"})
+    with pytest.raises(ValidationError):
+        AppSettingsPatch(ui={"thai_font": "x" * 41})
 
 
 def test_settings_api_and_start_game(monkeypatch):

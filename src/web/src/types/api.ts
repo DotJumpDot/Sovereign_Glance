@@ -272,6 +272,7 @@ export interface AudioSettingsDTO {
 export interface UISettingsDTO {
   locale: AppLocale | string;
   audio: AudioSettingsDTO;
+  thai_font?: string;
 }
 
 export interface SimulationSettingsDTO {
@@ -397,6 +398,7 @@ export interface AppSettingsPatchDTO {
   ui?: {
     locale?: UISettingsDTO['locale'];
     audio?: Partial<AudioSettingsDTO>;
+    thai_font?: string;
   };
   simulation?: Partial<SimulationSettingsDTO>;
   new_game_defaults?: Partial<RunConfigDTO>;

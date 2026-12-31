@@ -27,6 +27,8 @@
   "confirm": "確定",
   "cancel": "取消",
   "language_accessible_label": "語言",
+  "thai_font": "泰文字體",
+  "thai_font_desc": "用於顯示所有泰文文字的字體",
   "saved_secret_keep_empty": "已儲存密鑰，留空則保持不變",
   "llm_config_required_notice": "檢測到 LLM 尚未設定，請先完成設定",
   "system_status_fetch_failed": "無法取得系統狀態",

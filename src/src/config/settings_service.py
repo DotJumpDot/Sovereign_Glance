@@ -210,6 +210,8 @@ class SettingsService:
                     payload["ui"]["audio"]["bgm_volume"] = audio_patch["bgm_volume"]
                 if audio_patch.get("sfx_volume") is not None:
                     payload["ui"]["audio"]["sfx_volume"] = audio_patch["sfx_volume"]
+            if ui_patch.get("thai_font") is not None:
+                payload["ui"]["thai_font"] = ui_patch["thai_font"]
 
         if patch_payload.get("simulation"):
             sim_patch = patch_payload["simulation"]

@@ -1,0 +1,50 @@
+/* Bundled Thai UI typefaces — all SIL OFL-1.1 (see Docs/thai/FONTS.md).
+ * Static families ship the thai + latin subsets of the weights the UI uses;
+ * the browser downloads only the faces a page actually renders. */
+@import "@fontsource-variable/noto-sans-thai";
+@import "@fontsource-variable/noto-serif-thai";
+
+@import "@fontsource/prompt/thai-400.css";
+@import "@fontsource/prompt/latin-400.css";
+@import "@fontsource/prompt/thai-500.css";
+@import "@fontsource/prompt/latin-500.css";
+@import "@fontsource/prompt/thai-600.css";
+@import "@fontsource/prompt/latin-600.css";
+@import "@fontsource/prompt/thai-700.css";
+@import "@fontsource/prompt/latin-700.css";
+
+@import "@fontsource/kanit/thai-400.css";
+@import "@fontsource/kanit/latin-400.css";
+@import "@fontsource/kanit/thai-500.css";
+@import "@fontsource/kanit/latin-500.css";
+@import "@fontsource/kanit/thai-600.css";
+@import "@fontsource/kanit/latin-600.css";
+@import "@fontsource/kanit/thai-700.css";
+@import "@fontsource/kanit/latin-700.css";
+
+@import "@fontsource/sarabun/thai-400.css";
+@import "@fontsource/sarabun/latin-400.css";
+@import "@fontsource/sarabun/thai-500.css";
+@import "@fontsource/sarabun/latin-500.css";
+@import "@fontsource/sarabun/thai-600.css";
+@import "@fontsource/sarabun/latin-600.css";
+@import "@fontsource/sarabun/thai-700.css";
+@import "@fontsource/sarabun/latin-700.css";
+
+@import "@fontsource/ibm-plex-sans-thai/thai-400.css";
+@import "@fontsource/ibm-plex-sans-thai/latin-400.css";
+@import "@fontsource/ibm-plex-sans-thai/thai-500.css";
+@import "@fontsource/ibm-plex-sans-thai/latin-500.css";
+@import "@fontsource/ibm-plex-sans-thai/thai-600.css";
+@import "@fontsource/ibm-plex-sans-thai/latin-600.css";
+@import "@fontsource/ibm-plex-sans-thai/thai-700.css";
+@import "@fontsource/ibm-plex-sans-thai/latin-700.css";
+
+@import "@fontsource/chakra-petch/thai-400.css";
+@import "@fontsource/chakra-petch/latin-400.css";
+@import "@fontsource/chakra-petch/thai-500.css";
+@import "@fontsource/chakra-petch/latin-500.css";
+@import "@fontsource/chakra-petch/thai-600.css";
+@import "@fontsource/chakra-petch/latin-600.css";
+@import "@fontsource/chakra-petch/thai-700.css";
+@import "@fontsource/chakra-petch/latin-700.css";

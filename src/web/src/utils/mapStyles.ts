@@ -1,4 +1,5 @@
 import type { TextStyleOptions } from 'pixi.js';
+import { currentThaiFont, thaiFontFamily, thaiFontLoadEpoch } from './thaiFonts';
 
 type RegionTextMetrics = {
   fontSize: number;
@@ -19,15 +20,24 @@ const LATIN_FONT_SCALE = {
 } as const;
 
 const DEFAULT_CANVAS_FONT_FAMILY = '"Microsoft YaHei", sans-serif';
-const THAI_CANVAS_FONT_FAMILY = '"Noto Sans Thai Variable", "Microsoft YaHei", sans-serif';
 
 export function usesCompactMapLabels(locale: string): boolean {
   return locale.startsWith('zh') || locale.startsWith('ja') || locale.startsWith('th');
 }
 
-/** Font stack for text drawn on the Pixi canvas — Thai uses the bundled webfont like the HTML UI. */
+/**
+ * Font stack for text drawn on the Pixi canvas — Thai uses the bundled
+ * webfont chosen in Settings, like the HTML UI does. Reading the reactive
+ * refs keeps canvas text in sync when the face changes or finishes loading.
+ */
 export function getCanvasFontFamily(locale: string): string {
-  return locale.startsWith('th') ? THAI_CANVAS_FONT_FAMILY : DEFAULT_CANVAS_FONT_FAMILY;
+  if (!locale.startsWith('th')) {
+    return DEFAULT_CANVAS_FONT_FAMILY;
+  }
+  void thaiFontLoadEpoch.value;
+  const family = thaiFontFamily(currentThaiFont.value);
+  const fallback = family === 'Noto Sans Thai Variable' ? '' : ', "Noto Sans Thai Variable"';
+  return `"${family}"${fallback}, "Microsoft YaHei", sans-serif`
 }
 
 export function getRegionTextMetrics(type: string, locale: string): RegionTextMetrics {

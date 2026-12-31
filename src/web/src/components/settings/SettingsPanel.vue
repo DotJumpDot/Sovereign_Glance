@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import { NSelect, NSlider, NSwitch } from 'naive-ui'
-import { computed } from 'vue'
+import { NSelect, NSlider, NSwitch, type SelectOption } from 'naive-ui'
+import { computed, h, type VNode } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { localeRegistry } from '@/locales/registry'
 import { useSettingStore } from '@/stores/setting'
+import { THAI_FONTS } from '@/utils/thaiFonts'
 import languagesIcon from '@/assets/icons/ui/lucide/languages.svg'
+import typeIcon from '@/assets/icons/ui/lucide/type.svg'
 import volumeIcon from '@/assets/icons/ui/lucide/volume-2.svg'
 import saveIcon from '@/assets/icons/ui/lucide/save.svg'
 
@@ -19,6 +21,32 @@ const languageOptions = computed(() =>
       value: locale.code,
     })),
 )
+
+// Each option is drawn in its own typeface as a live preview; the selected
+// box shows the name only, the menu adds a Thai sample sentence
+const FONT_SAMPLE = 'กลั่นลมปราณ ผู้บำเพ็ญเซียน'
+const fontOptions = computed(() =>
+  THAI_FONTS.map((font) => ({
+    label: font.label,
+    value: font.id,
+    family: font.family,
+  })),
+)
+
+function optionFont(option: SelectOption): string {
+  return `"${option.family}", "Noto Sans Thai Variable", sans-serif`
+}
+
+function renderFontLabel(option: SelectOption) {
+  return h('span', { class: 'font-option-name', style: { fontFamily: optionFont(option) } }, option.label as string)
+}
+
+function renderFontOption(info: { node: VNode; option: SelectOption }) {
+  return h('div', { class: 'font-option', style: { fontFamily: optionFont(info.option) } }, [
+    info.node,
+    h('span', { class: 'font-option-sample' }, FONT_SAMPLE),
+  ])
+}
 </script>
 
 <template>
@@ -38,6 +66,24 @@ const languageOptions = computed(() =>
           :options="languageOptions"
           @update:value="settingStore.setLocale"
           style="width: 240px"
+        />
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-label-group">
+          <span class="setting-icon" :style="{ '--icon-url': `url(${typeIcon})` }" aria-hidden="true"></span>
+          <div class="setting-description">
+            <span class="setting-label">{{ t('ui.thai_font') }}</span>
+            <span class="setting-subtitle">{{ t('ui.thai_font_desc') }}</span>
+          </div>
+        </div>
+        <n-select
+          v-model:value="settingStore.thaiFont"
+          :options="fontOptions"
+          :render-label="renderFontLabel"
+          :render-option="renderFontOption"
+          class="font-select"
+          @update:value="settingStore.setThaiFont"
         />
       </div>
 
@@ -98,10 +144,16 @@ const languageOptions = computed(() =>
 </template>
 
 <style scoped>
+<style scoped>
 .settings-panel-container {
   max-width: 600px;
   margin: 0 auto;
   padding-top: 2em;
+}
+
+/* Thai labels run ~1.6x longer than Chinese: give the rows more room */
+.settings-panel-container:lang(th) {
+  max-width: 760px;
 }
 
 .panel-header {
@@ -134,8 +186,14 @@ const languageOptions = computed(() =>
 
 .setting-label-group {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   gap: 12px;
+}
+
+.font-select {
+  width: 300px;
+  flex: 0 0 auto;
 }
 
 .setting-icon {
@@ -178,9 +236,11 @@ const languageOptions = computed(() =>
 
 .sound-controls {
   display: flex;
+  flex: 1 1 280px;
   flex-direction: column;
   gap: 12px;
-  min-width: 250px;
+  max-width: 440px;
+  min-width: 0;
 }
 
 .volume-row {
@@ -189,8 +249,10 @@ const languageOptions = computed(() =>
   gap: 12px;
 }
 
+/* shrink-wraps to the label so no language overlaps the slider */
 .volume-label {
-  width: 80px;
+  flex: 0 0 auto;
+  min-width: 5em;
   color: #aaa;
   font-size: 0.9em;
   text-align: right;
@@ -198,11 +260,12 @@ const languageOptions = computed(() =>
 }
 
 .slider-container {
-  width: 150px;
+  flex: 1 1 auto;
+  min-width: 120px;
 }
 
 .volume-value {
-  width: 40px;
+  flex: 0 0 40px;
   color: #888;
   font-size: 0.8em;
 }

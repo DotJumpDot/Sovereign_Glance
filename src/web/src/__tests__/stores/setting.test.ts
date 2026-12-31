@@ -35,6 +35,7 @@ const baseSettings = {
   schema_version: 2,
   ui: {
     locale: testDefaultLocale,
+    thai_font: 'noto-sans-thai',
     audio: {
       bgm_volume: 0.5,
       sfx_volume: 0.5,
@@ -246,6 +247,23 @@ describe('useSettingStore', () => {
 
     expect(mockPatchSettings).toHaveBeenCalledWith({ ui: { audio: { bgm_volume: 0.8 } } })
     expect(store.bgmVolume).toBe(0.8)
+  })
+
+  it('saves the Thai font through patchSettings and applies it to <html>', async () => {
+    await store.setThaiFont('prompt')
+
+    expect(mockPatchSettings).toHaveBeenCalledWith({ ui: { thai_font: 'prompt' } })
+    expect(store.thaiFont).toBe('prompt')
+    expect(document.documentElement.dataset.thaiFont).toBe('prompt')
+  })
+
+  it('falls back to the default Thai font when the saved id is unknown', async () => {
+    currentSettings.ui.thai_font = 'not-a-font'
+
+    await store.hydrate()
+
+    expect(store.thaiFont).toBe('noto-sans-thai')
+    expect(document.documentElement.dataset.thaiFont).toBe('noto-sans-thai')
   })
 
   it('saves auto save through patchSettings', async () => {

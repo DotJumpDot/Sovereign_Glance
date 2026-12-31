@@ -3,7 +3,7 @@ import { createPinia } from 'pinia'
 import i18n from './locales'
 import { vSound } from './directives/vSound'
 import { setupGlobalSound } from './utils/globalSound'
-import '@fontsource-variable/noto-sans-thai'
+import './fonts.css'
 import './style.css'
 import App from './App.vue'
 

@@ -1,6 +1,9 @@
 :root {
-  font-family: "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", system-ui,
-    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --thai-font: "Noto Sans Thai Variable", "Noto Sans Thai";
+  --app-font-family: "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei",
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", var(--thai-font),
+    "Leelawadee UI", Tahoma, sans-serif;
+  font-family: var(--app-font-family);
   line-height: 1.4;
   font-weight: 400;
   
@@ -37,13 +40,57 @@
 }
 
 /* Thai typography: tone marks and vowels need a Thai-capable face and more
-   vertical room than the CJK/Latin stack gives. Noto Sans Thai Variable is
-   bundled (OFL, @fontsource) so it ships offline. */
+   vertical room than the CJK/Latin stack gives. All faces are bundled (OFL,
+   @fontsource) so they ship offline; Settings → Thai font sets the active one
+   through html[data-thai-font]. Naive UI's preflight sets `body` from
+   `--app-font-family` (App.vue themeOverrides), so the stack reaches every
+   component. */
+html[data-thai-font="prompt"] { --thai-font: "Prompt", "Noto Sans Thai Variable"; }
+html[data-thai-font="kanit"] { --thai-font: "Kanit", "Noto Sans Thai Variable"; }
+html[data-thai-font="sarabun"] { --thai-font: "Sarabun", "Noto Sans Thai Variable"; }
+html[data-thai-font="ibm-plex-sans-thai"] { --thai-font: "IBM Plex Sans Thai", "Noto Sans Thai Variable"; }
+html[data-thai-font="chakra-petch"] { --thai-font: "Chakra Petch", "Noto Sans Thai Variable"; }
+html[data-thai-font="noto-serif-thai"] { --thai-font: "Noto Serif Thai Variable", "Noto Sans Thai Variable"; }
+
 html[lang="th"] {
-  font-family: "Noto Sans Thai Variable", "Noto Sans Thai", "Leelawadee UI",
-    "Tahoma", "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", system-ui,
+  --app-font-family: var(--thai-font), "Leelawadee UI", Tahoma,
+    "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", system-ui,
     -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--app-font-family);
   line-height: 1.65;
+}
+
+html[lang="th"] body {
+  line-height: 1.65;
+}
+
+/* Naive UI's static preflight pins `body` to its own `v-sans, system-ui` stack
+   (mounted at runtime, after this file) — re-point it at the app stack. */
+html body {
+  font-family: var(--app-font-family);
+}
+
+/* Font picker menu rows (teleported out of the settings component's scope) */
+.font-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.font-option > .n-base-select-option {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.font-option-name {
+  font-weight: 500;
+}
+
+.font-option-sample {
+  flex: 0 0 auto;
+  padding-right: 14px;
+  color: #888;
+  font-size: 0.9em;
 }
 
 html,

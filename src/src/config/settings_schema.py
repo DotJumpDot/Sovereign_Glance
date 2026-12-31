@@ -8,6 +8,10 @@ from src.i18n.locale_registry import get_default_locale
 
 DEFAULT_LOCALE = get_default_locale()
 
+# Face used for Thai text (web/fonts.css); the web client maps unknown ids to default
+DEFAULT_THAI_FONT = "noto-sans-thai"
+THAI_FONT_ID_PATTERN = r"^[a-z0-9-]{1,40}$"
+
 
 class AudioSettings(BaseModel):
     bgm_volume: float = 0.5
@@ -22,11 +26,13 @@ class AudioSettingsPatch(BaseModel):
 class UISettings(BaseModel):
     locale: str = DEFAULT_LOCALE
     audio: AudioSettings = Field(default_factory=AudioSettings)
+    thai_font: str = Field(default=DEFAULT_THAI_FONT, pattern=THAI_FONT_ID_PATTERN)
 
 
 class UISettingsPatch(BaseModel):
     locale: Optional[str] = None
     audio: Optional[AudioSettingsPatch] = None
+    thai_font: Optional[str] = Field(default=None, pattern=THAI_FONT_ID_PATTERN)
 
 
 class SimulationSettings(BaseModel):

@@ -27,6 +27,8 @@
   "confirm": "Confirm",
   "cancel": "Cancel",
   "language_accessible_label": "Language",
+  "thai_font": "Thai font",
+  "thai_font_desc": "Typeface used for all Thai text",
   "saved_secret_keep_empty": "Saved key detected, leave empty to keep it unchanged",
   "llm_config_required_notice": "LLM is not configured yet. Please finish setup first.",
   "system_status_fetch_failed": "Unable to fetch system status",

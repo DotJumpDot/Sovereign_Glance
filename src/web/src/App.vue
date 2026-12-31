@@ -1,10 +1,16 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, watch } from 'vue'
-import { NConfigProvider, darkTheme, NMessageProvider, NDialogProvider } from 'naive-ui'
+import { NConfigProvider, darkTheme, NMessageProvider, NDialogProvider, type GlobalThemeOverrides } from 'naive-ui'
 import { systemApi } from './api/modules/system'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
+
+// Naive UI's preflight styles `body` (and every component) from common.fontFamily;
+// point it at the app stack so the Thai face chosen in Settings reaches them all.
+const themeOverrides: GlobalThemeOverrides = {
+  common: { fontFamily: 'var(--app-font-family)' },
+}
 
 // Components
 import SplashLayer from './components/SplashLayer.vue'
@@ -203,7 +209,7 @@ watch(sidebarWidth, width => {
 </script>
 
 <template>
-  <n-config-provider :theme="darkTheme">
+  <n-config-provider :theme="darkTheme" :theme-overrides="themeOverrides">
     <n-dialog-provider>
       <n-message-provider>
         <div v-if="scene === 'boot'" class="app-layout app-layout--shell"></div>

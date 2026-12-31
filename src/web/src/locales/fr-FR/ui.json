@@ -27,6 +27,8 @@
   "confirm": "Confirmer",
   "cancel": "Annuler",
   "language_accessible_label": "Langue",
+  "thai_font": "Police thaïe",
+  "thai_font_desc": "Police utilisée pour tout le texte en thaï",
   "saved_secret_keep_empty": "Clé enregistrée : laissez vide pour la garder",
   "llm_config_required_notice": "LLM non configuré. Terminez d'abord la configuration.",
   "system_status_fetch_failed": "Impossible de récupérer l'état du système",

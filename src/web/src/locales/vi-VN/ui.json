@@ -27,6 +27,8 @@
   "confirm": "Xác Nhận",
   "cancel": "Hủy",
   "language_accessible_label": "Ngôn ngữ",
+  "thai_font": "Phông chữ tiếng Thái",
+  "thai_font_desc": "Phông chữ dùng cho toàn bộ văn bản tiếng Thái",
   "saved_secret_keep_empty": "Đã lưu khóa, để trống để giữ nguyên",
   "llm_config_required_notice": "Phát hiện LLM chưa được cấu hình, vui lòng hoàn tất thiết lập trước",
   "system_status_fetch_failed": "Không thể lấy trạng thái hệ thống",

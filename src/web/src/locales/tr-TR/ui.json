@@ -27,6 +27,8 @@
   "confirm": "Onayla",
   "cancel": "Vazgeç",
   "language_accessible_label": "Dil / Language",
+  "thai_font": "Tayca yazı tipi",
+  "thai_font_desc": "Tüm Tayca metinlerde kullanılan yazı tipi",
   "saved_secret_keep_empty": "Kayıtlı bir anahtar var. Değiştirmek istemiyorsan boş bırak",
   "llm_config_required_notice": "Yapay zekâ henüz ayarlanmadı. Önce onu ayarla.",
   "system_status_fetch_failed": "Sistem durumu alınamadı",
