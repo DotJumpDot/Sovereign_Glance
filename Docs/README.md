@@ -11,6 +11,7 @@ lies is worse than no doc. Add new pages here when created.
 | [CHANGES.md](CHANGES.md) | One line per file modified under `src/` vs the upstream pin |
 | [THAI_STYLE.md](THAI_STYLE.md) | Thai (th-TH) terminology, name style, register — applied (approved 2026-12-30) |
 | [thai/README.md](thai/README.md) | Thai knowledge base: sources, transliteration rules, term evidence, tools, workflow |
+| [thai/UI-TYPOGRAPHY.md](thai/UI-TYPOGRAPHY.md) | Thai UI: word breaking, bundled typefaces (font picker), layout rules for longer text |
 | [HANDOFF.md](HANDOFF.md) | Where we left off, gotchas, next steps |
 
 House patterns used across our repos (add the ones this project needs):

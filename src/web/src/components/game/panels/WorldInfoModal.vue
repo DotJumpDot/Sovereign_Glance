@@ -94,7 +94,7 @@ function handleShowChange(value: boolean) {
 
 .world-info-item {
   display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
+  grid-template-columns: minmax(88px, max-content) minmax(0, 1fr);
   column-gap: 12px;
   align-items: start;
   padding: 8px 0;
@@ -106,7 +106,7 @@ function handleShowChange(value: boolean) {
   font-weight: bold;
   color: #8fc0ff;
   line-height: 1.5;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .world-info-item-desc {

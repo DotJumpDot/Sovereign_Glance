@@ -208,7 +208,7 @@ function decisionLabel(decision?: string | null) {
 
 .avatar-row {
   display: grid;
-  grid-template-columns: minmax(120px, 1fr) 70px 90px 90px;
+  grid-template-columns: minmax(120px, 1fr) minmax(70px, max-content) minmax(96px, max-content) minmax(96px, max-content);
   gap: 10px;
   align-items: center;
   padding: 8px 10px;
@@ -265,7 +265,8 @@ function decisionLabel(decision?: string | null) {
 .known-count {
   color: #ad9fb5;
   font-weight: 400;
-  white-space: nowrap;
+  white-space: normal;
+  line-height: 1.5;
 }
 
 .fragment-item p {

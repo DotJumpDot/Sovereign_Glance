@@ -60,6 +60,9 @@ const i18n = createI18n({
   locale: 'zh-CN',
   messages: {
     'zh-CN': {
+      common: {
+        list_separator: '、',
+      },
       attributes: {
         FIRE: '火',
         WATER: '水',

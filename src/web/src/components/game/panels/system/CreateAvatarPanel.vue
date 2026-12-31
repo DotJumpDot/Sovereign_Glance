@@ -42,7 +42,7 @@ const {
     <div v-if="loading && !gameData" class="loading">{{ t(uiKey('loading')) }}</div>
     <div v-else class="create-layout">
       <div class="form-column">
-        <n-form label-placement="left" label-width="80">
+        <n-form label-placement="left" label-width="auto">
           <n-form-item :label="t(uiKey('labels.name'))">
             <div class="name-inputs">
               <n-input v-model:value="createForm.surname" :placeholder="t(uiKey('placeholders.surname'))" style="width: 6em" />

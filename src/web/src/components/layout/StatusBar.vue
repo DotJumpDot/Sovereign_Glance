@@ -185,7 +185,8 @@ function openPanel(panel: StatusBarPanelKey) {
 
 <style scoped>
 .top-bar {
-  height: 36px;
+  min-height: 36px;
+  padding-block: 4px;
   background:
     linear-gradient(180deg, rgba(34, 34, 34, 0.98), rgba(22, 22, 22, 0.98)),
     linear-gradient(90deg, rgba(120, 182, 255, 0.08), rgba(227, 179, 65, 0.04) 38%, rgba(95, 191, 122, 0.06) 100%);
@@ -194,11 +195,20 @@ function openPanel(panel: StatusBarPanelKey) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 16px;
+  padding-inline: 16px;
   font-size: 14px;
   z-index: 10;
   gap: 16px;
   min-width: 0;
+}
+
+/* Shrink (with an ellipsis) rather than paint over the widgets */
+.top-bar .left {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  flex: 0 1 auto;
+  overflow: hidden;
 }
 
 .top-bar .title {
@@ -207,31 +217,23 @@ function openPanel(panel: StatusBarPanelKey) {
   color: #e8dcc0;
   letter-spacing: 0.04em;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
 }
 
+/* Long labels (Thai) wrap onto a second row instead of scrolling out of view */
 .center {
   display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 4px 10px;
   min-width: 0;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-}
-
-.center::-webkit-scrollbar {
-  display: none;
 }
 
 .center :deep(.status-widget) {
   flex: 0 0 auto;
-}
-
-.left {
-  display: flex;
-  align-items: center;
-  min-width: 0;
-  flex: 0 1 auto;
 }
 
 .status-dot {
@@ -248,6 +250,7 @@ function openPanel(panel: StatusBarPanelKey) {
 
 .author {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   gap: 4px;
   white-space: nowrap;

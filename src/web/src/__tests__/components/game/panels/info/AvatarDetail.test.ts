@@ -259,7 +259,7 @@ describe('AvatarDetail', () => {
     })
 
     expect(wrapper.text()).toContain('道侣')
-    expect(wrapper.text()).toContain('友好（12）')
+    expect(wrapper.text()).toContain('友好 (12)')
     expect(wrapper.text()).not.toContain('态度：陌生')
     expect(wrapper.text()).not.toContain('身份：')
     expect(wrapper.text()).not.toContain('态度：')

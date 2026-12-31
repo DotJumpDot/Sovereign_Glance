@@ -113,7 +113,7 @@ function getMarkerText(item: RoleplayInteractionRecordDTO) {
 
 .roleplay-history__row {
   display: grid;
-  grid-template-columns: fit-content(88px) minmax(0, 1fr);
+  grid-template-columns: minmax(88px, max-content) minmax(0, 1fr);
   gap: 8px;
   align-items: start;
   font-size: 12px;
@@ -124,9 +124,12 @@ function getMarkerText(item: RoleplayInteractionRecordDTO) {
 .roleplay-history__marker {
   color: #8d7342;
   min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  max-width: 160px;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .roleplay-history__row--error .roleplay-history__marker,

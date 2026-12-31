@@ -11,6 +11,7 @@ glossary was revised. `Docs/THAI_STYLE.md` is the short rule sheet.
 | [TERMS.md](TERMS.md) | Term evidence: attested Thai in real translated novels vs our glossary |
 | [TOOLS.md](TOOLS.md) | The repos in `Tool/` + linked (not vendored) reference repos |
 | [TRANSLATION-WORKFLOW.md](TRANSLATION-WORKFLOW.md) | How the th-TH locale was built: files, order, validation, tests |
+| [UI-TYPOGRAPHY.md](UI-TYPOGRAPHY.md) | Thai UI: ZWSP word breaking, bundled OFL typefaces + font picker, layout rules for longer text |
 | [research/](research/) | Full researcher reports: `r1-realms.md`, `r2-items.md`, `r3-names.md` (counts, quotes, URLs, limitations) |
 
 Ground rules kept throughout:

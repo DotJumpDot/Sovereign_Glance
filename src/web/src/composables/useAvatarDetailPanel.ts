@@ -65,7 +65,7 @@ export function buildAvatarRelationMetaLines(rel: RelationInfo): string[] {
   }
 
   if (attitudeText && rel.numeric_relation !== 'stranger') {
-    const friendlinessSuffix = typeof rel.friendliness === 'number' ? `（${rel.friendliness}）` : ''
+    const friendlinessSuffix = typeof rel.friendliness === 'number' ? ` (${rel.friendliness})` : ''
     lines.push(`${attitudeText}${friendlinessSuffix}`)
   }
 

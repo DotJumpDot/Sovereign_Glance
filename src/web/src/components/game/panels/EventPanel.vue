@@ -91,8 +91,10 @@ const {
 
 .sidebar-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 6px 8px;
   padding: 8px 12px;
   background: #222;
   border-bottom: 1px solid #333;
@@ -102,16 +104,22 @@ const {
   margin: 0;
   font-size: 13px;
   white-space: nowrap;
+  flex: 0 0 auto;
 }
 
+/* Filters share the row, wrap to a second line when the labels are long */
 .filter-group {
   display: flex;
+  flex: 1 1 200px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
   gap: 4px;
+  min-width: 0;
 }
 
 .roleplay-event-lock {
-  max-width: 160px;
+  max-width: 100%;
   padding: 2px 7px;
   border-radius: 999px;
   border: 1px solid rgba(208, 180, 124, 0.24);
@@ -119,13 +127,13 @@ const {
   background: rgba(86, 61, 23, 0.32);
   font-size: 11px;
   line-height: 1.5;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .event-filter {
-  width: 120px;
+  flex: 1 1 96px;
+  width: auto;
+  min-width: 96px;
+  max-width: 130px;
 }
 
 .event-list {

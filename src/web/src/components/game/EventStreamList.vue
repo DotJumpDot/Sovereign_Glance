@@ -188,6 +188,11 @@ function handleSubjectClick(subject: EventSubject) {
   cursor: pointer;
 }
 
+/* Thai sect and avatar names run longer than Chinese ones */
+.event-stream-list__subject:lang(th) {
+  max-width: 150px;
+}
+
 button.event-stream-list__subject {
   font: inherit;
 }

@@ -33,8 +33,8 @@ defineProps<{
 .roleplay-dock__section-caption {
   font-size: 12px;
   color: #8f8776;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  line-height: 1.5;
+  min-width: 0;
 }
 </style>

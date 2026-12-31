@@ -64,7 +64,7 @@ function handleShowChange(value: boolean) {
                 <div class="domain-desc">{{ item.desc }}</div>
               </div>
               <n-tag size="small" :bordered="false" class="realm-tag">
-                {{ t('game.status_bar.hidden_domain.required_realm') }}：{{ formatRealmLabel(item.required_realm, t) }}
+                {{ t('game.status_bar.hidden_domain.required_realm') }}{{ t('common.colon') }}{{ formatRealmLabel(item.required_realm, t) }}
               </n-tag>
             </div>
 
@@ -242,9 +242,19 @@ function handleShowChange(value: boolean) {
 }
 
 .realm-tag {
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  white-space: normal;
   color: var(--panel-accent-strong);
   background: rgba(255, 255, 255, 0.08);
+}
+
+.realm-tag :deep(.n-tag__content) {
+  min-width: 0;
+  white-space: normal;
+  line-height: 1.5;
 }
 
 .stats-grid {

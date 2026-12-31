@@ -103,17 +103,17 @@ export function useCreateAvatarPanel(onCreated: () => void) {
   })) ?? [])
 
   const techniqueOptions = computed(() => gameData.value?.techniques.map(item => ({
-    label: `${item.name}（${t(`attributes.${item.attribute}`)}·${t(`technique_grades.${item.grade}`)}）`,
+    label: `${item.name} (${t(`attributes.${item.attribute}`)}${t('common.list_separator')}${t(`technique_grades.${item.grade}`)})`,
     value: item.id,
   })) ?? [])
 
   const weaponOptions = computed(() => gameData.value?.weapons.map(weapon => ({
-    label: `${weapon.name}（${t(`game.info_panel.popup.types.${weapon.type}`)}·${formatEntityGrade(weapon.grade, t)}）`,
+    label: `${weapon.name} (${t(`game.info_panel.popup.types.${weapon.type}`)}${t('common.list_separator')}${formatEntityGrade(weapon.grade, t)})`,
     value: weapon.id,
   })) ?? [])
 
   const auxiliaryOptions = computed(() => gameData.value?.auxiliaries.map(auxiliary => ({
-    label: `${auxiliary.name}（${formatEntityGrade(auxiliary.grade, t)}）`,
+    label: `${auxiliary.name} (${formatEntityGrade(auxiliary.grade, t)})`,
     value: auxiliary.id,
   })) ?? [])
 

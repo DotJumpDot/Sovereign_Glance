@@ -370,4 +370,20 @@ const {
   color: rgba(255, 255, 255, 0.2);
   letter-spacing: 1px;
 }
+
+/* Keep Thai vowel and tone marks attached */
+.title:lang(th),
+.subtitle:lang(th),
+.percentage:lang(th),
+.phase-text:lang(th),
+.retry-btn:lang(th),
+.tips-label:lang(th),
+.elapsed:lang(th),
+.version:lang(th) {
+  letter-spacing: 0.02em;
+}
+
+.title:lang(th) {
+  margin-left: 0;
+}
 </style>

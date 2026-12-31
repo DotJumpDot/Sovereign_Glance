@@ -22,7 +22,7 @@ const emit = defineEmits<{
     <div class="roleplay-dock__meta">
       <span class="roleplay-dock__avatar">{{ avatarName }}</span>
       <span class="roleplay-dock__status">{{ statusText }}</span>
-      <span class="roleplay-dock__notice">{{ requestSummary }}</span>
+      <span class="roleplay-dock__notice" :title="requestSummary">{{ requestSummary }}</span>
     </div>
     <div class="roleplay-dock__toolbar-actions">
       <button
@@ -83,9 +83,12 @@ const emit = defineEmits<{
 .roleplay-dock__notice {
   min-width: 0;
   color: #cfc3a9;
-  white-space: nowrap;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  line-height: 1.5;
 }
 
 .roleplay-dock__exit {
@@ -107,15 +110,18 @@ const emit = defineEmits<{
 }
 
 .roleplay-dock__collapse {
-  width: 28px;
+  width: auto;
+  min-width: 28px;
   height: 28px;
+  padding: 0 8px;
+  white-space: nowrap;
   border: 1px solid rgba(208, 180, 124, 0.22);
   border-radius: 6px;
   color: #f6ecd2;
   background: rgba(255, 255, 255, 0.04);
   cursor: pointer;
   font-size: 13px;
-  line-height: 1;
+  line-height: 1.4;
 }
 
 .roleplay-dock__collapse:hover {

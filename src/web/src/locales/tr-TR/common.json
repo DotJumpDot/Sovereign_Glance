@@ -12,5 +12,8 @@
   "success": "Başarılı",
   "app_title": "Yetişim Dünyası Simülatörü",
   "world": "Dünya",
-  "list_separator": ", "
+  "list_separator": ", ",
+  "colon": ": ",
+  "quote_open": "“",
+  "quote_close": "”"
 }

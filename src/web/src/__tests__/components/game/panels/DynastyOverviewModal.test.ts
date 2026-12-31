@@ -172,6 +172,7 @@ describe('DynastyOverviewModal', () => {
           },
           common: {
             none: '无',
+            colon: '：',
           },
           realms: {
             FOUNDATION_ESTABLISHMENT: '筑基',

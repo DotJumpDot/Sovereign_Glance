@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import type { AvatarDetail } from '@/types/core'
 
 defineProps<{
@@ -11,6 +12,8 @@ defineProps<{
     shortTermObjective: string
   }
 }>()
+
+const { t } = useI18n()
 </script>
 
 <template>
@@ -22,7 +25,7 @@ defineProps<{
     <div class="objective-item fate-item" v-if="data.fate_revelation">
       <span class="label">{{ labels.fate }}</span>
       <span class="value fate-value">
-        <span class="fate-oracle">『{{ data.fate_revelation.oracle_text }}』</span>
+        <span class="fate-oracle">{{ t('common.quote_open') }}{{ data.fate_revelation.oracle_text }}{{ t('common.quote_close') }}</span>
       </span>
     </div>
     <div class="objective-item">

@@ -20,6 +20,7 @@ only its Epic Games Store wrapper. Maintained by
 | Basic setup on Windows (py 3.11 venv, npm, boots with the local LLM) | done 2026-12-30 — `Docs/HOW_TO_RUN.md` |
 | Thai (`th-TH`) locale: UI, content, NPC narration | done 2026-12-30 — glossary v2 + full translation (`Docs/THAI_STYLE.md`, `Docs/thai/`) |
 | UX/UI pass: transitions, overlays, Thai typography | done 2026-12-30 |
+| Thai UI fit: word breaking, font picker (7 OFL faces), Thai-responsive layouts, no Chinese leaks | done 2026-12-31 — `Docs/thai/UI-TYPOGRAPHY.md` |
 
 ## Run it
 

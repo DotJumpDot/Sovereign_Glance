@@ -262,7 +262,7 @@ describe('RoleplayDock', () => {
     })
     await nextTick()
 
-    expect((wrapper.element as HTMLElement).style.height).toBe('214px')
+    expect((wrapper.element as HTMLElement).style.height).toBe('236px')
 
     await wrapper.find('.roleplay-dock__resize-handle').trigger('mousedown', {
       clientY: 300,
@@ -271,7 +271,7 @@ describe('RoleplayDock', () => {
     document.dispatchEvent(new MouseEvent('mousemove', { clientY: 250 }))
     await nextTick()
 
-    expect((wrapper.element as HTMLElement).style.height).toBe('264px')
+    expect((wrapper.element as HTMLElement).style.height).toBe('286px')
 
     document.dispatchEvent(new MouseEvent('mouseup'))
     await nextTick()

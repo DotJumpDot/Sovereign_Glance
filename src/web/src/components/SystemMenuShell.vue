@@ -153,6 +153,7 @@ const tabs = computed((): Array<{ key: SystemMenuTab; label: string; disabled: b
 
 .menu-tabs button {
   flex: 1;
+  min-width: 0;
   padding: 0.8em;
   background: #222;
   border: none;
@@ -172,6 +173,9 @@ const tabs = computed((): Array<{ key: SystemMenuTab; label: string; disabled: b
 
 .tab-label {
   min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .tab-icon {

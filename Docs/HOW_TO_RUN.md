@@ -103,6 +103,17 @@ curl -X PUT http://127.0.0.1:<port>/api/settings/llm -H 'Content-Type: applicati
 - Settings persist to `settings.json`; API keys would go to
   `secrets.json` in the same data root — never into the repo.
 
+## Interface settings
+
+- UI language and the Thai typeface are set on the in-app Settings page
+  and persist to `settings.json` as `ui.locale` / `ui.thai_font`. The font
+  picker (แบบอักษรไทย) offers seven bundled OFL faces — Noto Sans Thai
+  (default), Prompt, Kanit, Sarabun, IBM Plex Sans Thai, Chakra Petch,
+  Noto Serif Thai — with a live preview; the browser downloads only the
+  face in use.
+- Thai text wraps at word boundaries through a bundled segmenter, and the
+  layouts widen for Thai labels; details in `Docs/thai/UI-TYPOGRAPHY.md`.
+
 ## Verify
 
 ```bash

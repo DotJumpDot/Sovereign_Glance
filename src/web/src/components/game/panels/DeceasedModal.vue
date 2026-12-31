@@ -45,6 +45,7 @@ watch(() => props.show, (newVal) => {
     :show="show"
     @update:show="handleShowChange"
     preset="card"
+    class="deceased-modal"
     :title="t('game.deceased.title')"
     style="width: 700px; max-height: 80vh; overflow-y: auto;"
   >
@@ -187,5 +188,12 @@ watch(() => props.show, (newVal) => {
 }
 :deep(.n-table th) {
   font-weight: bold;
+  white-space: normal;
+  line-height: 1.5;
+}
+
+:global(.deceased-modal:lang(th)) {
+  width: 820px !important;
+  max-width: calc(100vw - 48px);
 }
 </style>

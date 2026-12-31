@@ -12,5 +12,8 @@
   "success": "สำเร็จ",
   "app_title": "เครื่องจำลองโลกบำเพ็ญเซียน",
   "world": "โลก",
-  "list_separator": ", "
+  "list_separator": ", ",
+  "colon": ": ",
+  "quote_open": "“",
+  "quote_close": "”"
 }

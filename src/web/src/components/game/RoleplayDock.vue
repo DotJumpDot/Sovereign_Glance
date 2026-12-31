@@ -52,7 +52,7 @@ function getInitialDockHeight() {
   if (Number.isFinite(storedHeight)) {
     return Math.max(MIN_DOCK_HEIGHT, Math.min(MAX_DOCK_HEIGHT, storedHeight));
   }
-  return 214;
+  return 236;
 }
 
 const isCollapsed = ref(false);
@@ -212,6 +212,7 @@ onUnmounted(() => {
 
 .roleplay-dock__body {
   height: calc(100% - 35px);
+  overflow-y: auto;
   padding: 6px 12px 8px;
 }
 

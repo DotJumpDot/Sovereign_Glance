@@ -218,6 +218,14 @@ function handleClick(key: string) {
   text-transform: uppercase;
 }
 
+/* Keep Thai vowel and tone marks attached */
+.title-area h1:lang(th),
+.title-area p:lang(th),
+.btn-label:lang(th),
+.btn-sub:lang(th) {
+  letter-spacing: 0.02em;
+}
+
 .menu-btn:hover:not(:disabled) {
   background: rgba(255, 255, 255, 0.25);
   border-color: rgba(255, 255, 255, 0.5);

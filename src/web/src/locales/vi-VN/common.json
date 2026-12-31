@@ -12,5 +12,8 @@
   "success": "Thành công",
   "app_title": "Mô Phỏng Thế Giới Tu Tiên",
   "world": "Thế giới",
-  "list_separator": ", "
+  "list_separator": ", ",
+  "colon": ": ",
+  "quote_open": "“",
+  "quote_close": "”"
 }

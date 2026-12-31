@@ -367,7 +367,7 @@ describe('useAvatarDetailPanel helpers', () => {
       friendliness: 12,
       realm: 'QI_REFINEMENT',
       sect: '青云宗',
-    })).toEqual(['道侣', '友好（12）'])
+    })).toEqual(['道侣', '友好 (12)'])
 
     expect(buildAvatarRelationMetaLines({
       target_id: 'a3',

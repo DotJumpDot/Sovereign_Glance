@@ -63,7 +63,7 @@ defineProps<{
 
 .effect-row {
   display: grid;
-  grid-template-columns: minmax(84px, 38%) minmax(0, 1fr);
+  grid-template-columns: minmax(84px, max-content) minmax(0, 1fr);
   gap: 6px 12px;
   align-items: start;
 }
@@ -75,6 +75,7 @@ defineProps<{
   overflow-wrap: anywhere;
   word-break: break-word;
   line-height: 1.35;
+  max-width: 180px;
 }
 
 .effect-content {
@@ -83,6 +84,11 @@ defineProps<{
   min-width: 0;
   overflow-wrap: anywhere;
   word-break: break-word;
+}
+
+.effect-row:lang(th) .effect-source,
+.effect-row:lang(th) .effect-content {
+  line-height: 1.5;
 }
 
 @media (max-width: 420px) {

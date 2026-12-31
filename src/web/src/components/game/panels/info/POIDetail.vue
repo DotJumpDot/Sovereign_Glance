@@ -113,7 +113,7 @@ const treasure = computed(() => props.data.treasure)
 .kv,
 .item-row {
   display: grid;
-  grid-template-columns: 76px 1fr;
+  grid-template-columns: minmax(76px, max-content) minmax(0, 1fr);
   gap: 8px;
   align-items: start;
   font-size: 13px;

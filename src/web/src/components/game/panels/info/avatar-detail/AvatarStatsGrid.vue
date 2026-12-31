@@ -103,6 +103,11 @@ const emit = defineEmits<{
   gap: 8px;
 }
 
+/* Thai labels and realm names are much longer: two roomy columns beat three cramped ones */
+.stats-grid:lang(th) {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
 .stats-grid :deep(.stat-item > span) {
   font-variant-numeric: tabular-nums;
 }

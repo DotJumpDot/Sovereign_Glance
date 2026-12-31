@@ -7,12 +7,16 @@ import { useSettingStore } from '@/stores/setting'
 import { logError } from '@/utils/appError'
 import MapPresetPreview from './MapPresetPreview.vue'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const settingStore = useSettingStore()
 
 defineProps<{
   readonly: boolean
 }>()
+
+// Thai labels run longer than Chinese: give the label column and the panel more room
+const isThai = computed(() => locale.value.startsWith('th'))
+const labelWidth = computed(() => (isThai.value ? 200 : 160))
 
 const message = useMessage()
 const loading = ref(false)
@@ -43,7 +47,7 @@ async function startGame() {
 
     <n-form
       label-placement="left"
-      label-width="160"
+      :label-width="labelWidth"
       require-mark-placement="right-hanging"
       :disabled="readonly"
     >
@@ -144,9 +148,15 @@ async function startGame() {
 
 <style scoped>
 .game-start-panel {
+  --label-width: 160px;
   color: #eee;
   max-width: 600px;
   margin: 0 auto;
+}
+
+.game-start-panel:lang(th) {
+  --label-width: 200px;
+  max-width: 720px;
 }
 
 .panel-header {
@@ -160,7 +170,7 @@ async function startGame() {
 }
 
 .tip-text {
-  margin-left: 160px;
+  margin-left: var(--label-width);
   margin-bottom: 24px;
   color: #aaa;
   font-size: 0.85em;

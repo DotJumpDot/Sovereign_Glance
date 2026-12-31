@@ -5,6 +5,14 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2026-12-31 — Thai-responsive layouts (Phase 5c): the Chinese-tuned
+  layouts now flex for Thai — new-game form (200px labels, 720px panel),
+  status bar wraps instead of colliding, event-panel filters wrap,
+  slider labels shrink-wrap, avatar stats 2 roomy columns, roleplay
+  dock scrolls, world-info/POI/secret grids use `max-content` tracks,
+  entity names 2-line clamp, zero letter-spacing on Thai titles, and
+  hardcoded `：` `「」` `、` replaced by catalog keys (+3 `common.json`
+  keys × 8 locales); `Docs/thai/UI-TYPOGRAPHY.md` documents the rules.
 - 2026-12-31 — Thai lines break at word boundaries (Phase 5b): every Thai
   text node gets zero-width break opportunities from the `thai-break`
   segmenter (Chrome's built-in dictionary cut words like ครึ่|ง, เริ่ม|ต้น);

@@ -12,5 +12,8 @@
   "success": "成功",
   "app_title": "修仙世界シミュレーター",
   "world": "世界",
-  "list_separator": "、"
+  "list_separator": "、",
+  "colon": "：",
+  "quote_open": "「",
+  "quote_close": "」"
 }

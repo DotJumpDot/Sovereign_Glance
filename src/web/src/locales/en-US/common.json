@@ -12,5 +12,8 @@
   "success": "Success",
   "app_title": "Cultivation World Simulator",
   "world": "World",
-  "list_separator": ", "
+  "list_separator": ", ",
+  "colon": ": ",
+  "quote_open": "“",
+  "quote_close": "”"
 }
