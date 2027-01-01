@@ -128,4 +128,6 @@ def resolve_avatar_action_emoji(avatar) -> str:
 def validate_save_name(name: str) -> bool:
     if not name or len(name) > 50:
         return False
-    return bool(re.match(r"^[\w\u4e00-\u9fff]+$", name))
+    # Hyphens are allowed so external callers can use names like "eg-<id>";
+    # the saved filename is still sanitized by sanitize_save_name().
+    return bool(re.match(r"^[\w\u4e00-\u9fff-]+$", name))

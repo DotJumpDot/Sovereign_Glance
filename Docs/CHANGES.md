@@ -94,6 +94,16 @@ in the same commit, so this page always answers "what is ours?".
 | `src/src/classes/ai_rule.py` (new) | 2027-01-01 (Phase 4) | `RuleBrain(AI)` deterministic policy for `RunConfig.test_mode`: legal actions + params from `get_action_infos`/`build_param_options`, priority policy (heal → breakthrough/cultivate → sect mission → gather/sell → refine/cast → cultivate → 5 % social → alignment), 1–3 action chains seeded by `hash((avatar.id, month_stamp))`, no LLM/network |
 | `src/src/sim/simulator_engine/phases/actions.py` | 2027-01-01 (Phase 4) | `get_decision_ai(world)` returns `rule_brain` when `is_world_test_mode(world)` else `llm_ai`; `phase_decide_actions` uses it |
 | `src/tests/test_rule_brain.py` (new) | 2027-01-01 (Phase 4) | 19 tests: priority branches, orthodoxy mapping, alignment flavour, determinism, rule-mode selection, 120-tick run with per-tick legal-plan assertions and no provider calls |
+| `src/src/server/services/bridge_service.py` (new) | 2027-01-01 (Phase 4) | `BridgeService` + `apply_hero_patch`: `bridge/advance` (ticks in the mutation lock, fast-forward for long spans, digest cursor/cap, sects/avatars/hero DTOs, roleplay auto-pass) and `bridge/set-hero` |
+| `src/src/sim/calendar_fast_forward.py` (new) | 2027-01-01 (Phase 4) | `fast_forward_calendar(world, months)`: bulk aging/births/phenomena/city growth/passive recovery/old-age deaths for skipped months, no action phases |
+| `src/src/sim/runtime_capabilities.py` | 2027-01-01 (Phase 4) | `bridge_auto_pass_scope()` ContextVar + `is_bridge_auto_pass_enabled()`; `before_ai_decision` returns `CONTINUE` while a bridge advance steps |
+| `src/src/systems/single_choice/engine.py` | 2027-01-01 (Phase 4) | `_maybe_wait_for_roleplay_choice` returns `None` during a bridge advance (choice resolves through the normal path) |
+| `src/src/server/api/public_v1/command.py` | 2027-01-01 (Phase 4) | `POST bridge/advance`, `POST bridge/set-hero` + `BridgeAdvanceRequest`/`BridgeSetHeroRequest`/`BridgeHeroPatch`; `GameStartRequest` accepts `avatar_count`/`sect_count`/`map` aliases |
+| `src/src/server/services/game_command_service.py` | 2027-01-01 (Phase 4) | `bridge_commands` dependency + `advance_bridge`/`bridge_set_hero` methods |
+| `src/src/server/main.py` | 2027-01-01 (Phase 4) | construct `BridgeService(runtime=runtime)` and pass it to `GameCommandDependencies` |
+| `src/src/server/public_helpers.py` | 2027-01-01 (Phase 4) | `validate_save_name` also accepts hyphens (e.g. `eg-<id>`) |
+| `src/tests/test_eg_bridge.py` (new) | 2027-01-01 (Phase 4) | 17 tests: advance/set-hero happy paths, validation and clean errors, 24-tick truncation + fast-forward, digest cursor, hero idle under roleplay control, Thai payload, mutation-lock serialisation, existing endpoint shapes |
+| `src/tests/test_eg_bridge_doc.py` (new) | 2027-01-01 (Phase 4) | 5 tests: every documented method+path exists in the router; bridge request models match the doc fields |
 
 ## Bumping the pin
 

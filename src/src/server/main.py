@@ -29,6 +29,7 @@ from src.server.services.avatar_control import (
     update_avatar_adjustment_in_world,
     update_avatar_portrait_in_world,
 )
+from src.server.services.bridge_service import BridgeService
 from src.server.services.custom_content_control import (
     create_custom_content as create_custom_content_command,
     generate_custom_content as generate_custom_content_command,
@@ -324,6 +325,7 @@ roleplay_command_service = RoleplayCommandService(RoleplayCommandDependencies(
     submit_roleplay_conversation_turn=submit_roleplay_conversation_turn_service,
     end_roleplay_conversation=end_roleplay_conversation_service,
 ))
+bridge_service = BridgeService(runtime=runtime)
 
 command_dependencies = GameCommandDependencies(
     static_data=static_data,
@@ -372,6 +374,7 @@ command_dependencies = GameCommandDependencies(
     get_load_game=lambda: load_game,
     get_events_db_path=get_events_db_path,
     roleplay_commands=roleplay_command_service,
+    bridge_commands=bridge_service,
 )
 
 server_context = create_server_context(

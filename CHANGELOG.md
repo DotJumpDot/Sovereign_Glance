@@ -5,6 +5,19 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2027-01-01 — Bridge commands for an external GM (Phase 4): new
+  `POST /api/v1/command/bridge/advance` (runs `min(months, 24)` rule-mode
+  ticks inside the mutation lock plus bulk fast-forward of aging, births,
+  phenomena, city growth and passive recovery; digest of the new events
+  via a per-run cursor capped at 40; Thai sects/avatars/hero read-back;
+  roleplay decision boundary auto-passed so the controlled hero stays idle
+  and no pending request is left behind) and
+  `POST /api/v1/command/bridge/set-hero` (pydantic patch through
+  `update_cultivation`/`recalc_effects`/`join_sect` etc.); `game/start`
+  accepts the external `avatar_count`/`sect_count`/`map` aliases,
+  `validate_save_name` accepts hyphens; `Docs/EG_BRIDGE.md` documents the
+  bridge plus the existing endpoints with tested shapes; 22 tests in
+  `tests/test_eg_bridge.py` + `tests/test_eg_bridge_doc.py`.
 - 2027-01-01 — Rule brain for rule mode (Phase 4 bridge work): new
   `src/src/classes/ai_rule.py` `RuleBrain(AI)` replaces the empty
   `action_decision` fallback when `RunConfig.test_mode` is on — legal

@@ -59,6 +59,7 @@ class GameCommandDependencies:
     get_load_game: Any
     get_events_db_path: Any
     roleplay_commands: Any
+    bridge_commands: Any = None
 
 
 class GameCommandService:
@@ -112,6 +113,8 @@ class GameCommandService:
             run_submit_roleplay_choice=self.submit_roleplay_choice,
             run_send_roleplay_conversation=self.send_roleplay_conversation,
             run_end_roleplay_conversation=self.end_roleplay_conversation,
+            run_bridge_advance=self.advance_bridge,
+            run_bridge_set_hero=self.bridge_set_hero,
         )
 
     async def start_game(self, req: Any) -> dict:
@@ -381,3 +384,9 @@ class GameCommandService:
             avatar_id=avatar_id,
             request_id=request_id,
         )
+
+    async def advance_bridge(self, *, months: int) -> dict:
+        return await self._deps.bridge_commands.advance(months=months)
+
+    async def bridge_set_hero(self, *, avatar_id: str, patch: dict) -> dict:
+        return await self._deps.bridge_commands.set_hero(avatar_id=avatar_id, patch=patch)

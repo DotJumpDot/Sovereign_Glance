@@ -90,6 +90,12 @@ def _ensure_request_identity(request: SingleChoiceRequest) -> SingleChoiceReques
 
 
 async def _maybe_wait_for_roleplay_choice(request: SingleChoiceRequest) -> SingleChoiceDecision | None:
+    from src.sim.runtime_capabilities import is_bridge_auto_pass_enabled
+
+    if is_bridge_auto_pass_enabled():
+        # Bridge advance auto-passes the roleplay boundary: choices resolve
+        # through the normal decision path instead of waiting for the player.
+        return None
     try:
         from src.server.services.roleplay_service import (
             begin_roleplay_choice,

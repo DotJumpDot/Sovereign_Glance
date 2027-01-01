@@ -1,11 +1,36 @@
 from __future__ import annotations
 
 import time
+from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import dataclass
 from enum import StrEnum
-from typing import Any, Protocol
+from typing import Any, Iterator, Protocol
 
 from src.i18n import t
+
+
+_BRIDGE_AUTO_PASS: ContextVar[bool] = ContextVar("cws_bridge_auto_pass", default=False)
+
+
+def is_bridge_auto_pass_enabled() -> bool:
+    """True while an external-GM bridge advance is stepping the world.
+
+    During a bridge advance the roleplay decision boundary is auto-passed: the
+    controlled avatar stays idle and never receives an AI plan, but no
+    awaiting-decision / awaiting-choice boundary pauses the step or leaves a
+    pending request behind.
+    """
+    return _BRIDGE_AUTO_PASS.get()
+
+
+@contextmanager
+def bridge_auto_pass_scope() -> Iterator[None]:
+    token = _BRIDGE_AUTO_PASS.set(True)
+    try:
+        yield
+    finally:
+        _BRIDGE_AUTO_PASS.reset(token)
 
 
 class DecisionBoundaryResult(StrEnum):
@@ -48,6 +73,8 @@ class RuntimeDecisionBoundaryGateway:
         self.runtime.clear_roleplay_session()
 
     def before_ai_decision(self, world: Any) -> DecisionBoundaryResult:
+        if is_bridge_auto_pass_enabled():
+            return DecisionBoundaryResult.CONTINUE
         session = self.get_session()
         controlled_avatar_id = self.get_controlled_avatar_id()
         if not controlled_avatar_id:

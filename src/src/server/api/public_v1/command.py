@@ -3,14 +3,67 @@ from __future__ import annotations
 from typing import Callable, Literal, Optional, Any
 
 from fastapi import APIRouter
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from src.config import RunConfig
 from src.server.services.public_api_contract import ok_response
 
 
 class GameStartRequest(RunConfig):
-    pass
+    """RunConfig with the external-GM snake_case aliases accepted on input.
+
+    The companion sends ``avatar_count`` / ``sect_count`` / ``map``; the CWS
+    own UI sends ``init_npc_num`` / ``sect_num`` / ``map_id``.  Both spellings
+    are normalized to the RunConfig fields before validation, so the dumped
+    run config keeps its canonical shape.
+    """
+
+    @model_validator(mode="before")
+    @classmethod
+    def _accept_external_aliases(cls, data):
+        aliases = {
+            "avatar_count": "init_npc_num",
+            "sect_count": "sect_num",
+            "map": "map_id",
+        }
+        if isinstance(data, dict):
+            normalized = dict(data)
+            for alias, field_name in aliases.items():
+                if alias in normalized:
+                    if field_name not in normalized and normalized[alias] is not None:
+                        normalized[field_name] = normalized[alias]
+                    normalized.pop(alias, None)
+            return normalized
+        return data
+
+
+class BridgeAdvanceRequest(BaseModel):
+    months: int = Field(ge=1, le=120)
+
+
+class BridgeHeroPatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    level: Optional[int] = Field(default=None, ge=0, le=120)
+    exp: Optional[int] = Field(default=None, ge=0)
+    exp_required: Optional[int] = Field(default=None, ge=0)
+    hp: Optional[int] = Field(default=None, ge=0)
+    max_hp: Optional[int] = Field(default=None, ge=1)
+    magic_stone: Optional[int] = Field(default=None, ge=0)
+    age: Optional[int] = Field(default=None, ge=0)
+    lifespan: Optional[int] = Field(default=None, ge=1)
+    sect_id: Optional[int] = Field(default=None, ge=1)
+    technique_id: Optional[int] = Field(default=None, ge=1)
+    weapon_id: Optional[int] = Field(default=None, ge=1)
+    auxiliary_id: Optional[int] = Field(default=None, ge=1)
+    persona_ids: Optional[list[int]] = None
+    race: Optional[str] = None
+    root: Optional[str] = None
+
+
+class BridgeSetHeroRequest(BaseModel):
+    avatar_id: str = Field(min_length=1, max_length=80)
+    patch: BridgeHeroPatch
 
 
 class SetObjectiveRequest(BaseModel):
@@ -143,6 +196,8 @@ def create_public_command_router(
     run_submit_roleplay_choice: Callable[..., object] | None = None,
     run_send_roleplay_conversation: Callable[..., object] | None = None,
     run_end_roleplay_conversation: Callable[..., object] | None = None,
+    run_bridge_advance: Callable[..., object] | None = None,
+    run_bridge_set_hero: Callable[..., object] | None = None,
 ) -> APIRouter:
     router = APIRouter()
 
@@ -365,5 +420,20 @@ def create_public_command_router(
                 request_id=req.request_id,
             )
         )
+
+    @router.post("/api/v1/command/bridge/advance")
+    async def bridge_advance_v1(req: BridgeAdvanceRequest):
+        if command_service is not None:
+            return ok_response(await command_service.advance_bridge(months=req.months))
+        return ok_response(await run_bridge_advance(months=req.months))
+
+    @router.post("/api/v1/command/bridge/set-hero")
+    async def bridge_set_hero_v1(req: BridgeSetHeroRequest):
+        patch = req.patch.model_dump(exclude_none=True)
+        if command_service is not None:
+            return ok_response(
+                await command_service.bridge_set_hero(avatar_id=req.avatar_id, patch=patch)
+            )
+        return ok_response(await run_bridge_set_hero(avatar_id=req.avatar_id, patch=patch))
 
     return router
