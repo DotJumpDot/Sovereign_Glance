@@ -91,6 +91,9 @@ in the same commit, so this page always answers "what is ours?".
 | `src/static/locales/<lang>/LC_MESSAGES/messages.{po,mo}` (all 8) | 2026-12-31 (Phase 5d) | rebuilt with `tools/i18n/build_mo.py` for the race + map entries |
 | `src/src/sim/save/sections/save_sections.py` | 2026-12-31 (Phase 5d) | save metadata `game_time` uses `date_format_year_month` instead of hardcoded `年…月` (Thai list showed `150年1月`) |
 | `src/tests/test_locale_leaks.py` (new) | 2026-12-31 (Phase 5d) | 4 tests: yao surname per locale + missing-key fallback, every preset override translated and CJK-free in th/en/vi/fr/tr, save date format
+| `src/src/classes/ai_rule.py` (new) | 2027-01-01 (Phase 4) | `RuleBrain(AI)` deterministic policy for `RunConfig.test_mode`: legal actions + params from `get_action_infos`/`build_param_options`, priority policy (heal → breakthrough/cultivate → sect mission → gather/sell → refine/cast → cultivate → 5 % social → alignment), 1–3 action chains seeded by `hash((avatar.id, month_stamp))`, no LLM/network |
+| `src/src/sim/simulator_engine/phases/actions.py` | 2027-01-01 (Phase 4) | `get_decision_ai(world)` returns `rule_brain` when `is_world_test_mode(world)` else `llm_ai`; `phase_decide_actions` uses it |
+| `src/tests/test_rule_brain.py` (new) | 2027-01-01 (Phase 4) | 19 tests: priority branches, orthodoxy mapping, alignment flavour, determinism, rule-mode selection, 120-tick run with per-tick legal-plan assertions and no provider calls |
 
 ## Bumping the pin
 

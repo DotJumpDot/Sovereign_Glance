@@ -1,11 +1,20 @@
 from __future__ import annotations
 
 from src.classes.ai import llm_ai
+from src.classes.ai_rule import rule_brain
 from src.classes.core.avatar import Avatar
 from src.classes.event import Event, is_null_event
 from src.config.providers import StaticConfigProvider
 from src.run.log import get_logger
 from src.sim.runtime_capabilities import get_decision_boundary_gateway
+from src.utils.llm.runtime_mode import is_world_test_mode
+
+
+def get_decision_ai(world):
+    """Rule-based test worlds use the deterministic rule brain; others the LLM brain."""
+    if is_world_test_mode(world):
+        return rule_brain
+    return llm_ai
 
 
 async def phase_decide_actions(world, living_avatars: list[Avatar]) -> None:
@@ -25,7 +34,7 @@ async def phase_decide_actions(world, living_avatars: list[Avatar]) -> None:
     if not avatars_to_decide:
         return
 
-    decide_results = await llm_ai.decide(world, avatars_to_decide)
+    decide_results = await get_decision_ai(world).decide(world, avatars_to_decide)
     for avatar, result in decide_results.items():
         action_name_params_pairs, avatar_thinking, short_term_objective, _event = result
         avatar.load_decide_result_chain(

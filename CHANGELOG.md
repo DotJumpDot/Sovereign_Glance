@@ -5,6 +5,17 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2027-01-01 — Rule brain for rule mode (Phase 4 bridge work): new
+  `src/src/classes/ai_rule.py` `RuleBrain(AI)` replaces the empty
+  `action_decision` fallback when `RunConfig.test_mode` is on — legal
+  actions and parameter values come from the same `get_action_infos` +
+  `build_param_options` interface the LLM prompt uses, chosen by priority
+  (heal → breakthrough / orthodoxy cultivate → sect mission → gather &
+  sell → refine / cast → cultivate → 5 % social → alignment flavour),
+  chained 1–3 actions, seeded by `hash((avatar.id, month_stamp))`, zero
+  LLM/network calls; `phase_decide_actions` picks it through
+  `get_decision_ai(world)`; `tests/test_rule_brain.py` (19 tests incl. a
+  120-tick living-world run).
 - 2026-12-31 — Content leaks fixed (Phase 5d): yao surnames, the 66
   map-preset region names/descriptions and the save-file game time were
   hardcoded Chinese and leaked into every non-Chinese locale
