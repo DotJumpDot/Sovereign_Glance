@@ -772,3 +772,42 @@ msgstr "Naturally attuned to myriad Gu, able to command insects with a thought."
 
 msgid "PERSONA_1018_NAME"
 msgstr "Gu Immortal"
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "Child of Fortune"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr "You seem born under heaven's favor: opportunities many seek in vain always drift toward you."
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "Blessed with Good Fortune"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr "Your good fortune runs deep: you often find a turning point in danger and a harvest in the ordinary."
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "Transmigrator"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr "You come from another world; modern memories and habits of mind still shape the way you see the cultivation world."
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "Reincarnator"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr "You seem to return carrying echoes of a past life, with an inexplicable sharp intuition about certain choices and dangers."
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "Old Grandpa Companion"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr "Your fate always seems to hide an unseen elder who guides, urges and even argues with you at crucial moments."

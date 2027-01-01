@@ -711,3 +711,42 @@ msgstr "天生與萬蠱相親，舉念之間可令蟲豸奉命。"
 
 msgid "PERSONA_1018_NAME"
 msgstr "蠱仙"
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "氣運之子"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr "你彷彿生來便被天地眷顧，很多人求而不得的機緣總會向你靠近。"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "福緣深厚"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr "你福緣深厚，常常能在險處見轉機，在尋常處見收穫。"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "穿越者"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr "你來自另一個世界，現代的記憶與思維仍在影響你看待修仙界的方式。"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "重生者"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr "你像是帶著上一世的殘影歸來，對某些選擇與危險有說不清的敏銳直覺。"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "隨身老爺爺"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr "你的命運裡像是始終藏著一位看不見的前輩，在關鍵時刻指點、催促，甚至與你爭執。"

@@ -107,6 +107,11 @@ in the same commit, so this page always answers "what is ours?".
 | `src/src/server/services/roleplay_service.py` | 2027-01-01 (Phase 4) | `llm_test_mode_scope(is_world_test_mode(world))` around the LLM calls; rule mode rejects submit-decision / conversation send / conversation end with 400 `TEST_MODE_LLM_UNAVAILABLE` (feature in `details`) before mutating runtime state |
 | `src/src/server/services/roleplay_conversation_service.py` | 2027-01-01 (Phase 4) | `TestModeLLMError` is re-raised instead of falling back to a fabricated reply/summary |
 | `src/tests/test_roleplay_test_mode.py` (new) | 2027-01-01 (Phase 4) | 5 tests: clean rule-mode errors for decision/send/end with state untouched, normal-mode decision still works, conversation service never fabricates in test mode |
+| `src/src/server/services/roleplay_action_display.py` | 2027-01-01 (Phase 4) | hardcoded Chinese direction words and `是`/`否` booleans go through `t()` (`north/south/east/west`, `Yes/No`); move deltas use the localized direction words |
+| `src/static/game_configs/goldfinger.csv` | 2027-01-01 (Phase 4) | `name_id` / `desc_id` columns filled with `GOLDFINGER_<KEY>_NAME` / `GOLDFINGER_<KEY>_DESC` |
+| `src/static/locales/<lang>/game_configs_modules/persona.po` (all 8) | 2027-01-01 (Phase 4) | +10 msgids per locale (`GOLDFINGER_{CHILD_OF_FORTUNE,BLESSED_WITH_GOOD_FORTUNE,TRANSMIGRATOR,REINCARNATOR,OLD_GRANDPA}_{NAME,DESC}`); zh-CN keeps the original Chinese, th/en/vi/fr/tr/ja/zh-TW translated (th: บุตรแห่งโชควาสนา, บุญวาสนาหนาแน่น, ผู้ข้ามภพ, ผู้เกิดใหม่, คุณปู่ติดกาย) |
+| `src/static/locales/<lang>/LC_MESSAGES/game_configs.{po,mo}` (all 8) | 2027-01-01 (Phase 4) | rebuilt with `tools/i18n/build_mo.py` |
+| `src/tests/test_roleplay_display_i18n.py` (new) | 2027-01-01 (Phase 4) | 6 tests: Thai action display has no CJK (directions, booleans, move deltas), zh-CN unchanged, goldfinger msgids exist with real translations in every enabled locale, Thai runtime goldfinger objects + structured info are Thai, CSV points at the catalog ids |
 
 ## Bumping the pin
 

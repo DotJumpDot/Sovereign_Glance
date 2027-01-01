@@ -2547,6 +2547,46 @@ msgstr "天生精通阵道，布阵时能更高效地牵引地脉与灵机。"
 msgid "PERSONA_1020_NAME"
 msgstr "阵仙"
 
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "气运之子"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr "你仿佛生来便被天地眷顾，很多人求而不得的机缘总会向你靠近。"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "福缘深厚"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr "你福缘深厚，常常能在险处见转机，在寻常处见收获。"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "穿越者"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr "你来自另一个世界，现代的记忆与思维仍在影响你看待修仙界的方式。"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "重生者"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr "你像是带着上一世的残影归来，对某些选择与危险有说不清的敏锐直觉。"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "随身老爷爷"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr "你的命运里像是始终藏着一位看不见的前辈，在关键时刻指点、催促，甚至与你争执。"
+
 #. plant.csv: 顽强生长在戈壁岩缝中的奇异植物，叶片坚硬...
 msgid "PLANT_10_DESC"
 msgstr "顽强生长在戈壁岩缝中的奇异植物，叶片坚硬如剑，夜间能引动并吞噬星辉"

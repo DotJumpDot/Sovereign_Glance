@@ -5,6 +5,17 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2027-01-01 — Roleplay display + goldfinger localisation (Phase 4):
+  `roleplay_action_display.py` directions and booleans go through `t()`
+  (`north`/`south`/`east`/`west`, `Yes`/`No`, move deltas use the
+  localized direction words), so the action chain display is Thai with
+  no CJK; `goldfinger.csv` rows now carry `GOLDFINGER_<KEY>_NAME/DESC`
+  catalog ids with real translations in all 8 enabled locales
+  (`game_configs_modules/persona.po`; Thai follows the glossary —
+  บุตรแห่งโชควาสนา, บุญวาสนาหนาแน่น, ผู้ข้ามภพ, ผู้เกิดใหม่,
+  คุณปู่ติดกาย); `LC_MESSAGES/game_configs.{po,mo}` rebuilt with
+  `tools/i18n/build_mo.py`; 6 tests in
+  `tests/test_roleplay_display_i18n.py`.
 - 2027-01-01 — Rule mode roleplay errors (Phase 4): `roleplay_service`
   wraps its LLM calls in `llm_test_mode_scope(is_world_test_mode(world))`
   and rejects the decision / conversation endpoints in rule mode with a

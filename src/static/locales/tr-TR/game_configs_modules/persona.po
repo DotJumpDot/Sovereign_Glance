@@ -793,3 +793,42 @@ msgstr "On bin Gu'ya doğuştan yakındır, bir düşünceyle böceklere söz ge
 
 msgid "PERSONA_1018_NAME"
 msgstr "Gu Ölümsüzü"
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "Talihin Çocuğu"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr "Sanki doğduğundan beri Gök ve Yer'in gözdesisin; nice insanın boşuna aradığı fırsatlar hep sana doğru gelir."
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "Kısmeti Bol"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr "Kısmetin boldur: tehlikede sık sık bir dönüm noktası, sıradan yerlerde ise kazanç bulursun."
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "Başka Dünyadan Gelen"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr "Başka bir dünyadan geldin; modern anıların ve düşünme biçimin, yetişim dünyasına bakışını hâlâ etkiliyor."
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "Yeniden Doğan"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr "Önceki yaşamının hayaletini peşinde taşıyarak dönmüş gibisin; kimi seçimler ve tehlikeler karşısında açıklanamaz keskin bir sezgin var."
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "Yanındaki İhtiyar"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr "Kaderinde her zaman görünmez bir üstat saklı gibidir; kritik anlarda sana yol gösterir, seni dürter, hatta seninle tartışır."

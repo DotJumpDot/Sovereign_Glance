@@ -811,3 +811,42 @@ msgstr "Trời sinh tương hợp với vạn cổ, chỉ một ý niệm cũng 
 
 msgid "PERSONA_1018_NAME"
 msgstr "Cổ Tiên"
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "Khí Vận Chi Tử"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr "Ngươi dường như sinh ra đã được trời đất ưu ái, những cơ duyên mà bao người cầu không được luôn tự tìm đến ngươi."
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "Phúc Duyên Thâm Hậu"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr "Phúc duyên của ngươi vô cùng sâu dày, thường thấy chuyển cơ giữa hiểm cảnh và thu hoạch nơi điều tầm thường."
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "Xuyên Việt Giả"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr "Ngươi đến từ một thế giới khác, ký ức và tư duy hiện đại vẫn đang ảnh hưởng đến cách ngươi nhìn thế giới tu tiên."
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "Trọng Sinh Giả"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr "Ngươi dường như trở lại cùng bóng hình của tiền kiếp, mang theo trực giác nhạy bén khó lý giải trước vài lựa chọn và nguy hiểm."
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "Ông Lão Đồng Hành"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr "Trong vận mệnh của ngươi dường như luôn ẩn giấu một tiền bối vô hình, lúc then chốt liền chỉ điểm, thúc giục, thậm chí tranh cãi với ngươi."

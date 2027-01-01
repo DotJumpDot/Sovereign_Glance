@@ -3176,6 +3176,56 @@ msgstr ""
 msgid "PERSONA_1018_NAME"
 msgstr "เซียนกู่"
 
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_NAME"
+msgstr "บุตรแห่งโชควาสนา"
+
+#. goldfinger.csv: 气运之子
+msgid "GOLDFINGER_CHILD_OF_FORTUNE_DESC"
+msgstr ""
+"ท่านราวกับเกิดมาโดยได้รับความโปรดปรานจากสวรรค์และปฐพี "
+"โอกาสที่ผู้คนมากมายแสวงหาแต่ไม่ได้กลับเคลื่อนเข้ามาหาท่านเอง"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_NAME"
+msgstr "บุญวาสนาหนาแน่น"
+
+#. goldfinger.csv: 福缘深厚
+msgid "GOLDFINGER_BLESSED_WITH_GOOD_FORTUNE_DESC"
+msgstr ""
+"บุญวาสนาของท่านหนาแน่นนัก มักเห็นทางพลิกผันในยามอันตราย "
+"และเห็นผลเก็บเกี่ยวในที่ธรรมดาสามัญ"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_NAME"
+msgstr "ผู้ข้ามภพ"
+
+#. goldfinger.csv: 穿越者
+msgid "GOLDFINGER_TRANSMIGRATOR_DESC"
+msgstr ""
+"ท่านมาจากอีกโลกหนึ่ง "
+"ความทรงจำและความคิดแบบโลกปัจจุบันยังคงส่งผลต่อมุมมองที่ท่านมีต่อโลกบำเพ็ญเพียรเซียน"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_NAME"
+msgstr "ผู้เกิดใหม่"
+
+#. goldfinger.csv: 重生者
+msgid "GOLDFINGER_REINCARNATOR_DESC"
+msgstr ""
+"ท่านเหมือนกลับมาพร้อมเงาของชาติก่อน "
+"สังหรณ์อันแหลมคมอย่างบอกไม่ถูกต่อบางทางเลือกและภยันตรายบางอย่าง"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_NAME"
+msgstr "คุณปู่ติดกาย"
+
+#. goldfinger.csv: 随身老爷爷
+msgid "GOLDFINGER_OLD_GRANDPA_DESC"
+msgstr ""
+"ในชะตาของท่านเหมือนมีผู้อาวุโสที่มองไม่เห็นซ่อนอยู่เสมอ คอยชี้แนะ เร่งรัด "
+"หรือแม้แต่โต้เถียงกับท่านในยามคับขัน"
+
 #. plant.csv: 顽强生长在戈壁岩缝中的奇异植物，叶片坚硬...
 msgid "PLANT_10_DESC"
 msgstr ""

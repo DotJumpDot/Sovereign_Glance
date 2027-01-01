@@ -3,6 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 from src.classes.action.registry import ActionRegistry
+from src.i18n import t
 import src.classes.action  # noqa: F401
 import src.classes.mutual_action  # noqa: F401
 
@@ -11,18 +12,23 @@ def _stringify_simple_value(value: Any) -> str:
     if value is None:
         return ""
     if isinstance(value, bool):
-        return "是" if value else "否"
+        return t("Yes") if value else t("No")
     return str(value)
 
 
+_DIRECTION_MSGIDS = {
+    "north": "north",
+    "south": "south",
+    "east": "east",
+    "west": "west",
+}
+
+
 def _format_direction(value: Any) -> str:
-    mapping = {
-        "north": "北",
-        "south": "南",
-        "east": "东",
-        "west": "西",
-    }
-    return mapping.get(str(value).lower(), _stringify_simple_value(value))
+    msgid = _DIRECTION_MSGIDS.get(str(value).lower())
+    if msgid:
+        return t(msgid)
+    return _stringify_simple_value(value)
 
 
 def _format_param_value(param_name: str, value: Any) -> str:
@@ -46,14 +52,14 @@ def _format_move_delta(action_params: dict[str, Any]) -> str:
         dy_num = 0
 
     if dx_num > 0:
-        parts.append(f"东{dx_num}")
+        parts.append(f"{t('east')}{dx_num}")
     elif dx_num < 0:
-        parts.append(f"西{abs(dx_num)}")
+        parts.append(f"{t('west')}{abs(dx_num)}")
 
     if dy_num > 0:
-        parts.append(f"南{dy_num}")
+        parts.append(f"{t('south')}{dy_num}")
     elif dy_num < 0:
-        parts.append(f"北{abs(dy_num)}")
+        parts.append(f"{t('north')}{abs(dy_num)}")
 
     return " ".join(parts)
 
