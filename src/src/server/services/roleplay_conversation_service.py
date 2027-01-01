@@ -4,6 +4,7 @@ from typing import Any, Callable
 
 from src.i18n import t
 from src.utils.llm import call_llm_with_task_name
+from src.utils.llm.test_mode_fallbacks import TestModeLLMError
 from src.utils.strings import to_json_str_with_intent
 
 
@@ -58,6 +59,9 @@ async def generate_roleplay_conversation_reply(
         thinking = str(payload.get("speaker_thinking", payload.get("thinking", "")) or "").strip()
         if reply:
             return {"reply_content": reply, "speaker_thinking": thinking}
+    except TestModeLLMError:
+        # Rule-based test mode has no LLM: never fabricate a companion reply.
+        raise
     except Exception:
         pass
 
@@ -122,6 +126,9 @@ async def summarize_roleplay_conversation(
                     "relation_hint": relation_hint,
                     "story_hint": story_hint,
                 }
+    except TestModeLLMError:
+        # Rule-based test mode has no LLM: never fabricate a conversation summary.
+        raise
     except Exception:
         pass
     return build_fallback_conversation_summary(avatar=avatar, target_avatar=target_avatar, messages=messages)

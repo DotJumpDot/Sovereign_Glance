@@ -8,6 +8,7 @@ from fastapi import HTTPException
 
 from src.classes.emotions import EmotionType
 from src.i18n import t
+from src.server.services.public_api_contract import raise_public_error
 from src.server.services.roleplay_action_display import build_roleplay_action_chain_display
 from src.server.services.roleplay_conversation_service import (
     generate_roleplay_conversation_reply as _conversation_reply_service,
@@ -28,9 +29,20 @@ from src.server.services.roleplay_state_machine import (
     set_waiting_decision as _set_waiting_decision,
 )
 from src.utils.llm import call_llm_with_task_name
+from src.utils.llm.runtime_mode import is_test_mode_enabled, is_world_test_mode, llm_test_mode_scope
+from src.utils.llm.test_mode_fallbacks import TestModeLLMError
 
 
 _MAX_INTERACTION_HISTORY = 24
+
+
+def _raise_test_mode_unavailable(feature: str) -> None:
+    raise_public_error(
+        status_code=400,
+        code="TEST_MODE_LLM_UNAVAILABLE",
+        message="LLM features are unavailable in rule-based test mode",
+        details={"feature": feature},
+    )
 
 
 def get_roleplay_session(runtime) -> dict[str, Any]:
@@ -304,6 +316,10 @@ def _prepare_roleplay_decision(runtime, *, avatar_id: str, request_id: str, comm
     require_pending_request(pending, request_id, "Roleplay request does not exist or has expired")
     if not str(command_text or "").strip():
         raise HTTPException(status_code=400, detail=t("Please enter a roleplay command"))
+    if is_world_test_mode(world):
+        # Rule mode has no LLM to turn natural language into an action chain;
+        # reject cleanly and keep the awaiting-decision state untouched.
+        _raise_test_mode_unavailable("roleplay_decision")
 
     set_submitting(session)
     command_text = str(command_text).strip()
@@ -422,14 +438,26 @@ async def submit_roleplay_decision(runtime, *, avatar_id: str, request_id: str, 
         request_id=request_id,
         command_text=command_text,
     )
+    world = _require_world(runtime)
     try:
         from src.utils.config import CONFIG as current_config
 
-        response = await call_llm_with_task_name(
-            "action_decision",
-            current_config.paths.templates / "ai.txt",
-            prepared["info"],
+        with llm_test_mode_scope(is_world_test_mode(world)):
+            if is_test_mode_enabled():
+                raise TestModeLLMError("roleplay_decision")
+            response = await call_llm_with_task_name(
+                "action_decision",
+                current_config.paths.templates / "ai.txt",
+                prepared["info"],
+            )
+    except TestModeLLMError:
+        await runtime.run_mutation(
+            _restore_roleplay_decision_wait,
+            runtime,
+            avatar_id=avatar_id,
+            request_id=request_id,
         )
+        _raise_test_mode_unavailable("roleplay_decision")
     except Exception:
         await runtime.run_mutation(
             _restore_roleplay_decision_wait,
@@ -487,6 +515,10 @@ def _prepare_roleplay_conversation_turn(runtime, *, avatar_id: str, request_id: 
         raise HTTPException(status_code=404, detail=t("Roleplay conversation session does not exist or has expired"))
     if not str(message or "").strip():
         raise HTTPException(status_code=400, detail=t("Please enter dialogue content"))
+    if is_world_test_mode(world):
+        # Free conversation needs an LLM reply; reject cleanly without touching
+        # the conversation session or the pause state.
+        _raise_test_mode_unavailable("roleplay_conversation_turn")
 
     target_avatar = _find_avatar_or_raise(world, str(conversation_session.get("target_avatar_id") or ""))
     set_submitting(session)
@@ -596,11 +628,23 @@ async def submit_roleplay_conversation_turn(runtime, *, avatar_id: str, request_
         message=message,
     )
     try:
-        reply_payload = await _generate_roleplay_conversation_reply(
-            avatar=_find_avatar_or_raise(_require_world(runtime), prepared["avatar_id"]),
-            target_avatar=_find_avatar_or_raise(_require_world(runtime), prepared["target_avatar_id"]),
-            messages=prepared["messages"],
+        world = _require_world(runtime)
+        with llm_test_mode_scope(is_world_test_mode(world)):
+            if is_test_mode_enabled():
+                raise TestModeLLMError("roleplay_conversation_turn")
+            reply_payload = await _generate_roleplay_conversation_reply(
+                avatar=_find_avatar_or_raise(world, prepared["avatar_id"]),
+                target_avatar=_find_avatar_or_raise(world, prepared["target_avatar_id"]),
+                messages=prepared["messages"],
+            )
+    except TestModeLLMError:
+        await runtime.run_mutation(
+            _restore_roleplay_conversation_wait,
+            runtime,
+            avatar_id=avatar_id,
+            request_id=request_id,
         )
+        _raise_test_mode_unavailable("roleplay_conversation_turn")
     except Exception:
         await runtime.run_mutation(
             _restore_roleplay_conversation_wait,
@@ -629,6 +673,8 @@ def _prepare_end_roleplay_conversation(runtime, *, avatar_id: str, request_id: s
     require_pending_request(pending, request_id, "Roleplay conversation request does not exist or has expired")
     if str(conversation_session.get("request_id") or "") != str(request_id):
         raise HTTPException(status_code=404, detail=t("Roleplay conversation session does not exist or has expired"))
+    if is_world_test_mode(world):
+        _raise_test_mode_unavailable("roleplay_conversation_summary")
 
     target_avatar = _find_avatar_or_raise(world, str(conversation_session.get("target_avatar_id") or ""))
     messages = list(conversation_session.get("messages") or [])
@@ -691,11 +737,23 @@ async def end_roleplay_conversation(runtime, *, avatar_id: str, request_id: str)
         request_id=request_id,
     )
     try:
-        summary_payload = await _summarize_roleplay_conversation(
-            avatar=_find_avatar_or_raise(_require_world(runtime), prepared["avatar_id"]),
-            target_avatar=_find_avatar_or_raise(_require_world(runtime), prepared["target_avatar_id"]),
-            messages=prepared["messages"],
+        world = _require_world(runtime)
+        with llm_test_mode_scope(is_world_test_mode(world)):
+            if is_test_mode_enabled():
+                raise TestModeLLMError("roleplay_conversation_summary")
+            summary_payload = await _summarize_roleplay_conversation(
+                avatar=_find_avatar_or_raise(world, prepared["avatar_id"]),
+                target_avatar=_find_avatar_or_raise(world, prepared["target_avatar_id"]),
+                messages=prepared["messages"],
+            )
+    except TestModeLLMError:
+        await runtime.run_mutation(
+            _restore_roleplay_conversation_wait,
+            runtime,
+            avatar_id=avatar_id,
+            request_id=request_id,
         )
+        _raise_test_mode_unavailable("roleplay_conversation_summary")
     except Exception:
         await runtime.run_mutation(
             _restore_roleplay_conversation_wait,

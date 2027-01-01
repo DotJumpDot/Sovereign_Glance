@@ -5,6 +5,14 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2027-01-01 — Rule mode roleplay errors (Phase 4): `roleplay_service`
+  wraps its LLM calls in `llm_test_mode_scope(is_world_test_mode(world))`
+  and rejects the decision / conversation endpoints in rule mode with a
+  clean 400 `TEST_MODE_LLM_UNAVAILABLE` (feature in `details`) instead of
+  HTTP 500, leaving awaiting-decision / conversing state, the pending
+  request, the pause flag and the event log untouched; the conversation
+  service no longer fabricates replies or summaries on `TestModeLLMError`;
+  5 tests in `tests/test_roleplay_test_mode.py`.
 - 2027-01-01 — Bridge commands for an external GM (Phase 4): new
   `POST /api/v1/command/bridge/advance` (runs `min(months, 24)` rule-mode
   ticks inside the mutation lock plus bulk fast-forward of aging, births,

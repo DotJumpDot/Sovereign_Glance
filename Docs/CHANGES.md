@@ -104,6 +104,9 @@ in the same commit, so this page always answers "what is ours?".
 | `src/src/server/public_helpers.py` | 2027-01-01 (Phase 4) | `validate_save_name` also accepts hyphens (e.g. `eg-<id>`) |
 | `src/tests/test_eg_bridge.py` (new) | 2027-01-01 (Phase 4) | 17 tests: advance/set-hero happy paths, validation and clean errors, 24-tick truncation + fast-forward, digest cursor, hero idle under roleplay control, Thai payload, mutation-lock serialisation, existing endpoint shapes |
 | `src/tests/test_eg_bridge_doc.py` (new) | 2027-01-01 (Phase 4) | 5 tests: every documented method+path exists in the router; bridge request models match the doc fields |
+| `src/src/server/services/roleplay_service.py` | 2027-01-01 (Phase 4) | `llm_test_mode_scope(is_world_test_mode(world))` around the LLM calls; rule mode rejects submit-decision / conversation send / conversation end with 400 `TEST_MODE_LLM_UNAVAILABLE` (feature in `details`) before mutating runtime state |
+| `src/src/server/services/roleplay_conversation_service.py` | 2027-01-01 (Phase 4) | `TestModeLLMError` is re-raised instead of falling back to a fabricated reply/summary |
+| `src/tests/test_roleplay_test_mode.py` (new) | 2027-01-01 (Phase 4) | 5 tests: clean rule-mode errors for decision/send/end with state untouched, normal-mode decision still works, conversation service never fabricates in test mode |
 
 ## Bumping the pin
 
