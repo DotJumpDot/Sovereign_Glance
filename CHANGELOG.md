@@ -5,6 +5,17 @@ One line per meaningful change, newest first. Format:
 list under its date line. Entries mirror the commit log; commits
 themselves follow the style in `AGENTS.md`.
 
+- 2027-01-01 — Companion engine launcher (Phase 4): root
+  `start-companion.bat` runs `src\src\server\main.py` headless from
+  `companion-data\` with `CWS_NO_BROWSER=1`,
+  `CWS_DISABLE_AUTO_SHUTDOWN=1`, `SERVER_PORT=8765`,
+  `SERVER_HOST=127.0.0.1`, no `--dev` and no Vite / `web\node_modules`
+  (same venv check as `start-server.bat`, one window, close to stop);
+  `companion-data/.gitignore` keeps its contents out of git;
+  `Docs/HOW_TO_RUN.md` documents it. The cwd-derived data root is a
+  separate hash directory from the dev server's. Verified once: same
+  command on port 8766 from a scratch cwd answered `GET /api/health` in
+  1.6 s.
 - 2027-01-01 — Roleplay display + goldfinger localisation (Phase 4):
   `roleplay_action_display.py` directions and booleans go through `t()`
   (`north`/`south`/`east`/`west`, `Yes`/`No`, move deltas use the

@@ -49,6 +49,19 @@ binary is present and the build passes. Nothing needs approving.
   runs the dev server from `src\` (so the dev data root stays
   `…-dev\fdb3746e`) and opens `http://localhost:5173`. Close the window
   or Ctrl+C to stop.
+- **Companion engine** (Expedition's Gate's sidecar, headless):
+  double-click `start-companion.bat` in the repo root — same venv check,
+  then runs `src\src\server\main.py` from `companion-data\` with
+  `CWS_NO_BROWSER=1`, `CWS_DISABLE_AUTO_SHUTDOWN=1`,
+  `SERVER_PORT=8765` and `SERVER_HOST=127.0.0.1`, no `--dev`, no Vite and
+  no `web\node_modules` needed. `companion-data\` is its own working
+  directory, so the cwd-derived data root
+  (`CultivationWorldSimulator-dev\<hash>`) and its saves never collide
+  with the dev server's; everything inside `companion-data\` is
+  gitignored. Rule mode is not a launch flag: the caller sends
+  `test_mode: true` in `POST /api/v1/command/game/start`. Ready when
+  `GET http://127.0.0.1:8765/api/health` answers; stop by closing the
+  window or Ctrl+C. HTTP contract: [`EG_BRIDGE.md`](EG_BRIDGE.md).
 
 ## Run (dev — the normal way)
 
